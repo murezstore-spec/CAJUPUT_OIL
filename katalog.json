@@ -1,0 +1,129 @@
+{
+  "versi": 1,
+  "bahan": [
+    {
+      "id": "lokasi/rumah",
+      "file": "bahan/lokasi/rumah.js",
+      "jenis": "lokasi",
+      "ekspor": [
+        "rumah"
+      ],
+      "deskripsi": "Rumah Indonesia sederhana tampak luar: atap genteng, teras bertiang, pintu, 2 jendela berdaun, pagar + pintu pagar, halaman, jalan setapak, pot bunga, pohon. Lampu teras bisa dinyalakan.",
+      "cocok_untuk": [
+        "rumah",
+        "keluarga",
+        "pulang",
+        "pagi",
+        "malam",
+        "tetangga"
+      ],
+      "pakai": "const R = rumah(ox, oz, { dinding:'#f1e2c4', atap:'#c4562f', kusen:'#3f7f6a', pagar:true, pohon:true, lampu:false }); // R.pintu [x,z], R.teras [x,y,z] (tokoh di teras pakai y), R.halaman [x,z], R.pintuPagar [x,z], R.pagarZ, R.kamera.depan|serong|teras {pos,lihat}, R.lampu(true/false) tiap frame",
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_rumah.js"
+    },
+    {
+      "id": "lokasi/rumah_modern",
+      "file": "bahan/lokasi/rumah_modern.js",
+      "jenis": "lokasi",
+      "ekspor": [
+        "rumahModern"
+      ],
+      "deskripsi": "Rumah perkotaan minimalis dengan dua volume asimetris, atap datar bertingkat, kaca lebar, kisi kayu dan kanopi. Pintu dan jendela dekoratif tertutup; bukan interior.",
+      "cocok_untuk": [
+        "rumah",
+        "modern",
+        "minimalis",
+        "perkotaan",
+        "keluarga"
+      ],
+      "pakai": "const R = rumahModern(ox, oz, {dinding:\"#e8e2d5\", atap:\"#596978\", kusen:\"#52625e\", kaca:\"#a9d7e5\", aksen:\"#aa7851\", skala:1, arah:0, pagar:true, pohon:true, tanah:true, lampu:false}); // R.pintu/halaman/pintuPagar [x,z], R.teras [x,y,z], R.kamera.depan/serong/teras {pos,lihat}, R.lampu(true/false); arah radian; skala 0.75–1.4; tanah:false untuk gabung lokasi.",
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_rumah_batch1.js"
+    },
+    {
+      "id": "lokasi/rumah_dua_lantai",
+      "file": "bahan/lokasi/rumah_dua_lantai.js",
+      "jenis": "lokasi",
+      "ekspor": [
+        "rumahDuaLantai"
+      ],
+      "deskripsi": "Rumah dua lantai dengan balkon berpagar, atap pelana, teras bawah, pintu balkon dan jendela bertingkat. Pintu dan jendela dekoratif tertutup; bukan interior.",
+      "cocok_untuk": [
+        "rumah",
+        "dua lantai",
+        "bertingkat",
+        "balkon",
+        "keluarga"
+      ],
+      "pakai": "const R = rumahDuaLantai(ox, oz, {dinding:\"#f0d6b5\", atap:\"#ad6050\", kusen:\"#536c74\", kaca:\"#a9d7e5\", aksen:\"#a87554\", skala:1, arah:0, pagar:true, pohon:true, tanah:true, lampu:false}); // R.pintu/halaman/pintuPagar [x,z], R.teras [x,y,z], R.kamera.depan/serong/teras {pos,lihat}, R.lampu(true/false); arah radian; skala 0.75–1.4; tanah:false untuk gabung lokasi.",
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_rumah_batch1.js"
+    },
+    {
+      "id": "lokasi/rumah_kayu",
+      "file": "bahan/lokasi/rumah_kayu.js",
+      "jenis": "lokasi",
+      "ekspor": [
+        "rumahKayu"
+      ],
+      "deskripsi": "Rumah kayu panggung dengan kolong terbuka, papan kayu, atap pelana, teras berpagar dan tangga bertingkat. Pintu dan jendela dekoratif tertutup; bukan interior.",
+      "cocok_untuk": [
+        "rumah",
+        "kayu",
+        "panggung",
+        "desa",
+        "tradisional",
+        "kampung"
+      ],
+      "pakai": "const R = rumahKayu(ox, oz, {dinding:\"#c99a69\", atap:\"#747d63\", kusen:\"#80503b\", kaca:\"#a9d7e5\", aksen:\"#a16a43\", skala:1, arah:0, pagar:true, pohon:true, tanah:true, lampu:false}); // R.pintu/halaman/pintuPagar [x,z], R.teras [x,y,z], R.kamera.depan/serong/teras {pos,lihat}, R.lampu(true/false); arah radian; skala 0.75–1.4; tanah:false untuk gabung lokasi.",
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_rumah_batch1.js"
+    },
+    {
+      "id": "lokasi/rumah_mewah",
+      "file": "bahan/lokasi/rumah_mewah.js",
+      "jenis": "lokasi",
+      "ekspor": [
+        "rumahMewah"
+      ],
+      "deskripsi": "Rumah mewah klasik simetris dengan sayap kiri dan kanan, atap limasan, portiko dua kolom, pedimen dan pintu lebar. Pintu dan jendela dekoratif tertutup; bukan interior.",
+      "cocok_untuk": [
+        "rumah",
+        "mewah",
+        "villa",
+        "vila",
+        "klasik",
+        "besar",
+        "keluarga"
+      ],
+      "pakai": "const R = rumahMewah(ox, oz, {dinding:\"#f0e5d0\", atap:\"#63788b\", kusen:\"#82765f\", kaca:\"#a9d7e5\", aksen:\"#b38e65\", skala:1, arah:0, pagar:true, pohon:true, tanah:true, lampu:false}); // R.pintu/halaman/pintuPagar [x,z], R.teras [x,y,z], R.kamera.depan/serong/teras {pos,lihat}, R.lampu(true/false); arah radian; skala 0.75–1.4; tanah:false untuk gabung lokasi.",
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_rumah_batch1.js"
+    }
+  ]
+}
