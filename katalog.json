@@ -124,6 +124,83 @@
         "malam"
       ],
       "uji": "uji/uji_rumah_batch1.js"
+    },
+    {
+      "id": "lokasi/gedung_kantor",
+      "file": "bahan/lokasi/gedung_kantor.js",
+      "jenis": "lokasi",
+      "ekspor": [
+        "gedungKantor"
+      ],
+      "deskripsi": "Gedung kantor modern dengan podium, menara kaca, kisi vertikal, jendela di empat sisi, kanopi dan inti lift atap. Tampak luar; pintu/jendela tertutup.",
+      "cocok_untuk": [
+        "gedung",
+        "kantor",
+        "bisnis",
+        "perusahaan",
+        "office",
+        "perkotaan"
+      ],
+      "pakai": "const R = gedungKantor(ox, oz, {dinding:\"#d8dfe2\", atap:\"#5b7186\", kusen:\"#506a79\", kaca:\"#94c7dd\", aksen:\"#779aaa\", lantai:4, skala:1, arah:0, pagar:true, pohon:true, tanah:true, lampu:false}); // lantai 2–7; skala 0.75–1.4; arah radian; tanah:false untuk gabung lokasi. R.pintu/halaman/pintuPagar [x,z], R.teras [x,y,z], R.kamera.depan/serong/teras {pos,lihat}, R.lampu(true/false) lampu pintu.",
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_gedung_batch2.js"
+    },
+    {
+      "id": "lokasi/gedung_sekolah",
+      "file": "bahan/lokasi/gedung_sekolah.js",
+      "jenis": "lokasi",
+      "ekspor": [
+        "gedungSekolah"
+      ],
+      "deskripsi": "Gedung sekolah horizontal dengan sayap kelas, atap pelana, teras masuk, jam analog dekoratif dan bangku pinggir halaman. Tampak luar; pintu/jendela tertutup.",
+      "cocok_untuk": [
+        "gedung",
+        "sekolah",
+        "kelas",
+        "pendidikan",
+        "guru",
+        "murid",
+        "kampus"
+      ],
+      "pakai": "const R = gedungSekolah(ox, oz, {dinding:\"#f0ddbd\", atap:\"#af6851\", kusen:\"#65796c\", kaca:\"#b1d6de\", aksen:\"#c58b54\", lantai:2, skala:1, arah:0, pagar:true, pohon:true, tanah:true, lampu:false}); // lantai 1–2; skala 0.75–1.4; arah radian; tanah:false untuk gabung lokasi. R.pintu/halaman/pintuPagar [x,z], R.teras [x,y,z], R.kamera.depan/serong/teras {pos,lihat}, R.lampu(true/false) lampu pintu.",
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_gedung_batch2.js"
+    },
+    {
+      "id": "lokasi/gedung_apartemen",
+      "file": "bahan/lokasi/gedung_apartemen.js",
+      "jenis": "lokasi",
+      "ekspor": [
+        "gedungApartemen"
+      ],
+      "deskripsi": "Gedung hunian vertikal, balkon berulang dengan pagar dan pot, inti tangga beraksen, lobi depan dan parapet atap. Balkon bisa dinonaktifkan. Tampak luar; pintu/jendela tertutup.",
+      "cocok_untuk": [
+        "gedung",
+        "apartemen",
+        "hunian",
+        "kos",
+        "kondominium",
+        "perumahan",
+        "bertingkat"
+      ],
+      "pakai": "const R = gedungApartemen(ox, oz, {dinding:\"#eddbc7\", atap:\"#6b7882\", kusen:\"#71665d\", kaca:\"#acd2df\", aksen:\"#b67967\", lantai:4, skala:1, arah:0, pagar:true, pohon:true, tanah:true, lampu:false, balkon:true}); // lantai 2–6; skala 0.75–1.4; arah radian; tanah:false untuk gabung lokasi. R.pintu/halaman/pintuPagar [x,z], R.teras [x,y,z], R.kamera.depan/serong/teras {pos,lihat}, R.lampu(true/false) lampu pintu.",
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_gedung_batch2.js"
     }
   ]
 }
