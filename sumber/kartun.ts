@@ -4,4 +4,4 @@ export * from "./engine";
 export * from "./kits";
 export * from "./chars";
 export * as THREE from "three";
-export const VERSI = "uji-1";
+export const VERSI = "2-kamera";

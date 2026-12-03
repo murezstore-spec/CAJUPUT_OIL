@@ -1,5 +1,6 @@
 {
-  "versi": 1,
+  "versi": 2,
+  "catatan": "v2: kamera otomatis (kartun.js 2-kamera) + resource 3 lapis. Entri lokasi/* = format lama, masih jalan.",
   "bahan": [
     {
       "id": "lokasi/rumah",
@@ -203,138 +204,6 @@
       "uji": "uji/uji_gedung_batch2.js"
     },
     {
-      "id": "lokasi/jalan_raya",
-      "file": "bahan/lokasi/jalan_raya.js",
-      "jenis": "lokasi",
-      "ekspor": [
-        "jalanRaya"
-      ],
-      "deskripsi": "Jalan raya empat lajur (dua tiap arah), median opsional, marka putus-putus, bahu dan lampu jalan. Segmen lurus, tanpa kendaraan bawaan.",
-      "cocok_untuk": [
-        "jalan",
-        "jalan raya",
-        "arteri",
-        "mobil",
-        "lalu lintas",
-        "transportasi",
-        "kota"
-      ],
-      "pakai": "const R = jalanRaya(ox, oz, {panjang:32,lebarLajur:3.15,median:true,aspal:\"#606775\",marka:\"#f5ead1\",beton:\"#b9b8b0\",arah:0,skala:1,tanah:true,tiang:true,pohon:true,lampu:false}); // panjang 12–40, lebarLajur 2.6–3.5; jalurMobil [{dari:[x,z],ke:[x,z]}] (lalu lintas kiri); koneksi 2 ujung {at:[x,z],arah,lebar}; pejalan [x,y,z] bahu luar, bukan trotoar; kamera.depan/serong/dekat {pos,lihat}; lampu(on); tanah:false untuk komposisi.",
-      "mood_disarankan": [
-        "siang",
-        "fajar",
-        "senja",
-        "malam"
-      ],
-      "uji": "uji/uji_jalan_batch3.js"
-    },
-    {
-      "id": "lokasi/jalan_perumahan",
-      "file": "bahan/lokasi/jalan_perumahan.js",
-      "jenis": "lokasi",
-      "ekspor": [
-        "jalanPerumahan"
-      ],
-      "deskripsi": "Jalan kompleks perumahan dua lajur, trotoar rendah, jalur rumput dan akses halaman bebas pagar. Cocok digabung rumah terpisah.",
-      "cocok_untuk": [
-        "jalan",
-        "perumahan",
-        "kompleks",
-        "permukiman",
-        "gang",
-        "tetangga",
-        "rumah"
-      ],
-      "pakai": "const R = jalanPerumahan(ox, oz, {panjang:30,lebarLajur:2.65,lebarTrotoar:1.4,markaTengah:true,aspal:\"#606775\",ubin:\"#d8c6ae\",arah:0,skala:1,tanah:true,tiang:true,pohon:true,lampu:false}); // panjang 12–40, lebarLajur 2.3–3, lebarTrotoar 1–2; jalurMobil [{dari:[x,z],ke:[x,z]}]; jalurPejalan [{dari:[x,y,z],ke:[x,y,z]}]; sisiRumah titik referensi tepi lahan, bukan pusat rumah: geser keluar sesuai ukuran rumah, gunakan tanah:false pada rumah; koneksi 2 ujung; pejalan [x,y,z], kamera.depan/serong/dekat; lampu(on).",
-      "mood_disarankan": [
-        "siang",
-        "fajar",
-        "senja",
-        "malam"
-      ],
-      "uji": "uji/uji_jalan_batch3.js"
-    },
-    {
-      "id": "lokasi/jalan_pedesaan",
-      "file": "bahan/lokasi/jalan_pedesaan.js",
-      "jenis": "lokasi",
-      "ekspor": [
-        "jalanPedesaan"
-      ],
-      "deskripsi": "Jalan desa kecil, permukaan tanah atau aspal, bahu rumput, parit dangkal dekoratif, semak dan pohon. Segmen lurus tanpa marka secara default.",
-      "cocok_untuk": [
-        "jalan",
-        "desa",
-        "kampung",
-        "pedesaan",
-        "tanah",
-        "pertanian",
-        "sawah"
-      ],
-      "pakai": "const R = jalanPedesaan(ox, oz, {panjang:32,lebar:3.8,permukaan:\"tanah\",warnaTanah:\"#c6a077\",aspal:\"#606775\",parit:true,pohon:true,tanah:true,arah:0,skala:1,markaTengah:false}); // panjang 12–40, lebar 2.8–5.2, permukaan tanah/aspal; parit dekoratif datar (bukan cekungan); markaTengah hanya untuk aspal; jalurMobil adalah referensi dua arah, untuk jalan sempit atur satu kendaraan bergantian; koneksi 2 ujung; pejalan [x,y,z] bahu, kamera.depan/serong/dekat; lampu(on) tidak mengubah apa pun (tidak ada lampu).",
-      "mood_disarankan": [
-        "siang",
-        "fajar",
-        "senja",
-        "malam"
-      ],
-      "uji": "uji/uji_jalan_batch3.js"
-    },
-    {
-      "id": "lokasi/persimpangan",
-      "file": "bahan/lokasi/persimpangan.js",
-      "jenis": "lokasi",
-      "ekspor": [
-        "persimpangan"
-      ],
-      "deskripsi": "Persimpangan empat arah dengan dua lajur per ruas, zebra cross, trotoar sudut dan lampu lalu lintas tiga warna opsional dengan siklus deterministik. Tanpa kendaraan bawaan.",
-      "cocok_untuk": [
-        "persimpangan",
-        "perempatan",
-        "lampu merah",
-        "lampu lalu lintas",
-        "zebra cross",
-        "menyeberang",
-        "jalan",
-        "kota"
-      ],
-      "pakai": "const R = persimpangan(ox, oz, {panjang:32,lebarLajur:3,sinyal:true,pohon:true,tiang:true,tanah:true,aspal:\"#606775\",marka:\"#f5ead1\",ubin:\"#d8c6ae\",arah:0,skala:1,lampu:false}); // panjang 24–35, lebarLajur 2.6–3.5; jalurMobil 4 jalur lurus (belum ada belokan); koneksi 4 arah; zebra [{dari:[x,z],ke:[x,z]}]; pejalan [x,y,z], kamera.depan/serong/dekat; lampu(on) lampu jalan, aturLampu(t detik) siklus 16 detik Z hijau 0–6, kuning 6–7, semua merah 7–8, X hijau 8–14, kuning 14–15, semua merah 15–16. Gemini mengatur berhenti/jalan kendaraan sendiri.",
-      "mood_disarankan": [
-        "siang",
-        "fajar",
-        "senja",
-        "malam"
-      ],
-      "uji": "uji/uji_jalan_batch3.js"
-    },
-    {
-      "id": "lokasi/trotoar_perkotaan",
-      "file": "bahan/lokasi/trotoar_perkotaan.js",
-      "jenis": "lokasi",
-      "ekspor": [
-        "trotoarPerkotaan"
-      ],
-      "deskripsi": "Trotoar perkotaan mandiri: jalur pejalan kaki lebar, ubin, kerb, strip tanaman, bangku, lampu, pot dan tempat sampah opsional. Tidak menambahkan jalan kendaraan.",
-      "cocok_untuk": [
-        "trotoar",
-        "jalan kaki",
-        "pedestrian",
-        "perkotaan",
-        "bangku",
-        "taman kota",
-        "jalan",
-        "kota"
-      ],
-      "pakai": "const R = trotoarPerkotaan(ox, oz, {panjang:30,lebar:2.8,ubin:\"#d8c6ae\",beton:\"#b9b8b0\",aksen:\"#ad7756\",pohon:true,tiang:true,bangku:true,tempatSampah:true,tanah:true,arah:0,skala:1,lampu:false}); // panjang 12–40, lebar 2.2–4.2; jalurPejalan [{dari:[x,y,z],ke:[x,y,z]}], duduk [[x,y,z]] jangkar bangku (engine belum punya pose duduk khusus); koneksi 2 ujung; pejalan [x,y,z], kamera.depan/serong/dekat; lampu(on); sambungkan di sisi jalan dengan posisi dan tanah:false.",
-      "mood_disarankan": [
-        "siang",
-        "fajar",
-        "senja",
-        "malam"
-      ],
-      "uji": "uji/uji_jalan_batch3.js"
-    },
-    {
       "id": "lokasi/preset_ayam_halaman_kampung",
       "file": "bahan/lokasi/preset_ayam_halaman_kampung.js",
       "jenis": "lokasi",
@@ -385,29 +254,79 @@
       "uji": "uji/uji_preset_luar_batch4.js"
     },
     {
-      "id": "lokasi/preset_jalan_depan_rumah",
-      "file": "bahan/lokasi/preset_jalan_depan_rumah.js",
-      "jenis": "lokasi",
+      "id": "dasar/tanah",
+      "file": "bahan/dasar/tanah.js",
+      "jenis": "dasar",
       "ekspor": [
-        "presetJalanDepanRumah"
+        "tanah"
       ],
-      "deskripsi": "Preset luar dengan jalan depan rumah, rumah modern di sisi jalan, halaman kecil berpagar, dan anchor aktivitas ayam/manusia di dekat rumah serta kendaraan di jalan.",
+      "deskripsi": "Alas dunia: tanah luas (min 160 m) + bukit horizon. Panggil sekali per lokasi.",
       "cocok_untuk": [
-        "jalan depan rumah",
-        "ayam",
-        "rumah",
-        "mobil",
-        "pagar",
-        "trotoar",
-        "lingkungan"
+        "semua lokasi luar",
+        "desa",
+        "kota",
+        "sawah",
+        "pantai"
       ],
-      "pakai": "const P = presetJalanDepanRumah(0, 0, { lampu:false }); // P.zonaAyamUtama [x,y,z], P.zonaAyamCadangan, P.zonaNarator, P.jalurAyam [...], P.jalurMobil [...], P.kamera.depan|serong|dekatAyam {pos,lihat}, P.lampu(true/false)",
+      "pakai": "tanah(ox, oz, { jenis:'rumput'|'tanah'|'pasir'|'sawah', bukit:true })"
+    },
+    {
+      "id": "potongan/pagar",
+      "file": "bahan/potongan/pagar.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "pagar"
+      ],
+      "deskripsi": "Pagar kayu lurus dari titik A ke B, arah bebas, celah pintu pagar opsional.",
+      "cocok_untuk": [
+        "pagar",
+        "halaman",
+        "rumah",
+        "kebun",
+        "kandang"
+      ],
+      "pakai": "const P = pagar([x1,z1], [x2,z2], { tinggi:1.1, warna:'#3f7f6a', celah:[0.4,0.55] }); // P.pintu [x,z]"
+    },
+    {
+      "id": "bangunan/rumah",
+      "file": "bahan/bangunan/rumah.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "rumah"
+      ],
+      "deskripsi": "Rumah sederhana bertiras (tanpa tanah/pagar/pohon): atap genteng, pintu, 2 jendela, lampu teras.",
+      "cocok_untuk": [
+        "rumah",
+        "keluarga",
+        "tetangga",
+        "malam",
+        "pulang"
+      ],
+      "pakai": "const R = rumah(x, z, { dinding, atap, kusen, lampu }); // R.subjek (wide), R.jejak, R.pintu [x,z], R.teras [x,y,z], R.lampu(on)"
+    },
+    {
+      "id": "preset/rumah_lengkap",
+      "file": "bahan/preset/rumah_lengkap.js",
+      "jenis": "preset",
+      "ekspor": [
+        "rumahLengkap"
+      ],
+      "deskripsi": "Rumah lengkap siap pakai: tanah, rumah, halaman, jalan setapak, pagar ber-pintu, pohon.",
+      "cocok_untuk": [
+        "rumah",
+        "halaman",
+        "kampung",
+        "ayam",
+        "keluarga"
+      ],
+      "pakai": "const R = rumahLengkap(ox, oz, { dinding, atap, kusen, lampu, pagar, pohon, tanah }); // R.subjek, R.halaman [xMin,zMin,xMax,zMax] area bebas, R.pintu, R.teras, R.pintuPagar, R.lampu(on)",
       "mood_disarankan": [
         "siang",
+        "fajar",
         "senja",
         "malam"
       ],
-      "uji": "uji/uji_preset_luar_batch4.js"
+      "uji": "uji/uji_rumah_lengkap.js"
     }
   ]
 }

@@ -191,6 +191,109 @@ function camKeys(t: number, keys: Key[]) {
   return { pos: L(a[1], b[1]), look: L(a[2], b[2]), fov: (a[3] ?? 40) + ((b[3] ?? 40) - (a[3] ?? 40)) * k };
 }
 
+// ---------------- juru kamera otomatis ----------------
+// AI cukup menyebut SIAPA yang dibidik dan JENIS shot; jarak kamera dihitung dari tinggi subjek supaya ukurannya pas di layar.
+/** subjek: at = titik kaki/alas [x,y,z], tinggi = tinggi subjek (m), lebar = lebar subjek (m, opsional; wajib untuk bangunan),
+ *  fokusX = geser titik bidik ke kepala untuk close-up (m, + = kanan layar depan) */
+export type Subjek = { at: V3; tinggi: number; lebar?: number; fokusX?: number };
+/** tinggi acuan subjek bawaan (meter) */
+export const TINGGI = { manusia: 1.9, anak: 1.45, ayam: 0.62, hewanKecil: 0.5, hewanSedang: 0.9, hewanBesar: 1.6, rumah: 5, gedung: 12 };
+export type JenisShot = "closeup" | "medium" | "full" | "wide";
+export type Gerakan = "dorong" | "mundur" | "putar" | "geser" | "diam" | "ikuti";
+/** [titik lihat (bagian dari tinggi subjek), tinggi yang terlihat di layar (kali tinggi subjek)] */
+const FRAME: Record<JenisShot, [number, number]> = { closeup: [0.72, 0.85], medium: [0.6, 1.1], full: [0.5, 1.5], wide: [0.42, 2.4] };
+export type BidikOpsi = { arah?: number; fov?: number; skala?: number; naik?: number; geserX?: number };
+/** kamera tidak boleh terhalang/menembus benda (dinding, pagar, tiang, pohon) di antara subjek dan kamera.
+ *  Lorong pandang dari subjek ke kamera diperiksa terhadap kotak semua benda dunia. Benda rendah (di bawah sepertiga bawah subjek:
+ *  pagar rendah, pot, semak) boleh ada di depan. Kalau terhalang: coba sudut lain / lebih tinggi; kalau tetap terhalang, kamera dimajukan. */
+function halangan(look: THREE.Vector3, pos: THREE.Vector3, V: number, pusat: THREE.Vector3, r: number, bawah: number): number {
+  scene.updateMatrixWorld(true);                                          // posisi benda yang baru dibuat belum dihitung sebelum render pertama
+  const dir = pos.clone().sub(look), d = dir.length(); dir.normalize();
+  const kotak: THREE.Box3[] = [], bb = new THREE.Box3();
+  scene.traverse((o: any) => {
+    if (!o.isMesh || !o.visible || !(o.layers.mask & 1) || o.userData?.tembus) return;
+    bb.setFromObject(o); const sz = bb.getSize(new THREE.Vector3());
+    if (sz.y < 0.06 && bb.max.y < 0.15) return;                         // lantai/tanah/jalan datar
+    if (Math.max(sz.x, sz.z) > 40) return;                                // tanah besar, bukit jauh
+    if (bb.distanceToPoint(pusat) < r) return;                            // bagian subjek itu sendiri
+    kotak.push(bb.clone());
+  });
+  const lw = (V * (W / H)) * 0.32, lh = V * 0.32, box = new THREE.Box3(), p = new THREE.Vector3();
+  for (let t = Math.max(0.3, r); t < d; t += 0.2) {
+    const k = (d - t) / d;                                                 // lorong menyempit ke arah kamera
+    p.copy(look).addScaledVector(dir, t);
+    box.min.set(p.x - lw * k - 0.15, Math.max(bawah, p.y - lh * k), p.z - lw * k - 0.15);
+    box.max.set(p.x + lw * k + 0.15, p.y + lh * k, p.z + lw * k + 0.15);
+    if (box.max.y > box.min.y && kotak.some((q) => q.intersectsBox(box))) return t;   // jarak halangan dari subjek
+  }
+  return -1;
+}
+/** hitung posisi kamera untuk membidik satu atau beberapa subjek. arah = derajat dari depan (+z), positif = dari kanan */
+export function bidik(s: Subjek | Subjek[], jenis: JenisShot = "medium", o: BidikOpsi = {}) {
+  const L = Array.isArray(s) ? s : [s];
+  const tinggi = Math.max(...L.map((x) => x.tinggi)), alas = Math.min(...L.map((x) => x.at[1]));
+  const cx = L.reduce((a, x) => a + x.at[0], 0) / L.length, cz = L.reduce((a, x) => a + x.at[2], 0) / L.length;
+  const span = Math.max(0, ...L.flatMap((a) => L.map((b) => Math.hypot(a.at[0] - b.at[0], a.at[2] - b.at[2]))));
+  const [ly, kv] = FRAME[jenis];
+  const fov = o.fov ?? 40, vf = THREE.MathUtils.degToRad(fov * (PORTRAIT ? 1 : 0.75)), aspect = W / H;
+  let V = tinggi * kv * (o.skala ?? 1);
+  if (L.length > 1) V = Math.max(V, (span + Math.max(0.8, tinggi * 0.45)) / (aspect * 0.92));   // semua subjek muat ke samping
+  const fx = L.length === 1 && jenis !== "wide" ? (L[0].fokusX ?? 0) * (jenis === "closeup" ? 1 : 0.5) : 0;
+  const look = new THREE.Vector3(cx + fx + (o.geserX ?? 0), alas + tinggi * ly, cz);
+  const d = V / 2 / Math.tan(vf / 2);
+  const r = Math.max(...L.map((x) => (x.lebar ? x.lebar * 0.7 : x.tinggi * 0.3))) + 0.1, rr = L.length > 1 ? Math.min(r, 0.6) : r;
+  const pusat = new THREE.Vector3(cx, alas + tinggi / 2, cz), bawah = Math.max(0.12, alas + tinggi * 0.35);
+  const posDari = (azD: number, elD: number) => {
+    const a = THREE.MathUtils.degToRad(azD), e = THREE.MathUtils.degToRad(elD);
+    const q = look.clone().add(new THREE.Vector3(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)).multiplyScalar(d));
+    q.y = Math.max(q.y, alas + 0.3); return q;
+  };
+  const az0 = o.arah ?? 15, el0 = (jenis === "wide" ? 12 : 4) + (o.naik ?? 0);
+  let pos: THREE.Vector3 | null = null, terbaik = { q: posDari(az0, el0), t: Infinity };
+  for (const [da, de] of [[0, 0], [25, 0], [-25, 0], [0, 14], [45, 6], [-45, 6], [0, 26], [90, 6], [-90, 6], [160, 6], [-160, 6], [180, 14]]) {   // kartu selalu menghadap kamera, jadi sudut belakang pun aman
+    const q = posDari(az0 + da, el0 + de), t = halangan(look, q, V, pusat, rr, bawah);
+    if (t < 0) { pos = q; break; }
+    if (t > terbaik.t || terbaik.t === Infinity) terbaik = { q, t };
+  }
+  if (!pos) { const dir = terbaik.q.clone().sub(look).normalize(); pos = look.clone().addScaledVector(dir, Math.max(0.6, terbaik.t - 0.4)); }
+  return { pos: pos.toArray() as V3, lihat: look.toArray() as V3, fov };
+}
+/** subjek siap pakai. flip = sama dengan flip saat menggambar kartu */
+export const subjekAyam = (at: V3, o: { flip?: boolean } = {}): Subjek => ({ at, tinggi: TINGGI.ayam, fokusX: (o.flip ? 1 : -1) * 0.09 });
+export const subjekManusia = (at: V3, who = ""): Subjek => ({ at, tinggi: who === "anak" ? TINGGI.anak : TINGGI.manusia });
+/** kunci kamera (Key[]) untuk satu shot dengan gerakan. ke = subjek tujuan untuk "ikuti" */
+export function gerak(s: Subjek | Subjek[], jenis: JenisShot, gerakan: Gerakan, dur: number, o: BidikOpsi & { ke?: Subjek | Subjek[] } = {}): Key[] {
+  const A = bidik(s, jenis, o), k = (t: number, b: { pos: V3; lihat: V3; fov: number }): Key => [t, b.pos, b.lihat, b.fov];
+  const sk = o.skala ?? 1, ar = o.arah ?? 15;
+  switch (gerakan) {
+    case "dorong": return [k(0, bidik(s, jenis, { ...o, skala: sk * 1.3 })), k(dur, A)];
+    case "mundur": return [k(0, A), k(dur, bidik(s, jenis, { ...o, skala: sk * 1.3 }))];
+    case "putar": return [k(0, A), k(dur, bidik(s, jenis, { ...o, arah: ar + (ar >= 0 ? -24 : 24) }))];
+    case "geser": { const V = (Array.isArray(s) ? s[0] : s).tinggi * 0.18; return [k(0, bidik(s, jenis, { ...o, geserX: -V })), k(dur, bidik(s, jenis, { ...o, geserX: V }))]; }
+    case "ikuti": return [k(0, A), k(dur, bidik(o.ke ?? s, jenis, o))];
+    default: return [k(0, bidik(s, jenis, { ...o, skala: sk * 1.05 })), k(dur, A)];
+  }
+}
+export type Beat = { subjek: Subjek | Subjek[]; jenis: JenisShot; gerakan?: Gerakan; arah?: number; ke?: Subjek | Subjek[] };
+/** pecah satu adegan [a,b] jadi beberapa shot (maks ±3,5 dtk) dengan sudut kamera bergantian.
+ *  beats = urutan bidikan yang diinginkan (diulang bila shot lebih banyak). pose menerima waktu lokal ADEGAN, bukan shot. */
+export function kameraOtomatis(o: { a: number; b: number; mood: keyof typeof MOODS; beats: Beat[]; pose: (lt: number, T: number) => void; maks?: number; az?: number; el?: number }): Shot[] {
+  const n = Math.max(1, Math.ceil((o.b - o.a) / (o.maks ?? 3.5) - 1e-6)), dt = (o.b - o.a) / n;
+  const pola: Gerakan[] = ["dorong", "putar", "geser", "dorong", "mundur"], arahPola = [15, -22, 28, -12, 20];
+  const out: Shot[] = [];
+  for (let i = 0; i < n; i++) {
+    const bt = o.beats[i % o.beats.length], off = i * dt;
+    const keys = gerak(bt.subjek, bt.jenis, bt.gerakan ?? pola[i % pola.length], dt, { arah: bt.arah ?? arahPola[i % arahPola.length], ke: bt.ke });
+    out.push({ a: o.a + off, b: o.a + off + dt, mood: o.mood, az: o.az, el: o.el, cInf: bt.jenis === "closeup" ? 12 : bt.jenis === "wide" ? 2 : 7, keys, pose: (lt, T) => o.pose(lt + off, T) });
+  }
+  return out;
+}
+/** ukur berapa bagian tinggi layar yang ditempati subjek dengan kamera saat ini (0..1+, >1 = terpotong). Untuk pengecekan otomatis */
+export function ukurLayar(s: Subjek) {
+  const a = new THREE.Vector3(...s.at).project(cam), b = new THREE.Vector3(s.at[0], s.at[1] + s.tinggi, s.at[2]).project(cam);
+  return { tinggi: Math.abs(b.y - a.y) / 2, tengahX: (a.x + 1) / 2, kaki: (1 - a.y) / 2, kepala: (1 - b.y) / 2 };
+}
+
 // ---------------- shot & render ----------------
 export type Shot = { a: number; b: number; mood: keyof typeof MOODS; cInf: number; keys: Key[]; az?: number; el?: number; pose: (lt: number, T: number) => void };
 export type Caption = [number, string, number?];
