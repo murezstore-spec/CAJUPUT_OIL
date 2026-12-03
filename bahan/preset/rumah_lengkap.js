@@ -18,11 +18,23 @@ export function rumahLengkap(ox = 0, oz = 0, opsi = {}) {
   if (opsi.pagar !== false) { const a = [ox - 7, PZ], b = [ox + 7, PZ], gx = R.pintu[0]; P = pagar(a, b, { warna: opsi.kusen, celah: [(gx - 1 - a[0]) / 14, (gx + 1 - a[0]) / 14] }); }
   if (opsi.pohon !== false) { tree(ox + 6.2, oz - 4.5, 1.3); tree(ox - 6.8, oz - 7.5, 1.15); }
   for (const [x, z, r] of [[-4.6, 3.2, 0.45], [4.2, 3.2, 0.5], [5.6, 3.1, 0.4]]) ball(r, M.leaf2, ox + x, r * 0.8, oz + z);
+  const pp = P?.pintu ? [P.pintu[0], P.pintu[1] + 0.8] : [R.pintu[0], PZ + 0.8];
+  const halaman = [ox - 5.5, oz + 0.6, ox + 5.5, oz + 3.2];
   return {
     ...R,
     /** area kosong untuk tokoh/hewan: [xMin, zMin, xMax, zMax] (bebas taruh di mana saja di dalamnya) */
-    halaman: [ox - 5.5, oz + 0.6, ox + 5.5, oz + 3.2],
-    pintuPagar: P?.pintu ? [P.pintu[0], P.pintu[1] + 0.8] : [R.pintu[0], PZ + 0.8],
+    halaman,
+    pintuPagar: pp,
     pagarZ: PZ,
+    // ---- KONTRAK PRESET v2 (dibaca sutradara AI) ----
+    /** area bernama: kotak [xMin, zMin, xMax, zMax] tempat tokoh boleh berdiri/berjalan */
+    area: { halaman, luarPagar: [ox - 6, PZ + 0.6, ox + 6, PZ + 3] },
+    /** titik bernama yang bisa dibidik kamera / dituju tokoh: { at:[x,y,z], tinggi, lebar? } */
+    titik: {
+      rumah: R.subjek,
+      pintu: { at: [R.pintu[0], 0.3, R.pintu[1]], tinggi: 2.4, lebar: 1.4 },
+      teras: { at: R.teras, tinggi: 1.9, lebar: 3 },
+      pintuPagar: { at: [pp[0], 0, pp[1] - 0.8], tinggi: 1.3, lebar: 2 },
+    },
   };
 }

@@ -326,7 +326,17 @@
         "senja",
         "malam"
       ],
-      "uji": "uji/uji_rumah_lengkap.js"
+      "uji": "uji/uji_rumah_lengkap.js",
+      "area": [
+        "halaman",
+        "luarPagar"
+      ],
+      "titik": [
+        "rumah",
+        "pintu",
+        "teras",
+        "pintuPagar"
+      ]
     }
   ]
 }

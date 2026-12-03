@@ -199,7 +199,7 @@ export type Subjek = { at: V3; tinggi: number; lebar?: number; fokusX?: number }
 /** tinggi acuan subjek bawaan (meter) */
 export const TINGGI = { manusia: 1.9, anak: 1.45, ayam: 0.62, hewanKecil: 0.5, hewanSedang: 0.9, hewanBesar: 1.6, rumah: 5, gedung: 12 };
 export type JenisShot = "closeup" | "medium" | "full" | "wide";
-export type Gerakan = "dorong" | "mundur" | "putar" | "geser" | "diam" | "ikuti";
+export type Gerakan = "dorong" | "mundur" | "putar" | "geser" | "diam" | "ikuti" | "pindah";
 /** [titik lihat (bagian dari tinggi subjek), tinggi yang terlihat di layar (kali tinggi subjek)] */
 const FRAME: Record<JenisShot, [number, number]> = { closeup: [0.72, 0.85], medium: [0.6, 1.1], full: [0.5, 1.5], wide: [0.42, 2.4] };
 export type BidikOpsi = { arah?: number; fov?: number; skala?: number; naik?: number; geserX?: number };
@@ -238,6 +238,7 @@ export function bidik(s: Subjek | Subjek[], jenis: JenisShot = "medium", o: Bidi
   const fov = o.fov ?? 40, vf = THREE.MathUtils.degToRad(fov * (PORTRAIT ? 1 : 0.75)), aspect = W / H;
   let V = tinggi * kv * (o.skala ?? 1);
   if (L.length > 1) V = Math.max(V, (span + Math.max(0.8, tinggi * 0.45)) / (aspect * 0.92));   // semua subjek muat ke samping
+  else if (L[0].lebar && jenis !== "closeup") V = Math.max(V, (L[0].lebar * 1.15) / aspect);         // benda/bangunan lebar: muat utuh ke samping
   const fx = L.length === 1 && jenis !== "wide" ? (L[0].fokusX ?? 0) * (jenis === "closeup" ? 1 : 0.5) : 0;
   const look = new THREE.Vector3(cx + fx + (o.geserX ?? 0), alas + tinggi * ly, cz);
   const d = V / 2 / Math.tan(vf / 2);
@@ -261,7 +262,7 @@ export function bidik(s: Subjek | Subjek[], jenis: JenisShot = "medium", o: Bidi
 /** subjek siap pakai. flip = sama dengan flip saat menggambar kartu */
 export const subjekAyam = (at: V3, o: { flip?: boolean } = {}): Subjek => ({ at, tinggi: TINGGI.ayam, fokusX: (o.flip ? 1 : -1) * 0.09 });
 export const subjekManusia = (at: V3, who = ""): Subjek => ({ at, tinggi: who === "anak" ? TINGGI.anak : TINGGI.manusia });
-/** kunci kamera (Key[]) untuk satu shot dengan gerakan. ke = subjek tujuan untuk "ikuti" */
+/** kunci kamera (Key[]) untuk satu shot dengan gerakan. ke = subjek tujuan untuk "ikuti" (kamera ikut bergerak bersama) dan "pindah" (kamera beralih ke B) */
 export function gerak(s: Subjek | Subjek[], jenis: JenisShot, gerakan: Gerakan, dur: number, o: BidikOpsi & { ke?: Subjek | Subjek[] } = {}): Key[] {
   const A = bidik(s, jenis, o), k = (t: number, b: { pos: V3; lihat: V3; fov: number }): Key => [t, b.pos, b.lihat, b.fov];
   const sk = o.skala ?? 1, ar = o.arah ?? 15;
@@ -271,6 +272,8 @@ export function gerak(s: Subjek | Subjek[], jenis: JenisShot, gerakan: Gerakan, 
     case "putar": return [k(0, A), k(dur, bidik(s, jenis, { ...o, arah: ar + (ar >= 0 ? -24 : 24) }))];
     case "geser": { const V = (Array.isArray(s) ? s[0] : s).tinggi * 0.18; return [k(0, bidik(s, jenis, { ...o, geserX: -V })), k(dur, bidik(s, jenis, { ...o, geserX: V }))]; }
     case "ikuti": return [k(0, A), k(dur, bidik(o.ke ?? s, jenis, o))];
+    // pindah: tahan di subjek A sebentar, lalu kamera beralih ke subjek B (misal: ayam → kandang)
+    case "pindah": { const B = bidik(o.ke ?? s, jenis, o); return [k(0, A), k(dur * 0.35, A), k(dur, B)]; }
     default: return [k(0, bidik(s, jenis, { ...o, skala: sk * 1.05 })), k(dur, A)];
   }
 }
