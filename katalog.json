@@ -2617,6 +2617,557 @@
         "malam"
       ],
       "uji": "uji/uji_infrastruktur_kota_02.js"
+    },
+    {
+      "id": "bangunan/rumah_kayu",
+      "file": "bahan/bangunan/rumah_kayu.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "rumahKayu"
+      ],
+      "deskripsi": "Rumah kayu panggung tradisional dengan teras dan tangga.",
+      "cocok_untuk": [
+        "rumah",
+        "kampung",
+        "panggung",
+        "desa"
+      ],
+      "pakai": "rumahKayu(x,z,{})"
+    },
+    {
+      "id": "potongan/jalan_desa",
+      "file": "bahan/potongan/lahan_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "jalanDesa"
+      ],
+      "deskripsi": "Jalan tanah dengan dua jejak roda.",
+      "cocok_untuk": [
+        "desa",
+        "jalan",
+        "kampung"
+      ],
+      "pakai": "jalanDesa(x,z,{})"
+    },
+    {
+      "id": "potongan/petak_sawah",
+      "file": "bahan/potongan/lahan_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "petakSawah"
+      ],
+      "deskripsi": "Sawah berair dengan rumpun padi dan pematang, opsi panen.",
+      "cocok_untuk": [
+        "sawah",
+        "padi",
+        "pertanian"
+      ],
+      "pakai": "petakSawah(x,z,{})"
+    },
+    {
+      "id": "potongan/kebun_sayur",
+      "file": "bahan/potongan/lahan_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "kebunSayur"
+      ],
+      "deskripsi": "Bedengan tanah dan barisan sayuran.",
+      "cocok_untuk": [
+        "kebun",
+        "sayur",
+        "petani"
+      ],
+      "pakai": "kebunSayur(x,z,{})"
+    },
+    {
+      "id": "potongan/kebun_buah",
+      "file": "bahan/potongan/lahan_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "kebunBuah"
+      ],
+      "deskripsi": "Kebun sembilan pohon buah dengan lorong.",
+      "cocok_untuk": [
+        "buah",
+        "kebun",
+        "perkebunan"
+      ],
+      "pakai": "kebunBuah(x,z,{})"
+    },
+    {
+      "id": "potongan/ladang_jagung",
+      "file": "bahan/potongan/lahan_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "ladangJagung"
+      ],
+      "deskripsi": "Barisan jagung dan tanah ladang.",
+      "cocok_untuk": [
+        "jagung",
+        "ladang",
+        "panen"
+      ],
+      "pakai": "ladangJagung(x,z,{})"
+    },
+    {
+      "id": "potongan/sumur_desa",
+      "file": "bahan/potongan/perabot_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "sumurDesa"
+      ],
+      "deskripsi": "Sumur batu dengan timba dan rangka kayu.",
+      "cocok_untuk": [
+        "sumur",
+        "air",
+        "desa"
+      ],
+      "pakai": "sumurDesa(x,z,{})"
+    },
+    {
+      "id": "potongan/pagar_bambu",
+      "file": "bahan/potongan/perabot_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "pagarBambu"
+      ],
+      "deskripsi": "Pagar bambu modular, arah dan panjang bisa diatur.",
+      "cocok_untuk": [
+        "pagar",
+        "bambu",
+        "kampung"
+      ],
+      "pakai": "pagarBambu(x,z,{})"
+    },
+    {
+      "id": "potongan/pohon_kelapa",
+      "file": "bahan/potongan/perabot_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "pohonKelapa"
+      ],
+      "deskripsi": "Pohon kelapa dengan pelepah dan buah.",
+      "cocok_untuk": [
+        "pesisir",
+        "kelapa",
+        "pantai"
+      ],
+      "pakai": "pohonKelapa(x,z,{})"
+    },
+    {
+      "id": "potongan/perahu_nelayan",
+      "file": "bahan/potongan/perabot_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "perahuNelayan"
+      ],
+      "deskripsi": "Perahu kayu bercadik statis.",
+      "cocok_untuk": [
+        "perahu",
+        "nelayan",
+        "pesisir"
+      ],
+      "pakai": "perahuNelayan(x,z,{})"
+    },
+    {
+      "id": "potongan/dermaga_kayu",
+      "file": "bahan/potongan/perabot_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "dermagaKayu"
+      ],
+      "deskripsi": "Dermaga papan kayu statis sebagai target kamera.",
+      "cocok_untuk": [
+        "dermaga",
+        "pesisir",
+        "nelayan"
+      ],
+      "pakai": "dermagaKayu(x,z,{})"
+    },
+    {
+      "id": "potongan/tumpukan_jerami",
+      "file": "bahan/potongan/perabot_desa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "tumpukanJerami"
+      ],
+      "deskripsi": "Tumpukan jerami kering.",
+      "cocok_untuk": [
+        "jerami",
+        "panen",
+        "peternakan"
+      ],
+      "pakai": "tumpukanJerami(x,z,{})"
+    },
+    {
+      "id": "bangunan/gubuk_sawah",
+      "file": "bahan/bangunan/bangunan_desa.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "gubukSawah"
+      ],
+      "deskripsi": "Gubuk kayu terbuka beratap pelana.",
+      "cocok_untuk": [
+        "gubuk",
+        "sawah",
+        "petani"
+      ],
+      "pakai": "gubukSawah(x,z,{})"
+    },
+    {
+      "id": "bangunan/kandang_ternak",
+      "file": "bahan/bangunan/bangunan_desa.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "kandangTernak"
+      ],
+      "deskripsi": "Kandang beratap dengan pagar, pintu terbuka dan palung pakan.",
+      "cocok_untuk": [
+        "kandang",
+        "ternak",
+        "peternakan"
+      ],
+      "pakai": "kandangTernak(x,z,{})"
+    },
+    {
+      "id": "bangunan/lumbung_padi",
+      "file": "bahan/bangunan/bangunan_desa.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "lumbungPadi"
+      ],
+      "deskripsi": "Bangunan kayu tertutup untuk menyimpan hasil panen.",
+      "cocok_untuk": [
+        "lumbung",
+        "padi",
+        "panen"
+      ],
+      "pakai": "lumbungPadi(x,z,{})"
+    },
+    {
+      "id": "bangunan/warung_desa",
+      "file": "bahan/bangunan/bangunan_desa.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "warungDesa"
+      ],
+      "deskripsi": "Warung kayu dengan konter terbuka.",
+      "cocok_untuk": [
+        "warung",
+        "desa",
+        "pasar"
+      ],
+      "pakai": "warungDesa(x,z,{})"
+    },
+    {
+      "id": "preset/perkampungan_desa",
+      "file": "bahan/preset/perkampungan_desa.js",
+      "jenis": "preset",
+      "ekspor": [
+        "perkampunganDesa"
+      ],
+      "deskripsi": "Kampung rumah panggung, sumur, warung dan jalan tanah dengan jaringan listrik.",
+      "cocok_untuk": [
+        "kampung",
+        "desa",
+        "keluarga",
+        "tetangga"
+      ],
+      "pakai": "const R = perkampunganDesa(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "jalan",
+        "halaman",
+        "depanWarung"
+      ],
+      "titik": [
+        "rumahKiri",
+        "rumahKanan",
+        "warung",
+        "sumur",
+        "tiang",
+        "kabel"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_01.js"
+    },
+    {
+      "id": "preset/persawahan_desa",
+      "file": "bahan/preset/persawahan_desa.js",
+      "jenis": "preset",
+      "ekspor": [
+        "persawahanDesa"
+      ],
+      "deskripsi": "Hamparan sawah berpematang, gubuk dan jalur petani.",
+      "cocok_untuk": [
+        "sawah",
+        "padi",
+        "panen",
+        "irigasi"
+      ],
+      "pakai": "const R = persawahanDesa(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "pematangTengah",
+        "jalanPetani"
+      ],
+      "titik": [
+        "sawahKiri",
+        "sawahKanan",
+        "gubuk",
+        "jerami",
+        "irigasi"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_01.js"
+    },
+    {
+      "id": "preset/perkebunan_desa",
+      "file": "bahan/preset/perkebunan_desa.js",
+      "jenis": "preset",
+      "ekspor": [
+        "perkebunanDesa"
+      ],
+      "deskripsi": "Kebun buah dan sayur berdampingan dengan gubuk dan jalan kebun.",
+      "cocok_untuk": [
+        "perkebunan",
+        "buah",
+        "sayur",
+        "petani"
+      ],
+      "pakai": "const R = perkebunanDesa(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "jalanKebun",
+        "lorong"
+      ],
+      "titik": [
+        "kebunBuah",
+        "kebunSayur",
+        "gubuk",
+        "sumur"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_02.js"
+    },
+    {
+      "id": "preset/peternakan_desa",
+      "file": "bahan/preset/peternakan_desa.js",
+      "jenis": "preset",
+      "ekspor": [
+        "peternakanDesa"
+      ],
+      "deskripsi": "Kandang, lumbung, palung pakan dan halaman peternakan tanpa hewan bawaan.",
+      "cocok_untuk": [
+        "peternakan",
+        "sapi",
+        "kambing",
+        "ayam",
+        "kandang"
+      ],
+      "pakai": "const R = peternakanDesa(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "halamanTernak",
+        "jalan",
+        "depanKandang"
+      ],
+      "titik": [
+        "kandangKiri",
+        "kandangKanan",
+        "lumbung",
+        "jerami",
+        "palung"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_02.js"
+    },
+    {
+      "id": "preset/jalan_pedesaan",
+      "file": "bahan/preset/jalan_pedesaan.js",
+      "jenis": "preset",
+      "ekspor": [
+        "jalanPedesaan"
+      ],
+      "deskripsi": "Jalan desa, rumah kayu, kebun kecil, tiang listrik dan pagar bambu.",
+      "cocok_untuk": [
+        "jalan desa",
+        "kampung",
+        "listrik",
+        "transportasi"
+      ],
+      "pakai": "const R = jalanPedesaan(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "jalan",
+        "sisiJalan"
+      ],
+      "titik": [
+        "jalan",
+        "rumahKiri",
+        "rumahKanan",
+        "tiang",
+        "kabel"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_03.js"
+    },
+    {
+      "id": "preset/desa_pesisir",
+      "file": "bahan/preset/desa_pesisir.js",
+      "jenis": "preset",
+      "ekspor": [
+        "desaPesisir"
+      ],
+      "deskripsi": "Permukiman pesisir, pantai, dermaga kayu dan perahu nelayan statis.",
+      "cocok_untuk": [
+        "desa pesisir",
+        "nelayan",
+        "pantai",
+        "perahu"
+      ],
+      "pakai": "const R = desaPesisir(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "pantai",
+        "jalurRumah"
+      ],
+      "titik": [
+        "rumahKiri",
+        "rumahKanan",
+        "dermaga",
+        "perahu",
+        "perahuDua",
+        "kelapa",
+        "laut"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_03.js"
+    },
+    {
+      "id": "preset/desa_pegunungan",
+      "file": "bahan/preset/desa_pegunungan.js",
+      "jenis": "preset",
+      "ekspor": [
+        "desaPegunungan"
+      ],
+      "deskripsi": "Desa kayu di kaki bukit lokal, kebun, jalan dan pepohonan.",
+      "cocok_untuk": [
+        "desa",
+        "gunung",
+        "pegunungan",
+        "perbukitan"
+      ],
+      "pakai": "const R = desaPegunungan(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "jalan",
+        "halaman"
+      ],
+      "titik": [
+        "rumahKiri",
+        "rumahKanan",
+        "kebun",
+        "bukit"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_04.js"
+    },
+    {
+      "id": "preset/ladang_pertanian",
+      "file": "bahan/preset/ladang_pertanian.js",
+      "jenis": "preset",
+      "ekspor": [
+        "ladangPertanian"
+      ],
+      "deskripsi": "Ladang jagung dan sayur dengan lumbung, gubuk dan sumur.",
+      "cocok_untuk": [
+        "ladang",
+        "jagung",
+        "pertanian",
+        "panen"
+      ],
+      "pakai": "const R = ladangPertanian(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "jalan",
+        "lorong"
+      ],
+      "titik": [
+        "jagung",
+        "sayur",
+        "gubuk",
+        "lumbung",
+        "sumur"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_04.js"
+    },
+    {
+      "id": "preset/pasar_desa",
+      "file": "bahan/preset/pasar_desa.js",
+      "jenis": "preset",
+      "ekspor": [
+        "pasarDesa"
+      ],
+      "deskripsi": "Pasar desa dengan lapak hasil kebun, warung, lorong pembeli dan sumur.",
+      "cocok_untuk": [
+        "pasar desa",
+        "warung",
+        "pedagang",
+        "belanja"
+      ],
+      "pakai": "const R = pasarDesa(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "lorongPasar",
+        "jalanMasuk"
+      ],
+      "titik": [
+        "warung",
+        "lapakSatu",
+        "lapakDua",
+        "lapakTiga",
+        "sumur"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_pedesaan_05.js"
     }
   ]
 }

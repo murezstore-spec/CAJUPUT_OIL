@@ -1,0 +1,459 @@
+{
+  "batch": "05-revisi-lingkungan",
+  "baseline_catalog_blob": "7ff23f452b862bd943531c8e25129c505eceebeb",
+  "baseline_count": 129,
+  "new_entries": 25,
+  "total_after_upload": 154,
+  "removed_from_unpublished_batch": [
+    "efek/padi",
+    "efek/jagung",
+    "efek/kelapa",
+    "efek/traktor",
+    "efek/sapi_desa",
+    "efek/kambing_desa",
+    "pemeran/petani_wanita"
+  ],
+  "syntax_pass": 18,
+  "relative_imports_checked": 67,
+  "new_catalog_exports_pass": 25,
+  "catalog_prefix_preserved": 129,
+  "resource_geometry_unchanged": true,
+  "prior_geometry_test_evidence": {
+    "status": "PASS pada paket awal; kode geometri tidak berubah, tidak dijalankan ulang",
+    "cases": [
+      {
+        "id": "bangunan/rumah_kayu",
+        "mode": "default",
+        "mesh": 98
+      },
+      {
+        "id": "bangunan/rumah_kayu",
+        "mode": "small/shift",
+        "mesh": 98
+      },
+      {
+        "id": "bangunan/rumah_kayu",
+        "mode": "large",
+        "mesh": 98
+      },
+      {
+        "id": "potongan/jalan_desa",
+        "mode": "default",
+        "mesh": 3
+      },
+      {
+        "id": "potongan/jalan_desa",
+        "mode": "small/shift",
+        "mesh": 3
+      },
+      {
+        "id": "potongan/jalan_desa",
+        "mode": "large",
+        "mesh": 3
+      },
+      {
+        "id": "potongan/petak_sawah",
+        "mode": "default",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/petak_sawah",
+        "mode": "small/shift",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/petak_sawah",
+        "mode": "large",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/kebun_sayur",
+        "mode": "default",
+        "mesh": 133
+      },
+      {
+        "id": "potongan/kebun_sayur",
+        "mode": "small/shift",
+        "mesh": 133
+      },
+      {
+        "id": "potongan/kebun_sayur",
+        "mode": "large",
+        "mesh": 133
+      },
+      {
+        "id": "potongan/kebun_buah",
+        "mode": "default",
+        "mesh": 64
+      },
+      {
+        "id": "potongan/kebun_buah",
+        "mode": "small/shift",
+        "mesh": 64
+      },
+      {
+        "id": "potongan/kebun_buah",
+        "mode": "large",
+        "mesh": 64
+      },
+      {
+        "id": "potongan/ladang_jagung",
+        "mode": "default",
+        "mesh": 145
+      },
+      {
+        "id": "potongan/ladang_jagung",
+        "mode": "small/shift",
+        "mesh": 145
+      },
+      {
+        "id": "potongan/ladang_jagung",
+        "mode": "large",
+        "mesh": 145
+      },
+      {
+        "id": "potongan/sumur_desa",
+        "mode": "default",
+        "mesh": 20
+      },
+      {
+        "id": "potongan/sumur_desa",
+        "mode": "small/shift",
+        "mesh": 20
+      },
+      {
+        "id": "potongan/sumur_desa",
+        "mode": "large",
+        "mesh": 20
+      },
+      {
+        "id": "potongan/pagar_bambu",
+        "mode": "default",
+        "mesh": 17
+      },
+      {
+        "id": "potongan/pagar_bambu",
+        "mode": "small/shift",
+        "mesh": 17
+      },
+      {
+        "id": "potongan/pagar_bambu",
+        "mode": "large",
+        "mesh": 17
+      },
+      {
+        "id": "potongan/pohon_kelapa",
+        "mode": "default",
+        "mesh": 11
+      },
+      {
+        "id": "potongan/pohon_kelapa",
+        "mode": "small/shift",
+        "mesh": 11
+      },
+      {
+        "id": "potongan/pohon_kelapa",
+        "mode": "large",
+        "mesh": 11
+      },
+      {
+        "id": "potongan/perahu_nelayan",
+        "mode": "default",
+        "mesh": 10
+      },
+      {
+        "id": "potongan/perahu_nelayan",
+        "mode": "small/shift",
+        "mesh": 10
+      },
+      {
+        "id": "potongan/perahu_nelayan",
+        "mode": "large",
+        "mesh": 10
+      },
+      {
+        "id": "potongan/dermaga_kayu",
+        "mode": "default",
+        "mesh": 25
+      },
+      {
+        "id": "potongan/dermaga_kayu",
+        "mode": "small/shift",
+        "mesh": 25
+      },
+      {
+        "id": "potongan/dermaga_kayu",
+        "mode": "large",
+        "mesh": 25
+      },
+      {
+        "id": "potongan/tumpukan_jerami",
+        "mode": "default",
+        "mesh": 14
+      },
+      {
+        "id": "potongan/tumpukan_jerami",
+        "mode": "small/shift",
+        "mesh": 14
+      },
+      {
+        "id": "potongan/tumpukan_jerami",
+        "mode": "large",
+        "mesh": 14
+      },
+      {
+        "id": "bangunan/gubuk_sawah",
+        "mode": "default",
+        "mesh": 17
+      },
+      {
+        "id": "bangunan/gubuk_sawah",
+        "mode": "small/shift",
+        "mesh": 17
+      },
+      {
+        "id": "bangunan/gubuk_sawah",
+        "mode": "large",
+        "mesh": 17
+      },
+      {
+        "id": "bangunan/kandang_ternak",
+        "mode": "default",
+        "mesh": 24
+      },
+      {
+        "id": "bangunan/kandang_ternak",
+        "mode": "small/shift",
+        "mesh": 24
+      },
+      {
+        "id": "bangunan/kandang_ternak",
+        "mode": "large",
+        "mesh": 24
+      },
+      {
+        "id": "bangunan/lumbung_padi",
+        "mode": "default",
+        "mesh": 21
+      },
+      {
+        "id": "bangunan/lumbung_padi",
+        "mode": "small/shift",
+        "mesh": 21
+      },
+      {
+        "id": "bangunan/lumbung_padi",
+        "mode": "large",
+        "mesh": 21
+      },
+      {
+        "id": "bangunan/warung_desa",
+        "mode": "default",
+        "mesh": 22
+      },
+      {
+        "id": "bangunan/warung_desa",
+        "mode": "small/shift",
+        "mesh": 22
+      },
+      {
+        "id": "bangunan/warung_desa",
+        "mode": "large",
+        "mesh": 22
+      },
+      {
+        "id": "preset/perkampungan_desa",
+        "mode": "default",
+        "mesh": 349,
+        "area": 3,
+        "points": 6
+      },
+      {
+        "id": "preset/perkampungan_desa",
+        "mode": "translated/no soil",
+        "mesh": 348,
+        "area": 3,
+        "points": 6
+      },
+      {
+        "id": "preset/perkampungan_desa",
+        "mode": "lamps",
+        "mesh": 349,
+        "area": 3,
+        "points": 6
+      },
+      {
+        "id": "preset/persawahan_desa",
+        "mode": "default",
+        "mesh": 48,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/persawahan_desa",
+        "mode": "translated/no soil",
+        "mesh": 47,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/persawahan_desa",
+        "mode": "lamps",
+        "mesh": 48,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/perkebunan_desa",
+        "mode": "default",
+        "mesh": 242,
+        "area": 2,
+        "points": 4
+      },
+      {
+        "id": "preset/perkebunan_desa",
+        "mode": "translated/no soil",
+        "mesh": 241,
+        "area": 2,
+        "points": 4
+      },
+      {
+        "id": "preset/perkebunan_desa",
+        "mode": "lamps",
+        "mesh": 242,
+        "area": 2,
+        "points": 4
+      },
+      {
+        "id": "preset/peternakan_desa",
+        "mode": "default",
+        "mesh": 116,
+        "area": 3,
+        "points": 5
+      },
+      {
+        "id": "preset/peternakan_desa",
+        "mode": "translated/no soil",
+        "mesh": 115,
+        "area": 3,
+        "points": 5
+      },
+      {
+        "id": "preset/peternakan_desa",
+        "mode": "lamps",
+        "mesh": 116,
+        "area": 3,
+        "points": 5
+      },
+      {
+        "id": "preset/jalan_pedesaan",
+        "mode": "default",
+        "mesh": 454,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/jalan_pedesaan",
+        "mode": "translated/no soil",
+        "mesh": 453,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/jalan_pedesaan",
+        "mode": "lamps",
+        "mesh": 454,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/desa_pesisir",
+        "mode": "default",
+        "mesh": 280,
+        "area": 2,
+        "points": 7
+      },
+      {
+        "id": "preset/desa_pesisir",
+        "mode": "translated/no soil",
+        "mesh": 279,
+        "area": 2,
+        "points": 7
+      },
+      {
+        "id": "preset/desa_pesisir",
+        "mode": "lamps",
+        "mesh": 280,
+        "area": 2,
+        "points": 7
+      },
+      {
+        "id": "preset/desa_pegunungan",
+        "mode": "default",
+        "mesh": 284,
+        "area": 2,
+        "points": 4
+      },
+      {
+        "id": "preset/desa_pegunungan",
+        "mode": "translated/no soil",
+        "mesh": 283,
+        "area": 2,
+        "points": 4
+      },
+      {
+        "id": "preset/desa_pegunungan",
+        "mode": "lamps",
+        "mesh": 284,
+        "area": 2,
+        "points": 4
+      },
+      {
+        "id": "preset/ladang_pertanian",
+        "mode": "default",
+        "mesh": 340,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/ladang_pertanian",
+        "mode": "translated/no soil",
+        "mesh": 339,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/ladang_pertanian",
+        "mode": "lamps",
+        "mesh": 340,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/pasar_desa",
+        "mode": "default",
+        "mesh": 326,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/pasar_desa",
+        "mode": "translated/no soil",
+        "mesh": 325,
+        "area": 2,
+        "points": 5
+      },
+      {
+        "id": "preset/pasar_desa",
+        "mode": "lamps",
+        "mesh": 326,
+        "area": 2,
+        "points": 5
+      }
+    ],
+    "max_mesh_sample": 454
+  },
+  "modified_story_harness": "NOT RUN",
+  "webgl": "NOT RUN",
+  "gemini_canvas": "NOT RUN"
+}
