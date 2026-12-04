@@ -1477,6 +1477,840 @@
         "malam"
       ],
       "uji": "uji/uji_sains_antariksa.js"
+    },
+    {
+      "id": "bangunan/rumah_modern",
+      "file": "bahan/bangunan/rumah_modern.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "rumahModern"
+      ],
+      "deskripsi": "Rumah modern minimalis tanpa tanah, pagar, atau halaman.",
+      "cocok_untuk": [
+        "rumah",
+        "modern",
+        "perumahan"
+      ],
+      "pakai": "const R = rumahModern(x,z,{skala:1,lampu:false}); // R.subjek, R.jejak, R.pintu, R.teras, R.lampu(on)"
+    },
+    {
+      "id": "bangunan/rumah_dua_lantai",
+      "file": "bahan/bangunan/rumah_dua_lantai.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "rumahDuaLantai"
+      ],
+      "deskripsi": "Rumah dua lantai dengan balkon tanpa tanah, pagar, atau halaman.",
+      "cocok_untuk": [
+        "rumah",
+        "balkon",
+        "perumahan"
+      ],
+      "pakai": "const R = rumahDuaLantai(x,z,{skala:1,lampu:false}); // R.subjek, R.jejak, R.pintu, R.teras, R.lampu(on)"
+    },
+    {
+      "id": "bangunan/rumah_mewah",
+      "file": "bahan/bangunan/rumah_mewah.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "rumahMewah"
+      ],
+      "deskripsi": "Rumah mewah berportiko tanpa tanah, pagar, atau halaman.",
+      "cocok_untuk": [
+        "rumah",
+        "mewah",
+        "villa"
+      ],
+      "pakai": "const R = rumahMewah(x,z,{skala:1,lampu:false}); // R.subjek, R.jejak, R.pintu, R.teras, R.lampu(on)"
+    },
+    {
+      "id": "bangunan/gedung_kantor",
+      "file": "bahan/bangunan/gedung_kantor.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "gedungKantor"
+      ],
+      "deskripsi": "Gedung kantor dengan menara kaca tanpa tanah, pagar, atau halaman.",
+      "cocok_untuk": [
+        "kantor",
+        "gedung",
+        "bisnis"
+      ],
+      "pakai": "const R = gedungKantor(x,z,{skala:1,lampu:false}); // R.subjek, R.jejak, R.pintu, R.teras, R.lampu(on)"
+    },
+    {
+      "id": "bangunan/gedung_sekolah",
+      "file": "bahan/bangunan/gedung_sekolah.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "gedungSekolah"
+      ],
+      "deskripsi": "Gedung sekolah dengan jam fasad tanpa tanah, pagar, atau halaman.",
+      "cocok_untuk": [
+        "sekolah",
+        "pendidikan",
+        "murid"
+      ],
+      "pakai": "const R = gedungSekolah(x,z,{skala:1,lampu:false}); // R.subjek, R.jejak, R.pintu, R.teras, R.lampu(on)"
+    },
+    {
+      "id": "bangunan/gedung_apartemen",
+      "file": "bahan/bangunan/gedung_apartemen.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "gedungApartemen"
+      ],
+      "deskripsi": "Gedung apartemen dengan balkon tanpa tanah, pagar, atau halaman.",
+      "cocok_untuk": [
+        "apartemen",
+        "hunian",
+        "gedung"
+      ],
+      "pakai": "const R = gedungApartemen(x,z,{skala:1,lampu:false}); // R.subjek, R.jejak, R.pintu, R.teras, R.lampu(on)"
+    },
+    {
+      "id": "potongan/jalan_kota",
+      "file": "bahan/potongan/jalan_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "jalanKota"
+      ],
+      "deskripsi": "Jalan aspal dua arah dengan marka dan trotoar rata tanah.",
+      "cocok_untuk": [
+        "jalan",
+        "aspal",
+        "trotoar",
+        "kota"
+      ],
+      "pakai": "const R = jalanKota(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/persimpangan_kota",
+      "file": "bahan/potongan/jalan_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "persimpanganKota"
+      ],
+      "deskripsi": "Persimpangan empat arah dengan zebra cross.",
+      "cocok_untuk": [
+        "persimpangan",
+        "zebra cross",
+        "lalu lintas"
+      ],
+      "pakai": "const R = persimpanganKota(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/lampu_jalan",
+      "file": "bahan/potongan/perabot_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "lampuJalan"
+      ],
+      "deskripsi": "Tiang lampu jalan, lampu dapat dinyalakan.",
+      "cocok_untuk": [
+        "lampu",
+        "jalan",
+        "malam"
+      ],
+      "pakai": "const R = lampuJalan(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/lampu_lalu_lintas",
+      "file": "bahan/potongan/perabot_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "lampuLaluLintas"
+      ],
+      "deskripsi": "Lampu lalu lintas merah kuning hijau, warna dapat dipilih.",
+      "cocok_untuk": [
+        "lampu merah",
+        "lalu lintas",
+        "persimpangan"
+      ],
+      "pakai": "const R = lampuLaluLintas(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/bangku_kota",
+      "file": "bahan/potongan/perabot_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "bangkuKota"
+      ],
+      "deskripsi": "Bangku taman kayu dengan rangka logam.",
+      "cocok_untuk": [
+        "bangku",
+        "taman",
+        "duduk"
+      ],
+      "pakai": "const R = bangkuKota(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/tempat_sampah_kota",
+      "file": "bahan/potongan/perabot_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "tempatSampahKota"
+      ],
+      "deskripsi": "Tempat sampah perkotaan.",
+      "cocok_untuk": [
+        "sampah",
+        "kebersihan",
+        "kota"
+      ],
+      "pakai": "const R = tempatSampahKota(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/halte_kota",
+      "file": "bahan/potongan/perabot_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "halteKota"
+      ],
+      "deskripsi": "Halte bus beratap dengan bangku dan panel kaca bergaya kartun.",
+      "cocok_untuk": [
+        "halte",
+        "bus",
+        "transportasi"
+      ],
+      "pakai": "const R = halteKota(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/air_mancur",
+      "file": "bahan/potongan/fasilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "airMancur"
+      ],
+      "deskripsi": "Kolam air mancur statis untuk taman kota.",
+      "cocok_untuk": [
+        "taman",
+        "kolam",
+        "air mancur"
+      ],
+      "pakai": "const R = airMancur(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/lapak_pasar",
+      "file": "bahan/potongan/fasilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "lapakPasar"
+      ],
+      "deskripsi": "Lapak beratap kain dengan keranjang buah dan sayuran.",
+      "cocok_untuk": [
+        "pasar",
+        "lapak",
+        "pedagang"
+      ],
+      "pakai": "const R = lapakPasar(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/rel_kereta",
+      "file": "bahan/potongan/fasilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "relKereta"
+      ],
+      "deskripsi": "Rel lurus dengan bantalan dan alas kerikil.",
+      "cocok_untuk": [
+        "rel",
+        "kereta",
+        "stasiun"
+      ],
+      "pakai": "const R = relKereta(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/peron_kereta",
+      "file": "bahan/potongan/fasilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "peronKereta"
+      ],
+      "deskripsi": "Peron beratap dengan marka batas aman.",
+      "cocok_untuk": [
+        "peron",
+        "stasiun",
+        "kereta"
+      ],
+      "pakai": "const R = peronKereta(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/mobil_statis",
+      "file": "bahan/potongan/kendaraan_statis.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "mobilStatis"
+      ],
+      "deskripsi": "Mobil statis 3D untuk parkir atau dekorasi jalan.",
+      "cocok_untuk": [
+        "mobil",
+        "parkir",
+        "jalan"
+      ],
+      "pakai": "const R = mobilStatis(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/bus_statis",
+      "file": "bahan/potongan/kendaraan_statis.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "busStatis"
+      ],
+      "deskripsi": "Bus statis 3D untuk halte dan terminal.",
+      "cocok_untuk": [
+        "bus",
+        "halte",
+        "transportasi"
+      ],
+      "pakai": "const R = busStatis(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/kereta_statis",
+      "file": "bahan/potongan/kendaraan_statis.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "keretaStatis"
+      ],
+      "deskripsi": "Dua gerbong kereta statis untuk peron.",
+      "cocok_untuk": [
+        "kereta",
+        "stasiun",
+        "peron"
+      ],
+      "pakai": "const R = keretaStatis(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "bangunan/ruko",
+      "file": "bahan/bangunan/ruko.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "ruko"
+      ],
+      "deskripsi": "Ruko dua lantai dengan etalase dan kanopi.",
+      "cocok_untuk": [
+        "ruko",
+        "toko",
+        "belanja"
+      ],
+      "pakai": "const R = ruko(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "bangunan/pabrik",
+      "file": "bahan/bangunan/pabrik.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "pabrik"
+      ],
+      "deskripsi": "Gedung industri dengan atap bergerigi dan cerobong.",
+      "cocok_untuk": [
+        "pabrik",
+        "industri",
+        "produksi"
+      ],
+      "pakai": "const R = pabrik(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "bangunan/stasiun",
+      "file": "bahan/bangunan/stasiun.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "stasiun"
+      ],
+      "deskripsi": "Gedung stasiun dengan pintu lebar, jam dan atap kanopi.",
+      "cocok_untuk": [
+        "stasiun",
+        "kereta",
+        "transportasi"
+      ],
+      "pakai": "const R = stasiun(x,z,{}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "preset/pusat_kota",
+      "file": "bahan/preset/pusat_kota.js",
+      "jenis": "preset",
+      "ekspor": [
+        "pusatKota"
+      ],
+      "deskripsi": "Pusat kota dengan kantor, apartemen, ruko, jalan dua arah dan plaza.",
+      "cocok_untuk": [
+        "kota",
+        "gedung",
+        "pusat kota",
+        "bisnis"
+      ],
+      "pakai": "const R = pusatKota(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "plaza",
+        "trotoar"
+      ],
+      "titik": [
+        "kantor",
+        "apartemen",
+        "toko",
+        "lampuJalan",
+        "bangku",
+        "mobil"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_01.js"
+    },
+    {
+      "id": "preset/komplek_perumahan",
+      "file": "bahan/preset/komplek_perumahan.js",
+      "jenis": "preset",
+      "ekspor": [
+        "komplekPerumahan"
+      ],
+      "deskripsi": "Kompleks tiga rumah berbeda dengan halaman, pagar, pohon dan jalan lingkungan.",
+      "cocok_untuk": [
+        "perumahan",
+        "rumah",
+        "tetangga",
+        "kompleks"
+      ],
+      "pakai": "const R = komplekPerumahan(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "halamanModern",
+        "halamanDuaLantai",
+        "halamanMewah",
+        "trotoar"
+      ],
+      "titik": [
+        "rumahModern",
+        "rumahDuaLantai",
+        "rumahMewah",
+        "pintuModern",
+        "pintuDuaLantai",
+        "pintuMewah",
+        "mobil"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_01.js"
+    },
+    {
+      "id": "preset/jalan_perkotaan",
+      "file": "bahan/preset/jalan_perkotaan.js",
+      "jenis": "preset",
+      "ekspor": [
+        "jalanPerkotaan"
+      ],
+      "deskripsi": "Jalan kota dengan trotoar, deretan ruko, halte, lampu, mobil dan bus statis.",
+      "cocok_untuk": [
+        "jalan kota",
+        "halte",
+        "trotoar",
+        "transportasi"
+      ],
+      "pakai": "const R = jalanPerkotaan(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "trotoar",
+        "depanToko",
+        "depanHalte"
+      ],
+      "titik": [
+        "toko",
+        "tokoDua",
+        "tokoTiga",
+        "halte",
+        "bus",
+        "mobil",
+        "lampuJalan"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_02.js"
+    },
+    {
+      "id": "preset/persimpangan_perkotaan",
+      "file": "bahan/preset/persimpangan_perkotaan.js",
+      "jenis": "preset",
+      "ekspor": [
+        "persimpanganPerkotaan"
+      ],
+      "deskripsi": "Persimpangan empat arah, zebra cross, lampu lalu lintas, dan bangunan di sudut.",
+      "cocok_untuk": [
+        "persimpangan",
+        "zebra cross",
+        "lampu merah",
+        "keselamatan jalan"
+      ],
+      "pakai": "const R = persimpanganPerkotaan(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "trotoarKiri",
+        "trotoarKanan",
+        "trotoarDepan",
+        "penyeberangan"
+      ],
+      "titik": [
+        "lampuMerah",
+        "lampuHijau",
+        "zebra",
+        "mobilKiri",
+        "mobilKanan",
+        "tokoKiri",
+        "tokoKanan"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_02.js"
+    },
+    {
+      "id": "preset/pasar_tradisional",
+      "file": "bahan/preset/pasar_tradisional.js",
+      "jenis": "preset",
+      "ekspor": [
+        "pasarTradisional"
+      ],
+      "deskripsi": "Pasar terbuka dengan dua baris lapak buah dan sayur serta lorong pembeli.",
+      "cocok_untuk": [
+        "pasar",
+        "belanja",
+        "pedagang",
+        "buah",
+        "sayur"
+      ],
+      "pakai": "const R = pasarTradisional(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "lorongPasar",
+        "jalurMasuk"
+      ],
+      "titik": [
+        "lapakBuah",
+        "lapakSayur",
+        "lapakKain",
+        "lapakSeberang",
+        "pintuPasar"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_03.js"
+    },
+    {
+      "id": "preset/taman_kota",
+      "file": "bahan/preset/taman_kota.js",
+      "jenis": "preset",
+      "ekspor": [
+        "tamanKota"
+      ],
+      "deskripsi": "Taman kota dengan kolam air mancur, jalur pejalan kaki, bangku, dan pepohonan.",
+      "cocok_untuk": [
+        "taman",
+        "rekreasi",
+        "jalan kaki",
+        "air mancur"
+      ],
+      "pakai": "const R = tamanKota(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "jalurDepan",
+        "jalurBelakang",
+        "jalurKiri",
+        "jalurKanan",
+        "depanKolam"
+      ],
+      "titik": [
+        "airMancur",
+        "bangku",
+        "bangkuBelakang",
+        "pohon",
+        "lampu"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_03.js"
+    },
+    {
+      "id": "preset/kawasan_industri",
+      "file": "bahan/preset/kawasan_industri.js",
+      "jenis": "preset",
+      "ekspor": [
+        "kawasanIndustri"
+      ],
+      "deskripsi": "Kawasan industri dengan dua pabrik, halaman bongkar muat, jalan akses dan pagar.",
+      "cocok_untuk": [
+        "industri",
+        "pabrik",
+        "pekerjaan",
+        "produksi"
+      ],
+      "pakai": "const R = kawasanIndustri(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "halamanPabrik",
+        "pintuMasuk"
+      ],
+      "titik": [
+        "pabrikKiri",
+        "pabrikKanan",
+        "pintuPabrik",
+        "cerobong",
+        "mobil"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_04.js"
+    },
+    {
+      "id": "preset/stasiun_kereta",
+      "file": "bahan/preset/stasiun_kereta.js",
+      "jenis": "preset",
+      "ekspor": [
+        "stasiunKereta"
+      ],
+      "deskripsi": "Stasiun kereta dengan gedung, peron beratap, rel, dan kereta berhenti.",
+      "cocok_untuk": [
+        "stasiun",
+        "kereta",
+        "peron",
+        "transportasi"
+      ],
+      "pakai": "const R = stasiunKereta(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "plaza",
+        "peronKiri",
+        "peronKanan"
+      ],
+      "titik": [
+        "gedungStasiun",
+        "pintuStasiun",
+        "peron",
+        "kereta",
+        "bangku"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_04.js"
+    },
+    {
+      "id": "preset/lingkungan_sekolah",
+      "file": "bahan/preset/lingkungan_sekolah.js",
+      "jenis": "preset",
+      "ekspor": [
+        "lingkunganSekolah"
+      ],
+      "deskripsi": "Sekolah dengan halaman upacara, lapangan olahraga, jalan dan pintu pagar.",
+      "cocok_untuk": [
+        "sekolah",
+        "murid",
+        "guru",
+        "olahraga"
+      ],
+      "pakai": "const R = lingkunganSekolah(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "halaman",
+        "lapangan",
+        "gerbang"
+      ],
+      "titik": [
+        "sekolah",
+        "pintuSekolah",
+        "lapangan",
+        "bangku",
+        "gerbang"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_05.js"
+    },
+    {
+      "id": "preset/kawasan_pertokoan",
+      "file": "bahan/preset/kawasan_pertokoan.js",
+      "jenis": "preset",
+      "ekspor": [
+        "kawasanPertokoan"
+      ],
+      "deskripsi": "Deretan ruko dengan etalase, plaza belanja, bangku dan tempat parkir.",
+      "cocok_untuk": [
+        "toko",
+        "ruko",
+        "belanja",
+        "parkir"
+      ],
+      "pakai": "const R = kawasanPertokoan(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "plazaBelanja",
+        "trotoar"
+      ],
+      "titik": [
+        "tokoSatu",
+        "tokoDua",
+        "tokoTiga",
+        "tokoEmpat",
+        "tokoLima",
+        "parkir",
+        "bangku"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_perkotaan_05.js"
+    },
+    {
+      "id": "efek/mobil",
+      "file": "bahan/efek/transportasi_kota.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMobil"
+      ],
+      "deskripsi": "Mobil pribadi tampak samping, roda berputar.",
+      "cocok_untuk": [
+        "mobil",
+        "jalan",
+        "transportasi"
+      ],
+      "pakai": "fxMobil(p,t,{})",
+      "uji": "uji/uji_transportasi_kota_01.js"
+    },
+    {
+      "id": "efek/bus",
+      "file": "bahan/efek/transportasi_kota.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBus"
+      ],
+      "deskripsi": "Bus kota dengan jendela dan roda berputar.",
+      "cocok_untuk": [
+        "bus",
+        "halte",
+        "transportasi umum"
+      ],
+      "pakai": "fxBus(p,t,{})",
+      "uji": "uji/uji_transportasi_kota_01.js"
+    },
+    {
+      "id": "efek/truk",
+      "file": "bahan/efek/transportasi_kota.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTruk"
+      ],
+      "deskripsi": "Truk pengangkut barang, roda berputar.",
+      "cocok_untuk": [
+        "truk",
+        "logistik",
+        "barang"
+      ],
+      "pakai": "fxTruk(p,t,{})",
+      "uji": "uji/uji_transportasi_kota_01.js"
+    },
+    {
+      "id": "efek/motor",
+      "file": "bahan/efek/transportasi_kota.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMotor"
+      ],
+      "deskripsi": "Sepeda motor tampak samping, roda berputar.",
+      "cocok_untuk": [
+        "motor",
+        "kendaraan",
+        "jalan"
+      ],
+      "pakai": "fxMotor(p,t,{})",
+      "uji": "uji/uji_transportasi_kota_01.js"
+    },
+    {
+      "id": "efek/sepeda",
+      "file": "bahan/efek/transportasi_kota.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSepeda"
+      ],
+      "deskripsi": "Sepeda dengan pedal dan roda berputar.",
+      "cocok_untuk": [
+        "sepeda",
+        "olahraga",
+        "transportasi"
+      ],
+      "pakai": "fxSepeda(p,t,{})",
+      "uji": "uji/uji_transportasi_kota_02.js"
+    },
+    {
+      "id": "efek/kereta",
+      "file": "bahan/efek/transportasi_kota.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKereta"
+      ],
+      "deskripsi": "Kereta penumpang tampak samping, roda berputar.",
+      "cocok_untuk": [
+        "kereta",
+        "stasiun",
+        "rel"
+      ],
+      "pakai": "fxKereta(p,t,{})",
+      "uji": "uji/uji_transportasi_kota_02.js"
+    },
+    {
+      "id": "efek/ambulans",
+      "file": "bahan/efek/transportasi_kota.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAmbulans"
+      ],
+      "deskripsi": "Ambulans generik dengan lampu berkedip.",
+      "cocok_untuk": [
+        "ambulans",
+        "darurat",
+        "rumah sakit"
+      ],
+      "pakai": "fxAmbulans(p,t,{})",
+      "uji": "uji/uji_transportasi_kota_02.js"
+    },
+    {
+      "id": "efek/lampu_lalu_lintas",
+      "file": "bahan/efek/transportasi_kota.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxLampuLaluLintas"
+      ],
+      "deskripsi": "Ilustrasi siklus merah, kuning, hijau (bukan durasi lalu lintas nyata).",
+      "cocok_untuk": [
+        "lampu lalu lintas",
+        "zebra cross",
+        "rambu"
+      ],
+      "pakai": "fxLampuLaluLintas(p,t,{})",
+      "uji": "uji/uji_transportasi_kota_02.js"
     }
   ]
 }

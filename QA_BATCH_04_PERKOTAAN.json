@@ -1,0 +1,601 @@
+{
+  "baseline_catalog_sha": "06906e9ab49308d27f86a25ff124975fdbb8278a",
+  "preserved": 74,
+  "new": 41,
+  "total": 115,
+  "syntax_checked": 31,
+  "geometry": [
+    {
+      "id": "bangunan/rumah_modern",
+      "mode": "default",
+      "mesh": 29
+    },
+    {
+      "id": "bangunan/rumah_modern",
+      "mode": "small/shift",
+      "mesh": 29
+    },
+    {
+      "id": "bangunan/rumah_modern",
+      "mode": "large",
+      "mesh": 29
+    },
+    {
+      "id": "bangunan/rumah_dua_lantai",
+      "mode": "default",
+      "mesh": 57
+    },
+    {
+      "id": "bangunan/rumah_dua_lantai",
+      "mode": "small/shift",
+      "mesh": 57
+    },
+    {
+      "id": "bangunan/rumah_dua_lantai",
+      "mode": "large",
+      "mesh": 57
+    },
+    {
+      "id": "bangunan/rumah_mewah",
+      "mode": "default",
+      "mesh": 35
+    },
+    {
+      "id": "bangunan/rumah_mewah",
+      "mode": "small/shift",
+      "mesh": 35
+    },
+    {
+      "id": "bangunan/rumah_mewah",
+      "mode": "large",
+      "mesh": 35
+    },
+    {
+      "id": "bangunan/gedung_kantor",
+      "mode": "default",
+      "mesh": 222
+    },
+    {
+      "id": "bangunan/gedung_kantor",
+      "mode": "small/shift",
+      "mesh": 92
+    },
+    {
+      "id": "bangunan/gedung_kantor",
+      "mode": "large",
+      "mesh": 417
+    },
+    {
+      "id": "bangunan/gedung_sekolah",
+      "mode": "default",
+      "mesh": 160
+    },
+    {
+      "id": "bangunan/gedung_sekolah",
+      "mode": "small/shift",
+      "mesh": 160
+    },
+    {
+      "id": "bangunan/gedung_sekolah",
+      "mode": "large",
+      "mesh": 160
+    },
+    {
+      "id": "bangunan/gedung_apartemen",
+      "mode": "default",
+      "mesh": 347
+    },
+    {
+      "id": "bangunan/gedung_apartemen",
+      "mode": "small/shift",
+      "mesh": 165
+    },
+    {
+      "id": "bangunan/gedung_apartemen",
+      "mode": "large",
+      "mesh": 529
+    },
+    {
+      "id": "potongan/jalan_kota",
+      "mode": "default",
+      "mesh": 50
+    },
+    {
+      "id": "potongan/jalan_kota",
+      "mode": "small/shift",
+      "mesh": 50
+    },
+    {
+      "id": "potongan/jalan_kota",
+      "mode": "large",
+      "mesh": 50
+    },
+    {
+      "id": "potongan/persimpangan_kota",
+      "mode": "default",
+      "mesh": 63
+    },
+    {
+      "id": "potongan/persimpangan_kota",
+      "mode": "small/shift",
+      "mesh": 63
+    },
+    {
+      "id": "potongan/persimpangan_kota",
+      "mode": "large",
+      "mesh": 63
+    },
+    {
+      "id": "potongan/lampu_jalan",
+      "mode": "default",
+      "mesh": 5
+    },
+    {
+      "id": "potongan/lampu_jalan",
+      "mode": "small/shift",
+      "mesh": 5
+    },
+    {
+      "id": "potongan/lampu_jalan",
+      "mode": "large",
+      "mesh": 5
+    },
+    {
+      "id": "potongan/lampu_lalu_lintas",
+      "mode": "default",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/lampu_lalu_lintas",
+      "mode": "small/shift",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/lampu_lalu_lintas",
+      "mode": "large",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/bangku_kota",
+      "mode": "default",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/bangku_kota",
+      "mode": "small/shift",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/bangku_kota",
+      "mode": "large",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/tempat_sampah_kota",
+      "mode": "default",
+      "mesh": 3
+    },
+    {
+      "id": "potongan/tempat_sampah_kota",
+      "mode": "small/shift",
+      "mesh": 3
+    },
+    {
+      "id": "potongan/tempat_sampah_kota",
+      "mode": "large",
+      "mesh": 3
+    },
+    {
+      "id": "potongan/halte_kota",
+      "mode": "default",
+      "mesh": 10
+    },
+    {
+      "id": "potongan/halte_kota",
+      "mode": "small/shift",
+      "mesh": 10
+    },
+    {
+      "id": "potongan/halte_kota",
+      "mode": "large",
+      "mesh": 10
+    },
+    {
+      "id": "potongan/air_mancur",
+      "mode": "default",
+      "mesh": 6
+    },
+    {
+      "id": "potongan/air_mancur",
+      "mode": "small/shift",
+      "mesh": 6
+    },
+    {
+      "id": "potongan/air_mancur",
+      "mode": "large",
+      "mesh": 6
+    },
+    {
+      "id": "potongan/lapak_pasar",
+      "mode": "default",
+      "mesh": 34
+    },
+    {
+      "id": "potongan/lapak_pasar",
+      "mode": "small/shift",
+      "mesh": 34
+    },
+    {
+      "id": "potongan/lapak_pasar",
+      "mode": "large",
+      "mesh": 34
+    },
+    {
+      "id": "potongan/rel_kereta",
+      "mode": "default",
+      "mesh": 67
+    },
+    {
+      "id": "potongan/rel_kereta",
+      "mode": "small/shift",
+      "mesh": 67
+    },
+    {
+      "id": "potongan/rel_kereta",
+      "mode": "large",
+      "mesh": 67
+    },
+    {
+      "id": "potongan/peron_kereta",
+      "mode": "default",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/peron_kereta",
+      "mode": "small/shift",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/peron_kereta",
+      "mode": "large",
+      "mesh": 9
+    },
+    {
+      "id": "potongan/mobil_statis",
+      "mode": "default",
+      "mesh": 17
+    },
+    {
+      "id": "potongan/mobil_statis",
+      "mode": "small/shift",
+      "mesh": 17
+    },
+    {
+      "id": "potongan/mobil_statis",
+      "mode": "large",
+      "mesh": 17
+    },
+    {
+      "id": "potongan/bus_statis",
+      "mode": "default",
+      "mesh": 25
+    },
+    {
+      "id": "potongan/bus_statis",
+      "mode": "small/shift",
+      "mesh": 25
+    },
+    {
+      "id": "potongan/bus_statis",
+      "mode": "large",
+      "mesh": 25
+    },
+    {
+      "id": "potongan/kereta_statis",
+      "mode": "default",
+      "mesh": 45
+    },
+    {
+      "id": "potongan/kereta_statis",
+      "mode": "small/shift",
+      "mesh": 45
+    },
+    {
+      "id": "potongan/kereta_statis",
+      "mode": "large",
+      "mesh": 45
+    },
+    {
+      "id": "bangunan/ruko",
+      "mode": "default",
+      "mesh": 17
+    },
+    {
+      "id": "bangunan/ruko",
+      "mode": "small/shift",
+      "mesh": 17
+    },
+    {
+      "id": "bangunan/ruko",
+      "mode": "large",
+      "mesh": 17
+    },
+    {
+      "id": "bangunan/pabrik",
+      "mode": "default",
+      "mesh": 20
+    },
+    {
+      "id": "bangunan/pabrik",
+      "mode": "small/shift",
+      "mesh": 20
+    },
+    {
+      "id": "bangunan/pabrik",
+      "mode": "large",
+      "mesh": 20
+    },
+    {
+      "id": "bangunan/stasiun",
+      "mode": "default",
+      "mesh": 14
+    },
+    {
+      "id": "bangunan/stasiun",
+      "mode": "small/shift",
+      "mesh": 14
+    },
+    {
+      "id": "bangunan/stasiun",
+      "mode": "large",
+      "mesh": 14
+    },
+    {
+      "id": "preset/pusat_kota",
+      "mode": "default",
+      "mesh": 695,
+      "area": 2,
+      "points": 6
+    },
+    {
+      "id": "preset/pusat_kota",
+      "mode": "translated/no soil",
+      "mesh": 694,
+      "area": 2,
+      "points": 6
+    },
+    {
+      "id": "preset/pusat_kota",
+      "mode": "lamps",
+      "mesh": 695,
+      "area": 2,
+      "points": 6
+    },
+    {
+      "id": "preset/komplek_perumahan",
+      "mode": "default",
+      "mesh": 269,
+      "area": 4,
+      "points": 7
+    },
+    {
+      "id": "preset/komplek_perumahan",
+      "mode": "translated/no soil",
+      "mesh": 268,
+      "area": 4,
+      "points": 7
+    },
+    {
+      "id": "preset/komplek_perumahan",
+      "mode": "lamps",
+      "mesh": 269,
+      "area": 4,
+      "points": 7
+    },
+    {
+      "id": "preset/jalan_perkotaan",
+      "mode": "default",
+      "mesh": 191,
+      "area": 3,
+      "points": 7
+    },
+    {
+      "id": "preset/jalan_perkotaan",
+      "mode": "translated/no soil",
+      "mesh": 190,
+      "area": 3,
+      "points": 7
+    },
+    {
+      "id": "preset/jalan_perkotaan",
+      "mode": "lamps",
+      "mesh": 191,
+      "area": 3,
+      "points": 7
+    },
+    {
+      "id": "preset/persimpangan_perkotaan",
+      "mode": "default",
+      "mesh": 176,
+      "area": 4,
+      "points": 7
+    },
+    {
+      "id": "preset/persimpangan_perkotaan",
+      "mode": "translated/no soil",
+      "mesh": 175,
+      "area": 4,
+      "points": 7
+    },
+    {
+      "id": "preset/persimpangan_perkotaan",
+      "mode": "lamps",
+      "mesh": 176,
+      "area": 4,
+      "points": 7
+    },
+    {
+      "id": "preset/pasar_tradisional",
+      "mode": "default",
+      "mesh": 468,
+      "area": 2,
+      "points": 5
+    },
+    {
+      "id": "preset/pasar_tradisional",
+      "mode": "translated/no soil",
+      "mesh": 467,
+      "area": 2,
+      "points": 5
+    },
+    {
+      "id": "preset/pasar_tradisional",
+      "mode": "lamps",
+      "mesh": 468,
+      "area": 2,
+      "points": 5
+    },
+    {
+      "id": "preset/taman_kota",
+      "mode": "default",
+      "mesh": 74,
+      "area": 5,
+      "points": 5
+    },
+    {
+      "id": "preset/taman_kota",
+      "mode": "translated/no soil",
+      "mesh": 73,
+      "area": 5,
+      "points": 5
+    },
+    {
+      "id": "preset/taman_kota",
+      "mode": "lamps",
+      "mesh": 74,
+      "area": 5,
+      "points": 5
+    },
+    {
+      "id": "preset/kawasan_industri",
+      "mode": "default",
+      "mesh": 175,
+      "area": 2,
+      "points": 5
+    },
+    {
+      "id": "preset/kawasan_industri",
+      "mode": "translated/no soil",
+      "mesh": 174,
+      "area": 2,
+      "points": 5
+    },
+    {
+      "id": "preset/kawasan_industri",
+      "mode": "lamps",
+      "mesh": 175,
+      "area": 2,
+      "points": 5
+    },
+    {
+      "id": "preset/stasiun_kereta",
+      "mode": "default",
+      "mesh": 159,
+      "area": 3,
+      "points": 5
+    },
+    {
+      "id": "preset/stasiun_kereta",
+      "mode": "translated/no soil",
+      "mesh": 158,
+      "area": 3,
+      "points": 5
+    },
+    {
+      "id": "preset/stasiun_kereta",
+      "mode": "lamps",
+      "mesh": 159,
+      "area": 3,
+      "points": 5
+    },
+    {
+      "id": "preset/lingkungan_sekolah",
+      "mode": "default",
+      "mesh": 293,
+      "area": 3,
+      "points": 5
+    },
+    {
+      "id": "preset/lingkungan_sekolah",
+      "mode": "translated/no soil",
+      "mesh": 292,
+      "area": 3,
+      "points": 5
+    },
+    {
+      "id": "preset/lingkungan_sekolah",
+      "mode": "lamps",
+      "mesh": 293,
+      "area": 3,
+      "points": 5
+    },
+    {
+      "id": "preset/kawasan_pertokoan",
+      "mode": "default",
+      "mesh": 213,
+      "area": 2,
+      "points": 7
+    },
+    {
+      "id": "preset/kawasan_pertokoan",
+      "mode": "translated/no soil",
+      "mesh": 212,
+      "area": 2,
+      "points": 7
+    },
+    {
+      "id": "preset/kawasan_pertokoan",
+      "mode": "lamps",
+      "mesh": 213,
+      "area": 2,
+      "points": 7
+    }
+  ],
+  "effects": [
+    {
+      "id": "efek/mobil",
+      "frames": 5
+    },
+    {
+      "id": "efek/bus",
+      "frames": 5
+    },
+    {
+      "id": "efek/truk",
+      "frames": 5
+    },
+    {
+      "id": "efek/motor",
+      "frames": 5
+    },
+    {
+      "id": "efek/sepeda",
+      "frames": 5
+    },
+    {
+      "id": "efek/kereta",
+      "frames": 5
+    },
+    {
+      "id": "efek/ambulans",
+      "frames": 5
+    },
+    {
+      "id": "efek/lampu_lalu_lintas",
+      "frames": 5
+    }
+  ],
+  "test_scripts": "7/7 PASS (mock scheduling)",
+  "webgl": "NOT RUN: context creation failed",
+  "gemini_canvas": "NOT RUN"
+}
