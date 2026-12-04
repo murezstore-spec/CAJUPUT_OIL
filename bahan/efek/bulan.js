@@ -19,7 +19,16 @@ function fase(p, t, k) {
   p.poly(bentuk,null,8);
 }
 export function fxBulanBaru(p,t,opsi={}){fase(p,t,0);}
-export function fxBulanSabit(p,t,opsi={}){fase(p,t,.24);}
-export function fxBulanSeparuh(p,t,opsi={}){fase(p,t,.5);}
-export function fxBulanCembung(p,t,opsi={}){fase(p,t,.77);}
+// Fase TERPOTONG (sabit, separuh, cembung): hanya bagian terang yang digambar (tanpa bola gelap), supaya di langit terlihat seperti bulan sabit kartun.
+function sabitPotong(p, k) {
+  const r=232, y=300, kiri=k<=.5?0:-r*(2*k-1), x=300-(r+kiri)/2, tepi=[];   // digeser supaya bentuk terang berada di tengah kartu
+  for(let i=0;i<=64;i++){const a=-Math.PI/2+i*Math.PI/64;tepi.push([x+r*Math.cos(a),y+r*Math.sin(a)]);}
+  for(let i=64;i>=0;i--){const a=-Math.PI/2+i*Math.PI/64;tepi.push([x+r*(1-2*k)*Math.cos(a),y+r*Math.sin(a)]);}
+  blob(p,tepi,'#ece6d3',r,8);
+  p.clip(tepi,()=>{for(const [dx,dy,s] of kawah){p.ell(x+dx,y+dy,s,s*.86,'#c9c6bd',3);p.arc(x+dx,y+dy,s*.77,s*.65,25,160,3,'#f6ecd5');}});
+  p.poly(tepi,null,8);
+}
+export function fxBulanSabit(p,t,opsi={}){sabitPotong(p,.3);}
+export function fxBulanSeparuh(p,t,opsi={}){sabitPotong(p,.5);}
+export function fxBulanCembung(p,t,opsi={}){sabitPotong(p,.77);}
 export function fxBulanPurnama(p,t,opsi={}){fase(p,t,1);}
