@@ -3168,6 +3168,2077 @@
         "malam"
       ],
       "uji": "uji/uji_pedesaan_05.js"
+    },
+    {
+      "id": "efek/kucing",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKucing"
+      ],
+      "deskripsi": "Kucing domestik untuk cerita hewan peliharaan.",
+      "cocok_untuk": [
+        "kucing",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxKucing(p,t,{})",
+      "uji": "uji/uji_hewan_basic_1.js"
+    },
+    {
+      "id": "efek/anjing",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAnjing"
+      ],
+      "deskripsi": "Anjing peliharaan dengan telinga terkulai.",
+      "cocok_untuk": [
+        "anjing",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxAnjing(p,t,{})",
+      "uji": "uji/uji_hewan_basic_1.js"
+    },
+    {
+      "id": "efek/ayam",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAyam"
+      ],
+      "deskripsi": "Ayam jantan sebagai ilustrasi; aktor ayam bawaan tetap tersedia.",
+      "cocok_untuk": [
+        "ayam",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxAyam(p,t,{})",
+      "uji": "uji/uji_hewan_basic_1.js"
+    },
+    {
+      "id": "efek/sapi",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSapi"
+      ],
+      "deskripsi": "Sapi ternak, ilustrasi mandiri.",
+      "cocok_untuk": [
+        "sapi",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxSapi(p,t,{})",
+      "uji": "uji/uji_hewan_basic_1.js"
+    },
+    {
+      "id": "efek/kambing",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKambing"
+      ],
+      "deskripsi": "Kambing ternak dengan tanduk dan janggut.",
+      "cocok_untuk": [
+        "kambing",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxKambing(p,t,{})",
+      "uji": "uji/uji_hewan_basic_1.js"
+    },
+    {
+      "id": "efek/burung",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBurung"
+      ],
+      "deskripsi": "Burung kecil dengan sayap dan paruh.",
+      "cocok_untuk": [
+        "burung",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBurung(p,t,{})",
+      "uji": "uji/uji_hewan_basic_1.js"
+    },
+    {
+      "id": "efek/ikan",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxIkan"
+      ],
+      "deskripsi": "Ikan bersirip untuk perairan dan anatomi dasar.",
+      "cocok_untuk": [
+        "ikan",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxIkan(p,t,{})",
+      "uji": "uji/uji_hewan_basic_2.js"
+    },
+    {
+      "id": "efek/ular",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxUlar"
+      ],
+      "deskripsi": "Ular melingkar dengan kepala, sisik dan lidah bercabang.",
+      "cocok_untuk": [
+        "ular",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxUlar(p,t,{})",
+      "uji": "uji/uji_hewan_basic_2.js"
+    },
+    {
+      "id": "efek/semut",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSemut"
+      ],
+      "deskripsi": "Semut dengan tiga segmen tubuh, enam kaki dan antena.",
+      "cocok_untuk": [
+        "semut",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxSemut(p,t,{})",
+      "uji": "uji/uji_hewan_basic_2.js"
+    },
+    {
+      "id": "efek/nyamuk",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxNyamuk"
+      ],
+      "deskripsi": "Nyamuk dengan sayap, belalai dan enam kaki.",
+      "cocok_untuk": [
+        "nyamuk",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxNyamuk(p,t,{})",
+      "uji": "uji/uji_hewan_basic_2.js"
+    },
+    {
+      "id": "efek/kupu_kupu",
+      "file": "bahan/efek/hewan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKupuKupu"
+      ],
+      "deskripsi": "Kupu-kupu dengan dua pasang sayap bermotif.",
+      "cocok_untuk": [
+        "kupu kupu",
+        "hewan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxKupuKupu(p,t,{})",
+      "uji": "uji/uji_hewan_basic_2.js"
+    },
+    {
+      "id": "efek/pohon",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPohon"
+      ],
+      "deskripsi": "Pohon berbatang dan tajuk daun.",
+      "cocok_untuk": [
+        "pohon",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxPohon(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_1.js"
+    },
+    {
+      "id": "efek/akar",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAkar"
+      ],
+      "deskripsi": "Akar tanaman bercabang, tanpa tanah.",
+      "cocok_untuk": [
+        "akar",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxAkar(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_1.js"
+    },
+    {
+      "id": "efek/batang",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBatang"
+      ],
+      "deskripsi": "Batang tanaman dengan ruas dan cabang.",
+      "cocok_untuk": [
+        "batang",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBatang(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_1.js"
+    },
+    {
+      "id": "efek/daun",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxDaun"
+      ],
+      "deskripsi": "Daun hijau dengan tulang daun.",
+      "cocok_untuk": [
+        "daun",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxDaun(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_1.js"
+    },
+    {
+      "id": "efek/bunga",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBunga"
+      ],
+      "deskripsi": "Bunga dengan kelopak, putik, batang dan daun.",
+      "cocok_untuk": [
+        "bunga",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBunga(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_1.js"
+    },
+    {
+      "id": "efek/biji",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBiji"
+      ],
+      "deskripsi": "Biji tumbuhan dengan kulit dan embrio pada potongan.",
+      "cocok_untuk": [
+        "biji",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBiji(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_1.js"
+    },
+    {
+      "id": "efek/padi",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPadi"
+      ],
+      "deskripsi": "Rumpun malai padi.",
+      "cocok_untuk": [
+        "padi",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxPadi(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_2.js"
+    },
+    {
+      "id": "efek/jagung",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxJagung"
+      ],
+      "deskripsi": "Tongkol jagung dengan biji dan kelobot.",
+      "cocok_untuk": [
+        "jagung",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxJagung(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_2.js"
+    },
+    {
+      "id": "efek/kelapa",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKelapa"
+      ],
+      "deskripsi": "Buah kelapa utuh dan potongan melintang.",
+      "cocok_untuk": [
+        "kelapa",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxKelapa(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_2.js"
+    },
+    {
+      "id": "efek/apel",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxApel"
+      ],
+      "deskripsi": "Buah apel dengan tangkai dan daun.",
+      "cocok_untuk": [
+        "apel",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxApel(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_2.js"
+    },
+    {
+      "id": "efek/pisang",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPisang"
+      ],
+      "deskripsi": "Sisir buah pisang dengan ujung tangkai.",
+      "cocok_untuk": [
+        "pisang",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxPisang(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_2.js"
+    },
+    {
+      "id": "efek/wortel",
+      "file": "bahan/efek/tanaman_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxWortel"
+      ],
+      "deskripsi": "Wortel dengan daun hijau dan akar oranye.",
+      "cocok_untuk": [
+        "wortel",
+        "tanaman basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxWortel(p,t,{})",
+      "uji": "uji/uji_tanaman_basic_2.js"
+    },
+    {
+      "id": "efek/bakteri_bulat",
+      "file": "bahan/efek/mikroorganisme_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBakteriBulat"
+      ],
+      "deskripsi": "Bakteri kokus berbentuk bulat dalam kelompok.",
+      "cocok_untuk": [
+        "bakteri bulat",
+        "mikroorganisme basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBakteriBulat(p,t,{})",
+      "uji": "uji/uji_mikroorganisme_basic.js"
+    },
+    {
+      "id": "efek/bakteri_batang",
+      "file": "bahan/efek/mikroorganisme_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBakteriBatang"
+      ],
+      "deskripsi": "Bakteri basil berbentuk batang dengan flagela.",
+      "cocok_untuk": [
+        "bakteri batang",
+        "mikroorganisme basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBakteriBatang(p,t,{})",
+      "uji": "uji/uji_mikroorganisme_basic.js"
+    },
+    {
+      "id": "efek/bakteri_spiral",
+      "file": "bahan/efek/mikroorganisme_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBakteriSpiral"
+      ],
+      "deskripsi": "Bakteri berbentuk spiral dengan beberapa lilitan.",
+      "cocok_untuk": [
+        "bakteri spiral",
+        "mikroorganisme basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBakteriSpiral(p,t,{})",
+      "uji": "uji/uji_mikroorganisme_basic.js"
+    },
+    {
+      "id": "efek/virus",
+      "file": "bahan/efek/mikroorganisme_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxVirus"
+      ],
+      "deskripsi": "Model virus beramplop dengan tonjolan protein.",
+      "cocok_untuk": [
+        "virus",
+        "mikroorganisme basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxVirus(p,t,{})",
+      "uji": "uji/uji_mikroorganisme_basic.js"
+    },
+    {
+      "id": "efek/jamur_mikro",
+      "file": "bahan/efek/mikroorganisme_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxJamurMikro"
+      ],
+      "deskripsi": "Hifa bercabang dengan spora jamur mikroskopis.",
+      "cocok_untuk": [
+        "jamur mikro",
+        "mikroorganisme basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxJamurMikro(p,t,{})",
+      "uji": "uji/uji_mikroorganisme_basic.js"
+    },
+    {
+      "id": "efek/amoeba",
+      "file": "bahan/efek/mikroorganisme_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAmoeba"
+      ],
+      "deskripsi": "Amoeba dengan pseudopodia, inti dan vakuola.",
+      "cocok_untuk": [
+        "amoeba",
+        "mikroorganisme basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxAmoeba(p,t,{})",
+      "uji": "uji/uji_mikroorganisme_basic.js"
+    },
+    {
+      "id": "efek/otak",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxOtak"
+      ],
+      "deskripsi": "Ilustrasi otak manusia dengan belahan dan lipatan korteks.",
+      "cocok_untuk": [
+        "otak",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxOtak(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_1.js"
+    },
+    {
+      "id": "efek/jantung",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxJantung"
+      ],
+      "deskripsi": "Jantung anatomi sederhana, pembuluh besar dan bilik.",
+      "cocok_untuk": [
+        "jantung",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxJantung(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_1.js"
+    },
+    {
+      "id": "efek/paru_paru",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxParuParu"
+      ],
+      "deskripsi": "Dua paru-paru dengan trakea dan bronkus.",
+      "cocok_untuk": [
+        "paru paru",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxParuParu(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_1.js"
+    },
+    {
+      "id": "efek/lambung",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxLambung"
+      ],
+      "deskripsi": "Lambung dengan esofagus dan bagian keluar ke usus.",
+      "cocok_untuk": [
+        "lambung",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxLambung(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_1.js"
+    },
+    {
+      "id": "efek/usus",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxUsus"
+      ],
+      "deskripsi": "Usus besar mengelilingi lilitan usus halus.",
+      "cocok_untuk": [
+        "usus",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxUsus(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_1.js"
+    },
+    {
+      "id": "efek/mata",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMata"
+      ],
+      "deskripsi": "Mata manusia tampak depan dengan iris dan pupil.",
+      "cocok_untuk": [
+        "mata",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxMata(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_1.js"
+    },
+    {
+      "id": "efek/telinga",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTelinga"
+      ],
+      "deskripsi": "Telinga luar manusia dengan lipatan dan liang telinga.",
+      "cocok_untuk": [
+        "telinga",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxTelinga(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_2.js"
+    },
+    {
+      "id": "efek/gigi",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGigi"
+      ],
+      "deskripsi": "Gigi geraham dengan mahkota dan dua akar.",
+      "cocok_untuk": [
+        "gigi",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxGigi(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_2.js"
+    },
+    {
+      "id": "efek/tulang",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTulang"
+      ],
+      "deskripsi": "Tulang panjang dengan dua ujung membulat.",
+      "cocok_untuk": [
+        "tulang",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxTulang(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_2.js"
+    },
+    {
+      "id": "efek/otot",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxOtot"
+      ],
+      "deskripsi": "Bundel serat otot dengan tendon di kedua ujung.",
+      "cocok_untuk": [
+        "otot",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxOtot(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_2.js"
+    },
+    {
+      "id": "efek/sel_darah_merah",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSelDarahMerah"
+      ],
+      "deskripsi": "Sel darah merah berbentuk cakram bikonkaf.",
+      "cocok_untuk": [
+        "sel darah merah",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxSelDarahMerah(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_2.js"
+    },
+    {
+      "id": "efek/sel_darah_putih",
+      "file": "bahan/efek/anatomi_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSelDarahPutih"
+      ],
+      "deskripsi": "Sel darah putih dengan inti berlobus.",
+      "cocok_untuk": [
+        "sel darah putih",
+        "anatomi basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxSelDarahPutih(p,t,{})",
+      "uji": "uji/uji_anatomi_basic_2.js"
+    },
+    {
+      "id": "efek/atom",
+      "file": "bahan/efek/partikel_ilmiah_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAtom"
+      ],
+      "deskripsi": "Model atom skematis dengan inti dan elektron; bukan lintasan fisik sebenarnya.",
+      "cocok_untuk": [
+        "atom",
+        "partikel ilmiah basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxAtom(p,t,{})",
+      "uji": "uji/uji_partikel_ilmiah_basic_1.js"
+    },
+    {
+      "id": "efek/proton",
+      "file": "bahan/efek/partikel_ilmiah_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxProton"
+      ],
+      "deskripsi": "Simbol proton bermuatan positif, model pedagogis.",
+      "cocok_untuk": [
+        "proton",
+        "partikel ilmiah basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxProton(p,t,{})",
+      "uji": "uji/uji_partikel_ilmiah_basic_1.js"
+    },
+    {
+      "id": "efek/neutron",
+      "file": "bahan/efek/partikel_ilmiah_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxNeutron"
+      ],
+      "deskripsi": "Simbol neutron tanpa muatan, model pedagogis.",
+      "cocok_untuk": [
+        "neutron",
+        "partikel ilmiah basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxNeutron(p,t,{})",
+      "uji": "uji/uji_partikel_ilmiah_basic_1.js"
+    },
+    {
+      "id": "efek/elektron",
+      "file": "bahan/efek/partikel_ilmiah_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxElektron"
+      ],
+      "deskripsi": "Simbol elektron bermuatan negatif, model pedagogis.",
+      "cocok_untuk": [
+        "elektron",
+        "partikel ilmiah basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxElektron(p,t,{})",
+      "uji": "uji/uji_partikel_ilmiah_basic_1.js"
+    },
+    {
+      "id": "efek/molekul_air",
+      "file": "bahan/efek/partikel_ilmiah_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMolekulAir"
+      ],
+      "deskripsi": "Model molekul H2O dengan dua hidrogen dan satu oksigen.",
+      "cocok_untuk": [
+        "molekul air",
+        "partikel ilmiah basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxMolekulAir(p,t,{})",
+      "uji": "uji/uji_partikel_ilmiah_basic_1.js"
+    },
+    {
+      "id": "efek/ion",
+      "file": "bahan/efek/partikel_ilmiah_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxIon"
+      ],
+      "deskripsi": "Ilustrasi kation dan anion berdampingan.",
+      "cocok_untuk": [
+        "ion",
+        "partikel ilmiah basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxIon(p,t,{})",
+      "uji": "uji/uji_partikel_ilmiah_basic_1.js"
+    },
+    {
+      "id": "efek/molekul_oksigen",
+      "file": "bahan/efek/partikel_ilmiah_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMolekulOksigen"
+      ],
+      "deskripsi": "Model molekul O2 dengan dua atom oksigen.",
+      "cocok_untuk": [
+        "molekul oksigen",
+        "partikel ilmiah basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxMolekulOksigen(p,t,{})",
+      "uji": "uji/uji_partikel_ilmiah_basic_2.js"
+    },
+    {
+      "id": "efek/molekul_karbon_dioksida",
+      "file": "bahan/efek/partikel_ilmiah_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMolekulKarbonDioksida"
+      ],
+      "deskripsi": "Model linear CO2 dengan dua oksigen dan satu karbon.",
+      "cocok_untuk": [
+        "molekul karbon dioksida",
+        "partikel ilmiah basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxMolekulKarbonDioksida(p,t,{})",
+      "uji": "uji/uji_partikel_ilmiah_basic_2.js"
+    },
+    {
+      "id": "efek/api",
+      "file": "bahan/efek/partikel_visual_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxApi"
+      ],
+      "deskripsi": "Nyala api mandiri, berkelip ringan.",
+      "cocok_untuk": [
+        "api",
+        "partikel visual basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxApi(p,t,{})",
+      "uji": "uji/uji_partikel_visual_basic.js"
+    },
+    {
+      "id": "efek/asap",
+      "file": "bahan/efek/partikel_visual_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAsap"
+      ],
+      "deskripsi": "Gumpalan asap mandiri, bergerak perlahan.",
+      "cocok_untuk": [
+        "asap",
+        "partikel visual basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxAsap(p,t,{})",
+      "uji": "uji/uji_partikel_visual_basic.js"
+    },
+    {
+      "id": "efek/debu",
+      "file": "bahan/efek/partikel_visual_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxDebu"
+      ],
+      "deskripsi": "Kumpulan debu kecil, ilustrasi partikel tersuspensi.",
+      "cocok_untuk": [
+        "debu",
+        "partikel visual basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxDebu(p,t,{})",
+      "uji": "uji/uji_partikel_visual_basic.js"
+    },
+    {
+      "id": "efek/gelembung",
+      "file": "bahan/efek/partikel_visual_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGelembung"
+      ],
+      "deskripsi": "Gelembung udara atau sabun dengan highlight.",
+      "cocok_untuk": [
+        "gelembung",
+        "partikel visual basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxGelembung(p,t,{})",
+      "uji": "uji/uji_partikel_visual_basic.js"
+    },
+    {
+      "id": "efek/percikan_api",
+      "file": "bahan/efek/partikel_visual_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPercikanApi"
+      ],
+      "deskripsi": "Percikan kecil panas, berkelip deterministik.",
+      "cocok_untuk": [
+        "percikan api",
+        "partikel visual basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxPercikanApi(p,t,{})",
+      "uji": "uji/uji_partikel_visual_basic.js"
+    },
+    {
+      "id": "efek/tetes_air",
+      "file": "bahan/efek/partikel_visual_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTetesAir"
+      ],
+      "deskripsi": "Tetes air berbentuk bulat meruncing dengan highlight.",
+      "cocok_untuk": [
+        "tetes air",
+        "partikel visual basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxTetesAir(p,t,{})",
+      "uji": "uji/uji_partikel_visual_basic.js"
+    },
+    {
+      "id": "efek/nasi",
+      "file": "bahan/efek/makanan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxNasi"
+      ],
+      "deskripsi": "Semangkuk nasi putih dengan butiran terlihat.",
+      "cocok_untuk": [
+        "nasi",
+        "makanan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxNasi(p,t,{})",
+      "uji": "uji/uji_makanan_basic_1.js"
+    },
+    {
+      "id": "efek/roti",
+      "file": "bahan/efek/makanan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxRoti"
+      ],
+      "deskripsi": "Dua irisan roti tawar dengan kerak kecokelatan.",
+      "cocok_untuk": [
+        "roti",
+        "makanan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxRoti(p,t,{})",
+      "uji": "uji/uji_makanan_basic_1.js"
+    },
+    {
+      "id": "efek/telur",
+      "file": "bahan/efek/makanan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTelur"
+      ],
+      "deskripsi": "Telur ayam utuh dan belahan telur rebus.",
+      "cocok_untuk": [
+        "telur",
+        "makanan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxTelur(p,t,{})",
+      "uji": "uji/uji_makanan_basic_1.js"
+    },
+    {
+      "id": "efek/susu",
+      "file": "bahan/efek/makanan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSusu"
+      ],
+      "deskripsi": "Susu dalam gelas bening tanpa merek.",
+      "cocok_untuk": [
+        "susu",
+        "makanan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxSusu(p,t,{})",
+      "uji": "uji/uji_makanan_basic_1.js"
+    },
+    {
+      "id": "efek/daging",
+      "file": "bahan/efek/makanan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxDaging"
+      ],
+      "deskripsi": "Potongan daging mentah bertekstur dan lemak.",
+      "cocok_untuk": [
+        "daging",
+        "makanan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxDaging(p,t,{})",
+      "uji": "uji/uji_makanan_basic_1.js"
+    },
+    {
+      "id": "efek/popcorn",
+      "file": "bahan/efek/makanan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPopcorn"
+      ],
+      "deskripsi": "Wadah popcorn matang dan biji mengembang.",
+      "cocok_untuk": [
+        "popcorn",
+        "makanan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxPopcorn(p,t,{})",
+      "uji": "uji/uji_makanan_basic_1.js"
+    },
+    {
+      "id": "efek/mi",
+      "file": "bahan/efek/makanan_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMi"
+      ],
+      "deskripsi": "Semangkuk mi dengan untaian, tanpa merek.",
+      "cocok_untuk": [
+        "mi",
+        "makanan basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxMi(p,t,{})",
+      "uji": "uji/uji_makanan_basic_2.js"
+    },
+    {
+      "id": "efek/hp",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxHp"
+      ],
+      "deskripsi": "Ponsel pintar tanpa merek.",
+      "cocok_untuk": [
+        "hp",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxHp(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_1.js"
+    },
+    {
+      "id": "efek/komputer",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKomputer"
+      ],
+      "deskripsi": "Monitor komputer desktop dan keyboard.",
+      "cocok_untuk": [
+        "komputer",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxKomputer(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_1.js"
+    },
+    {
+      "id": "efek/tv",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTv"
+      ],
+      "deskripsi": "Televisi layar datar dengan kaki penyangga.",
+      "cocok_untuk": [
+        "tv",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxTv(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_1.js"
+    },
+    {
+      "id": "efek/buku",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBuku"
+      ],
+      "deskripsi": "Buku terbuka dengan halaman dan sampul.",
+      "cocok_untuk": [
+        "buku",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBuku(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_1.js"
+    },
+    {
+      "id": "efek/gelas",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGelas"
+      ],
+      "deskripsi": "Gelas transparan berisi air.",
+      "cocok_untuk": [
+        "gelas",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxGelas(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_1.js"
+    },
+    {
+      "id": "efek/piring",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPiring"
+      ],
+      "deskripsi": "Piring keramik bundar dengan tepi.",
+      "cocok_untuk": [
+        "piring",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxPiring(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_1.js"
+    },
+    {
+      "id": "efek/sendok",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSendok"
+      ],
+      "deskripsi": "Sendok makan dengan cekungan dan gagang.",
+      "cocok_untuk": [
+        "sendok",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxSendok(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_2.js"
+    },
+    {
+      "id": "efek/jam",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxJam"
+      ],
+      "deskripsi": "Jam analog dinding dengan jarum.",
+      "cocok_untuk": [
+        "jam",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxJam(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_2.js"
+    },
+    {
+      "id": "efek/baterai",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBaterai"
+      ],
+      "deskripsi": "Baterai silinder generik dengan terminal positif dan negatif.",
+      "cocok_untuk": [
+        "baterai",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBaterai(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_2.js"
+    },
+    {
+      "id": "efek/bohlam",
+      "file": "bahan/efek/benda_umum_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBohlam"
+      ],
+      "deskripsi": "Bohlam lampu dengan filamen dan ulir.",
+      "cocok_untuk": [
+        "bohlam",
+        "benda umum basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxBohlam(p,t,{})",
+      "uji": "uji/uji_benda_umum_basic_2.js"
+    },
+    {
+      "id": "efek/awan",
+      "file": "bahan/efek/cuaca_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAwan"
+      ],
+      "deskripsi": "Gumpalan awan cerah mandiri.",
+      "cocok_untuk": [
+        "awan",
+        "cuaca basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxAwan(p,t,{})",
+      "uji": "uji/uji_cuaca_basic_1.js"
+    },
+    {
+      "id": "efek/hujan",
+      "file": "bahan/efek/cuaca_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxHujan"
+      ],
+      "deskripsi": "Awan hujan dengan tetesan yang bergerak turun.",
+      "cocok_untuk": [
+        "hujan",
+        "cuaca basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxHujan(p,t,{})",
+      "uji": "uji/uji_cuaca_basic_1.js"
+    },
+    {
+      "id": "efek/petir",
+      "file": "bahan/efek/cuaca_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPetir"
+      ],
+      "deskripsi": "Kilat bercabang berbentuk zig-zag.",
+      "cocok_untuk": [
+        "petir",
+        "cuaca basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxPetir(p,t,{})",
+      "uji": "uji/uji_cuaca_basic_1.js"
+    },
+    {
+      "id": "efek/angin",
+      "file": "bahan/efek/cuaca_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAngin"
+      ],
+      "deskripsi": "Garis aliran angin dan daun terbawa.",
+      "cocok_untuk": [
+        "angin",
+        "cuaca basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxAngin(p,t,{})",
+      "uji": "uji/uji_cuaca_basic_1.js"
+    },
+    {
+      "id": "efek/kabut",
+      "file": "bahan/efek/cuaca_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKabut"
+      ],
+      "deskripsi": "Lapisan kabut rendah tanpa latar.",
+      "cocok_untuk": [
+        "kabut",
+        "cuaca basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxKabut(p,t,{})",
+      "uji": "uji/uji_cuaca_basic_1.js"
+    },
+    {
+      "id": "efek/salju",
+      "file": "bahan/efek/cuaca_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSalju"
+      ],
+      "deskripsi": "Keping salju enam cabang, ilustrasi kristal es.",
+      "cocok_untuk": [
+        "salju",
+        "cuaca basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxSalju(p,t,{})",
+      "uji": "uji/uji_cuaca_basic_1.js"
+    },
+    {
+      "id": "efek/pelangi",
+      "file": "bahan/efek/cuaca_basic.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPelangi"
+      ],
+      "deskripsi": "Busur pelangi tujuh warna.",
+      "cocok_untuk": [
+        "pelangi",
+        "cuaca basic",
+        "ilustrasi"
+      ],
+      "pakai": "fxPelangi(p,t,{})",
+      "uji": "uji/uji_cuaca_basic_2.js"
+    },
+    {
+      "id": "pemeran/dokter",
+      "file": "bahan/pemeran/dokter.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "dokter"
+      ],
+      "deskripsi": "Dokter dengan jas terang dan kacamata.",
+      "cocok_untuk": [
+        "dokter",
+        "pemeran",
+        "manusia"
+      ],
+      "pakai": "act(kartu,\"dokter\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_basic_1.js"
+    },
+    {
+      "id": "pemeran/polisi",
+      "file": "bahan/pemeran/polisi.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "polisi"
+      ],
+      "deskripsi": "Petugas polisi generik, tanpa insignia resmi.",
+      "cocok_untuk": [
+        "polisi",
+        "pemeran",
+        "manusia"
+      ],
+      "pakai": "act(kartu,\"polisi\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_basic_1.js"
+    },
+    {
+      "id": "pemeran/nenek",
+      "file": "bahan/pemeran/nenek.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "nenek"
+      ],
+      "deskripsi": "Nenek dengan kerudung dan pakaian sederhana.",
+      "cocok_untuk": [
+        "nenek",
+        "pemeran",
+        "manusia"
+      ],
+      "pakai": "act(kartu,\"nenek\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_basic_1.js"
+    },
+    {
+      "id": "pemeran/kakek",
+      "file": "bahan/pemeran/kakek.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "kakek"
+      ],
+      "deskripsi": "Kakek dengan rambut abu dan kacamata.",
+      "cocok_untuk": [
+        "kakek",
+        "pemeran",
+        "manusia"
+      ],
+      "pakai": "act(kartu,\"kakek\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_basic_1.js"
+    },
+    {
+      "id": "pemeran/pekerja",
+      "file": "bahan/pemeran/pekerja.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "pekerja"
+      ],
+      "deskripsi": "Pekerja umum berpakaian kerja.",
+      "cocok_untuk": [
+        "pekerja",
+        "pemeran",
+        "manusia"
+      ],
+      "pakai": "act(kartu,\"pekerja\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_basic_2.js"
+    },
+    {
+      "id": "pemeran/pedagang",
+      "file": "bahan/pemeran/pedagang.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "pedagang"
+      ],
+      "deskripsi": "Pedagang dengan pakaian sehari-hari.",
+      "cocok_untuk": [
+        "pedagang",
+        "pemeran",
+        "manusia"
+      ],
+      "pakai": "act(kartu,\"pedagang\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_basic_2.js"
+    },
+    {
+      "id": "pemeran/petani_wanita",
+      "file": "bahan/pemeran/petani_wanita.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "petaniWanita"
+      ],
+      "deskripsi": "Petani wanita berpakaian kerja dan kerudung.",
+      "cocok_untuk": [
+        "petani wanita",
+        "pemeran",
+        "manusia"
+      ],
+      "pakai": "act(kartu,\"petani_wanita\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_basic_2.js"
+    },
+    {
+      "id": "potongan/pohon_hutan",
+      "file": "bahan/potongan/bentang_alam_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "pohonHutan"
+      ],
+      "deskripsi": "Pohon tinggi pembentuk hutan, tajuk bertingkat.",
+      "cocok_untuk": [
+        "pohon hutan",
+        "alam",
+        "lingkungan"
+      ],
+      "pakai": "pohonHutan(x,z,{})"
+    },
+    {
+      "id": "potongan/batu_alam",
+      "file": "bahan/potongan/bentang_alam_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "batuAlam"
+      ],
+      "deskripsi": "Bebatuan low-poly untuk lingkungan.",
+      "cocok_untuk": [
+        "batu alam",
+        "alam",
+        "lingkungan"
+      ],
+      "pakai": "batuAlam(x,z,{})"
+    },
+    {
+      "id": "potongan/gunung_alam",
+      "file": "bahan/potongan/bentang_alam_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "gunungAlam"
+      ],
+      "deskripsi": "Gunung berbentuk puncak dengan opsi salju.",
+      "cocok_untuk": [
+        "gunung alam",
+        "alam",
+        "lingkungan"
+      ],
+      "pakai": "gunungAlam(x,z,{})"
+    },
+    {
+      "id": "potongan/air_alam",
+      "file": "bahan/potongan/bentang_alam_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "airAlam"
+      ],
+      "deskripsi": "Permukaan air statis dengan garis riak; bukan simulasi fluida.",
+      "cocok_untuk": [
+        "air alam",
+        "alam",
+        "lingkungan"
+      ],
+      "pakai": "airAlam(x,z,{})"
+    },
+    {
+      "id": "potongan/pasir_alam",
+      "file": "bahan/potongan/bentang_alam_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "pasirAlam"
+      ],
+      "deskripsi": "Gundukan pasir untuk gurun.",
+      "cocok_untuk": [
+        "pasir alam",
+        "alam",
+        "lingkungan"
+      ],
+      "pakai": "pasirAlam(x,z,{})"
+    },
+    {
+      "id": "potongan/mulut_gua",
+      "file": "bahan/potongan/bentang_alam_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "mulutGua"
+      ],
+      "deskripsi": "Formasi batu dengan bukaan gua dan rongga ilustratif.",
+      "cocok_untuk": [
+        "mulut gua",
+        "alam",
+        "lingkungan"
+      ],
+      "pakai": "mulutGua(x,z,{})"
+    },
+    {
+      "id": "preset/hutan_basic",
+      "file": "bahan/preset/hutan_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "hutanBasic"
+      ],
+      "deskripsi": "Hutan tropis dengan pohon rapat di belakang dan jalur terbuka di depan.",
+      "cocok_untuk": [
+        "hutan",
+        "alam",
+        "pohon",
+        "jalan setapak"
+      ],
+      "pakai": "const R=hutanBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "jalur",
+        "lapanganKecil"
+      ],
+      "titik": [
+        "pohonUtama",
+        "batu",
+        "jalur"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_lingkungan_basic_01.js"
+    },
+    {
+      "id": "preset/pegunungan_basic",
+      "file": "bahan/preset/pegunungan_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "pegununganBasic"
+      ],
+      "deskripsi": "Lembah pegunungan dengan puncak rendah-poly, batu dan jalur terbuka.",
+      "cocok_untuk": [
+        "gunung",
+        "pegunungan",
+        "lembah",
+        "pendakian"
+      ],
+      "pakai": "const R=pegununganBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "lembah",
+        "jalur"
+      ],
+      "titik": [
+        "puncak",
+        "gunungKiri",
+        "batu"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_lingkungan_basic_01.js"
+    },
+    {
+      "id": "preset/sungai_basic",
+      "file": "bahan/preset/sungai_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "sungaiBasic"
+      ],
+      "deskripsi": "Sungai dengan riak statis, dua tepian dan bebatuan.",
+      "cocok_untuk": [
+        "sungai",
+        "air",
+        "arus",
+        "tepian"
+      ],
+      "pakai": "const R=sungaiBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "tepiDepan",
+        "tepiBelakang"
+      ],
+      "titik": [
+        "sungai",
+        "batu",
+        "pohon"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_lingkungan_basic_02.js"
+    },
+    {
+      "id": "preset/danau_basic",
+      "file": "bahan/preset/danau_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "danauBasic"
+      ],
+      "deskripsi": "Danau persegi membulat secara visual oleh bebatuan dan tepian hijau; permukaan air statis.",
+      "cocok_untuk": [
+        "danau",
+        "air tawar",
+        "alam"
+      ],
+      "pakai": "const R=danauBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "tepiDanau",
+        "jalur"
+      ],
+      "titik": [
+        "danau",
+        "batu",
+        "pohon"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_lingkungan_basic_02.js"
+    },
+    {
+      "id": "preset/pantai_basic",
+      "file": "bahan/preset/pantai_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "pantaiBasic"
+      ],
+      "deskripsi": "Pantai berpasir dengan laut dangkal ilustratif dan pepohonan di belakang.",
+      "cocok_untuk": [
+        "pantai",
+        "pasir",
+        "pesisir",
+        "ombak"
+      ],
+      "pakai": "const R=pantaiBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "pasir",
+        "jalurPantai"
+      ],
+      "titik": [
+        "laut",
+        "batu",
+        "pohon"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_lingkungan_basic_03.js"
+    },
+    {
+      "id": "preset/laut_basic",
+      "file": "bahan/preset/laut_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "lautBasic"
+      ],
+      "deskripsi": "Hamparan laut permukaan dan pulau kecil; tempatkan pemeran hanya di pulau.",
+      "cocok_untuk": [
+        "laut",
+        "samudra",
+        "perairan",
+        "pulau"
+      ],
+      "pakai": "const R=lautBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "pulau"
+      ],
+      "titik": [
+        "laut",
+        "pulau",
+        "batu"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_lingkungan_basic_03.js"
+    },
+    {
+      "id": "preset/gua_basic",
+      "file": "bahan/preset/gua_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "guaBasic"
+      ],
+      "deskripsi": "Mulut gua berbatu dengan lorong depan yang terbuka.",
+      "cocok_untuk": [
+        "gua",
+        "batu",
+        "geologi"
+      ],
+      "pakai": "const R=guaBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "depanGua",
+        "lorong"
+      ],
+      "titik": [
+        "mulutGua",
+        "batu",
+        "pintuGua"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_lingkungan_basic_04.js"
+    },
+    {
+      "id": "preset/gurun_basic",
+      "file": "bahan/preset/gurun_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "gurunBasic"
+      ],
+      "deskripsi": "Gurun berpasir dengan bukit pasir dan batu, tanpa tumbuhan edukatif.",
+      "cocok_untuk": [
+        "gurun",
+        "pasir",
+        "kering"
+      ],
+      "pakai": "const R=gurunBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "dataran",
+        "jalur"
+      ],
+      "titik": [
+        "bukitPasir",
+        "batu"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_lingkungan_basic_04.js"
+    },
+    {
+      "id": "potongan/ruang_terbuka",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "ruangTerbuka"
+      ],
+      "deskripsi": "Rangka ruangan terbuka sisi depan untuk kamera.",
+      "cocok_untuk": [
+        "ruang terbuka",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "ruangTerbuka(x,z,{})"
+    },
+    {
+      "id": "potongan/meja_interior",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "mejaInterior"
+      ],
+      "deskripsi": "Meja modular.",
+      "cocok_untuk": [
+        "meja interior",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "mejaInterior(x,z,{})"
+    },
+    {
+      "id": "potongan/kursi_interior",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "kursiInterior"
+      ],
+      "deskripsi": "Kursi modular.",
+      "cocok_untuk": [
+        "kursi interior",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "kursiInterior(x,z,{})"
+    },
+    {
+      "id": "potongan/lemari_interior",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "lemariInterior"
+      ],
+      "deskripsi": "Lemari dua pintu.",
+      "cocok_untuk": [
+        "lemari interior",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "lemariInterior(x,z,{})"
+    },
+    {
+      "id": "potongan/ranjang_interior",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "ranjangInterior"
+      ],
+      "deskripsi": "Ranjang dengan kasur, bantal dan selimut.",
+      "cocok_untuk": [
+        "ranjang interior",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "ranjangInterior(x,z,{})"
+    },
+    {
+      "id": "potongan/sofa_interior",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "sofaInterior"
+      ],
+      "deskripsi": "Sofa tiga dudukan.",
+      "cocok_untuk": [
+        "sofa interior",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "sofaInterior(x,z,{})"
+    },
+    {
+      "id": "potongan/kabinet_dapur",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "kabinetDapur"
+      ],
+      "deskripsi": "Kabinet dapur, kompor dan bak cuci.",
+      "cocok_untuk": [
+        "kabinet dapur",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "kabinetDapur(x,z,{})"
+    },
+    {
+      "id": "potongan/papan_interior",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "papanInterior"
+      ],
+      "deskripsi": "Papan tulis ruang kelas.",
+      "cocok_untuk": [
+        "papan interior",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "papanInterior(x,z,{})"
+    },
+    {
+      "id": "potongan/alat_lab_interior",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "alatLabInterior"
+      ],
+      "deskripsi": "Meja laboratorium dengan alat gelas dekoratif.",
+      "cocok_untuk": [
+        "alat lab interior",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "alatLabInterior(x,z,{})"
+    },
+    {
+      "id": "potongan/monitor_interior",
+      "file": "bahan/potongan/interior_basic.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "monitorInterior"
+      ],
+      "deskripsi": "Monitor statis di atas penyangga.",
+      "cocok_untuk": [
+        "monitor interior",
+        "interior",
+        "perabot"
+      ],
+      "pakai": "monitorInterior(x,z,{})"
+    },
+    {
+      "id": "preset/dapur_basic",
+      "file": "bahan/preset/dapur_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "dapurBasic"
+      ],
+      "deskripsi": "Dapur terbuka dengan kabinet, kompor, bak cuci dan meja.",
+      "cocok_untuk": [
+        "dapur",
+        "memasak",
+        "rumah"
+      ],
+      "pakai": "const R=dapurBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "depanKabinet",
+        "lorong"
+      ],
+      "titik": [
+        "kabinet",
+        "meja",
+        "lemari"
+      ],
+      "mood_disarankan": [
+        "ruangan",
+        "ruanganRedup"
+      ],
+      "uji": "uji/uji_lingkungan_basic_05.js"
+    },
+    {
+      "id": "preset/kamar_tidur_basic",
+      "file": "bahan/preset/kamar_tidur_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "kamarTidurBasic"
+      ],
+      "deskripsi": "Kamar tidur dengan ranjang, lemari dan meja samping.",
+      "cocok_untuk": [
+        "kamar tidur",
+        "istirahat",
+        "rumah"
+      ],
+      "pakai": "const R=kamarTidurBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "sisiRanjang",
+        "depanLemari"
+      ],
+      "titik": [
+        "ranjang",
+        "lemari",
+        "meja"
+      ],
+      "mood_disarankan": [
+        "ruangan",
+        "ruanganRedup"
+      ],
+      "uji": "uji/uji_lingkungan_basic_05.js"
+    },
+    {
+      "id": "preset/ruang_tamu_basic",
+      "file": "bahan/preset/ruang_tamu_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "ruangTamuBasic"
+      ],
+      "deskripsi": "Ruang tamu dengan sofa, meja, kursi dan monitor dekoratif.",
+      "cocok_untuk": [
+        "ruang tamu",
+        "keluarga",
+        "rumah"
+      ],
+      "pakai": "const R=ruangTamuBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "tengah",
+        "jalur"
+      ],
+      "titik": [
+        "sofa",
+        "meja",
+        "kursi"
+      ],
+      "mood_disarankan": [
+        "ruangan",
+        "ruanganRedup"
+      ],
+      "uji": "uji/uji_lingkungan_basic_06.js"
+    },
+    {
+      "id": "preset/kelas_basic",
+      "file": "bahan/preset/kelas_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "kelasBasic"
+      ],
+      "deskripsi": "Ruang kelas dengan papan tulis, meja dan kursi murid.",
+      "cocok_untuk": [
+        "kelas",
+        "sekolah",
+        "belajar",
+        "guru"
+      ],
+      "pakai": "const R=kelasBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "depanKelas",
+        "lorong"
+      ],
+      "titik": [
+        "papan",
+        "mejaGuru",
+        "mejaMurid"
+      ],
+      "mood_disarankan": [
+        "ruangan",
+        "ruanganRedup"
+      ],
+      "uji": "uji/uji_lingkungan_basic_06.js"
+    },
+    {
+      "id": "preset/kantor_basic",
+      "file": "bahan/preset/kantor_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "kantorBasic"
+      ],
+      "deskripsi": "Kantor dengan meja kerja, kursi dan lemari.",
+      "cocok_untuk": [
+        "kantor",
+        "kerja",
+        "komputer"
+      ],
+      "pakai": "const R=kantorBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "lorong",
+        "depanMeja"
+      ],
+      "titik": [
+        "meja",
+        "lemari",
+        "kursi"
+      ],
+      "mood_disarankan": [
+        "ruangan",
+        "ruanganRedup"
+      ],
+      "uji": "uji/uji_lingkungan_basic_07.js"
+    },
+    {
+      "id": "preset/laboratorium_basic",
+      "file": "bahan/preset/laboratorium_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "laboratoriumBasic"
+      ],
+      "deskripsi": "Laboratorium dengan meja alat gelas, kabinet dan ruang peneliti.",
+      "cocok_untuk": [
+        "laboratorium",
+        "sains",
+        "penelitian"
+      ],
+      "pakai": "const R=laboratoriumBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "lorong",
+        "depanAlat"
+      ],
+      "titik": [
+        "alatLab",
+        "lemari",
+        "meja"
+      ],
+      "mood_disarankan": [
+        "ruangan",
+        "ruanganRedup"
+      ],
+      "uji": "uji/uji_lingkungan_basic_07.js"
+    },
+    {
+      "id": "preset/rumah_sakit_basic",
+      "file": "bahan/preset/rumah_sakit_basic.js",
+      "jenis": "preset",
+      "ekspor": [
+        "rumahSakitBasic"
+      ],
+      "deskripsi": "Ruang rawat generik dengan ranjang, meja samping dan lemari.",
+      "cocok_untuk": [
+        "rumah sakit",
+        "pasien",
+        "perawatan"
+      ],
+      "pakai": "const R=rumahSakitBasic(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "sisiRanjang",
+        "lorong"
+      ],
+      "titik": [
+        "ranjang",
+        "lemari",
+        "meja"
+      ],
+      "mood_disarankan": [
+        "ruangan",
+        "ruanganRedup"
+      ],
+      "uji": "uji/uji_lingkungan_basic_08.js"
     }
   ]
 }

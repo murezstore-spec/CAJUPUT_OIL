@@ -1,0 +1,6015 @@
+{
+  "baseline_blob_sha": "4cbc1726af66341017912c6867b2746e7684ce14",
+  "baseline_entries": 154,
+  "new_entries": 117,
+  "total_entries": 271,
+  "syntax_files_pass": 60,
+  "import_paths_pass": 148,
+  "catalog_and_export_checks_pass": 117,
+  "geometry": {
+    "errors": [],
+    "out": [
+      {
+        "id": "potongan/pohon_hutan",
+        "mode": "default",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/pohon_hutan",
+        "mode": "small/shift",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/pohon_hutan",
+        "mode": "large",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/batu_alam",
+        "mode": "default",
+        "mesh": 1
+      },
+      {
+        "id": "potongan/batu_alam",
+        "mode": "small/shift",
+        "mesh": 1
+      },
+      {
+        "id": "potongan/batu_alam",
+        "mode": "large",
+        "mesh": 1
+      },
+      {
+        "id": "potongan/gunung_alam",
+        "mode": "default",
+        "mesh": 2
+      },
+      {
+        "id": "potongan/gunung_alam",
+        "mode": "small/shift",
+        "mesh": 2
+      },
+      {
+        "id": "potongan/gunung_alam",
+        "mode": "large",
+        "mesh": 2
+      },
+      {
+        "id": "potongan/air_alam",
+        "mode": "default",
+        "mesh": 29
+      },
+      {
+        "id": "potongan/air_alam",
+        "mode": "small/shift",
+        "mesh": 29
+      },
+      {
+        "id": "potongan/air_alam",
+        "mode": "large",
+        "mesh": 29
+      },
+      {
+        "id": "potongan/pasir_alam",
+        "mode": "default",
+        "mesh": 1
+      },
+      {
+        "id": "potongan/pasir_alam",
+        "mode": "small/shift",
+        "mesh": 1
+      },
+      {
+        "id": "potongan/pasir_alam",
+        "mode": "large",
+        "mesh": 1
+      },
+      {
+        "id": "potongan/mulut_gua",
+        "mode": "default",
+        "mesh": 9
+      },
+      {
+        "id": "potongan/mulut_gua",
+        "mode": "small/shift",
+        "mesh": 9
+      },
+      {
+        "id": "potongan/mulut_gua",
+        "mode": "large",
+        "mesh": 9
+      },
+      {
+        "id": "preset/hutan_basic",
+        "mode": "default",
+        "mesh": 58,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/hutan_basic",
+        "mode": "translated/no soil",
+        "mesh": 57,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/hutan_basic",
+        "mode": "lamps",
+        "mesh": 58,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/pegunungan_basic",
+        "mode": "default",
+        "mesh": 24,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/pegunungan_basic",
+        "mode": "translated/no soil",
+        "mesh": 23,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/pegunungan_basic",
+        "mode": "lamps",
+        "mesh": 24,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/sungai_basic",
+        "mode": "default",
+        "mesh": 60,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/sungai_basic",
+        "mode": "translated/no soil",
+        "mesh": 59,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/sungai_basic",
+        "mode": "lamps",
+        "mesh": 60,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/danau_basic",
+        "mode": "default",
+        "mesh": 65,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/danau_basic",
+        "mode": "translated/no soil",
+        "mesh": 64,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/danau_basic",
+        "mode": "lamps",
+        "mesh": 65,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/pantai_basic",
+        "mode": "default",
+        "mesh": 37,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/pantai_basic",
+        "mode": "translated/no soil",
+        "mesh": 36,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/pantai_basic",
+        "mode": "lamps",
+        "mesh": 37,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/laut_basic",
+        "mode": "default",
+        "mesh": 37,
+        "area": 1,
+        "points": 3
+      },
+      {
+        "id": "preset/laut_basic",
+        "mode": "translated/no soil",
+        "mesh": 36,
+        "area": 1,
+        "points": 3
+      },
+      {
+        "id": "preset/laut_basic",
+        "mode": "lamps",
+        "mesh": 37,
+        "area": 1,
+        "points": 3
+      },
+      {
+        "id": "preset/gua_basic",
+        "mode": "default",
+        "mesh": 14,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/gua_basic",
+        "mode": "translated/no soil",
+        "mesh": 13,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/gua_basic",
+        "mode": "lamps",
+        "mesh": 14,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/gurun_basic",
+        "mode": "default",
+        "mesh": 5,
+        "area": 2,
+        "points": 2
+      },
+      {
+        "id": "preset/gurun_basic",
+        "mode": "translated/no soil",
+        "mesh": 4,
+        "area": 2,
+        "points": 2
+      },
+      {
+        "id": "preset/gurun_basic",
+        "mode": "lamps",
+        "mesh": 5,
+        "area": 2,
+        "points": 2
+      },
+      {
+        "id": "potongan/ruang_terbuka",
+        "mode": "default",
+        "mesh": 8
+      },
+      {
+        "id": "potongan/ruang_terbuka",
+        "mode": "small/shift",
+        "mesh": 8
+      },
+      {
+        "id": "potongan/ruang_terbuka",
+        "mode": "large",
+        "mesh": 8
+      },
+      {
+        "id": "potongan/meja_interior",
+        "mode": "default",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/meja_interior",
+        "mode": "small/shift",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/meja_interior",
+        "mode": "large",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/kursi_interior",
+        "mode": "default",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/kursi_interior",
+        "mode": "small/shift",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/kursi_interior",
+        "mode": "large",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/lemari_interior",
+        "mode": "default",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/lemari_interior",
+        "mode": "small/shift",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/lemari_interior",
+        "mode": "large",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/ranjang_interior",
+        "mode": "default",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/ranjang_interior",
+        "mode": "small/shift",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/ranjang_interior",
+        "mode": "large",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/sofa_interior",
+        "mode": "default",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/sofa_interior",
+        "mode": "small/shift",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/sofa_interior",
+        "mode": "large",
+        "mesh": 6
+      },
+      {
+        "id": "potongan/kabinet_dapur",
+        "mode": "default",
+        "mesh": 15
+      },
+      {
+        "id": "potongan/kabinet_dapur",
+        "mode": "small/shift",
+        "mesh": 15
+      },
+      {
+        "id": "potongan/kabinet_dapur",
+        "mode": "large",
+        "mesh": 15
+      },
+      {
+        "id": "potongan/papan_interior",
+        "mode": "default",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/papan_interior",
+        "mode": "small/shift",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/papan_interior",
+        "mode": "large",
+        "mesh": 5
+      },
+      {
+        "id": "potongan/alat_lab_interior",
+        "mode": "default",
+        "mesh": 11
+      },
+      {
+        "id": "potongan/alat_lab_interior",
+        "mode": "small/shift",
+        "mesh": 11
+      },
+      {
+        "id": "potongan/alat_lab_interior",
+        "mode": "large",
+        "mesh": 11
+      },
+      {
+        "id": "potongan/monitor_interior",
+        "mode": "default",
+        "mesh": 4
+      },
+      {
+        "id": "potongan/monitor_interior",
+        "mode": "small/shift",
+        "mesh": 4
+      },
+      {
+        "id": "potongan/monitor_interior",
+        "mode": "large",
+        "mesh": 4
+      },
+      {
+        "id": "preset/dapur_basic",
+        "mode": "default",
+        "mesh": 34,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/dapur_basic",
+        "mode": "translated/no soil",
+        "mesh": 33,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/dapur_basic",
+        "mode": "lamps",
+        "mesh": 34,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kamar_tidur_basic",
+        "mode": "default",
+        "mesh": 25,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kamar_tidur_basic",
+        "mode": "translated/no soil",
+        "mesh": 24,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kamar_tidur_basic",
+        "mode": "lamps",
+        "mesh": 25,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/ruang_tamu_basic",
+        "mode": "default",
+        "mesh": 26,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/ruang_tamu_basic",
+        "mode": "translated/no soil",
+        "mesh": 25,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/ruang_tamu_basic",
+        "mode": "lamps",
+        "mesh": 26,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kelas_basic",
+        "mode": "default",
+        "mesh": 63,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kelas_basic",
+        "mode": "translated/no soil",
+        "mesh": 62,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kelas_basic",
+        "mode": "lamps",
+        "mesh": 63,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kantor_basic",
+        "mode": "default",
+        "mesh": 30,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kantor_basic",
+        "mode": "translated/no soil",
+        "mesh": 29,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/kantor_basic",
+        "mode": "lamps",
+        "mesh": 30,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/laboratorium_basic",
+        "mode": "default",
+        "mesh": 30,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/laboratorium_basic",
+        "mode": "translated/no soil",
+        "mesh": 29,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/laboratorium_basic",
+        "mode": "lamps",
+        "mesh": 30,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/rumah_sakit_basic",
+        "mode": "default",
+        "mesh": 25,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/rumah_sakit_basic",
+        "mode": "translated/no soil",
+        "mesh": 24,
+        "area": 2,
+        "points": 3
+      },
+      {
+        "id": "preset/rumah_sakit_basic",
+        "mode": "lamps",
+        "mesh": 25,
+        "area": 2,
+        "points": 3
+      }
+    ]
+  },
+  "effects": {
+    "result": [
+      {
+        "id": "efek/kucing",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              68,
+              86,
+              528,
+              527
+            ],
+            "pixels": 106525
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              68,
+              86,
+              528,
+              527
+            ],
+            "pixels": 106525
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              68,
+              86,
+              528,
+              527
+            ],
+            "pixels": 106525
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              68,
+              86,
+              528,
+              527
+            ],
+            "pixels": 106525
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              68,
+              86,
+              528,
+              527
+            ],
+            "pixels": 106525
+          },
+          {
+            "t": 0,
+            "bounds": [
+              68,
+              86,
+              528,
+              527
+            ],
+            "pixels": 106525
+          }
+        ]
+      },
+      {
+        "id": "efek/anjing",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              66,
+              141,
+              542,
+              527
+            ],
+            "pixels": 100692
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              66,
+              141,
+              542,
+              527
+            ],
+            "pixels": 100692
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              66,
+              141,
+              542,
+              527
+            ],
+            "pixels": 100692
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              66,
+              141,
+              542,
+              527
+            ],
+            "pixels": 100692
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              66,
+              141,
+              542,
+              527
+            ],
+            "pixels": 100692
+          },
+          {
+            "t": 0,
+            "bounds": [
+              66,
+              141,
+              542,
+              527
+            ],
+            "pixels": 100692
+          }
+        ]
+      },
+      {
+        "id": "efek/ayam",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              74,
+              89,
+              549,
+              510
+            ],
+            "pixels": 98504
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              74,
+              89,
+              549,
+              510
+            ],
+            "pixels": 98504
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              74,
+              89,
+              549,
+              510
+            ],
+            "pixels": 98504
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              74,
+              89,
+              549,
+              510
+            ],
+            "pixels": 98504
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              74,
+              89,
+              549,
+              510
+            ],
+            "pixels": 98504
+          },
+          {
+            "t": 0,
+            "bounds": [
+              74,
+              89,
+              549,
+              510
+            ],
+            "pixels": 98504
+          }
+        ]
+      },
+      {
+        "id": "efek/sapi",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              118,
+              508,
+              523
+            ],
+            "pixels": 106560
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              73,
+              118,
+              508,
+              523
+            ],
+            "pixels": 106560
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              73,
+              118,
+              508,
+              523
+            ],
+            "pixels": 106560
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              73,
+              118,
+              508,
+              523
+            ],
+            "pixels": 106560
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              73,
+              118,
+              508,
+              523
+            ],
+            "pixels": 106560
+          },
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              118,
+              508,
+              523
+            ],
+            "pixels": 106560
+          }
+        ]
+      },
+      {
+        "id": "efek/kambing",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              74,
+              71,
+              506,
+              521
+            ],
+            "pixels": 88210
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              74,
+              71,
+              510,
+              521
+            ],
+            "pixels": 88188
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              74,
+              71,
+              513,
+              521
+            ],
+            "pixels": 88170
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              74,
+              71,
+              508,
+              521
+            ],
+            "pixels": 88196
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              74,
+              71,
+              511,
+              521
+            ],
+            "pixels": 88188
+          },
+          {
+            "t": 0,
+            "bounds": [
+              74,
+              71,
+              506,
+              521
+            ],
+            "pixels": 88210
+          }
+        ]
+      },
+      {
+        "id": "efek/burung",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              52,
+              139,
+              528,
+              516
+            ],
+            "pixels": 85884
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              52,
+              139,
+              528,
+              516
+            ],
+            "pixels": 85884
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              52,
+              139,
+              528,
+              516
+            ],
+            "pixels": 85884
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              52,
+              139,
+              528,
+              516
+            ],
+            "pixels": 85884
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              52,
+              139,
+              528,
+              516
+            ],
+            "pixels": 85884
+          },
+          {
+            "t": 0,
+            "bounds": [
+              52,
+              139,
+              528,
+              516
+            ],
+            "pixels": 85884
+          }
+        ]
+      },
+      {
+        "id": "efek/ikan",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              74,
+              78,
+              539,
+              501
+            ],
+            "pixels": 104173
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              74,
+              78,
+              539,
+              501
+            ],
+            "pixels": 104173
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              74,
+              78,
+              539,
+              501
+            ],
+            "pixels": 104173
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              74,
+              78,
+              539,
+              501
+            ],
+            "pixels": 104173
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              74,
+              78,
+              539,
+              501
+            ],
+            "pixels": 104173
+          },
+          {
+            "t": 0,
+            "bounds": [
+              74,
+              78,
+              539,
+              501
+            ],
+            "pixels": 104173
+          }
+        ]
+      },
+      {
+        "id": "efek/ular",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              55,
+              120,
+              539,
+              521
+            ],
+            "pixels": 103147
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              55,
+              120,
+              539,
+              521
+            ],
+            "pixels": 103147
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              55,
+              120,
+              539,
+              521
+            ],
+            "pixels": 103147
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              55,
+              120,
+              539,
+              521
+            ],
+            "pixels": 103147
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              55,
+              120,
+              539,
+              521
+            ],
+            "pixels": 103147
+          },
+          {
+            "t": 0,
+            "bounds": [
+              55,
+              120,
+              539,
+              521
+            ],
+            "pixels": 103147
+          }
+        ]
+      },
+      {
+        "id": "efek/semut",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              78,
+              48,
+              521,
+              525
+            ],
+            "pixels": 114314
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              78,
+              48,
+              521,
+              525
+            ],
+            "pixels": 114314
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              78,
+              48,
+              521,
+              525
+            ],
+            "pixels": 114314
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              78,
+              48,
+              521,
+              525
+            ],
+            "pixels": 114314
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              78,
+              48,
+              521,
+              525
+            ],
+            "pixels": 114314
+          },
+          {
+            "t": 0,
+            "bounds": [
+              78,
+              48,
+              521,
+              525
+            ],
+            "pixels": 114314
+          }
+        ]
+      },
+      {
+        "id": "efek/nyamuk",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              45,
+              526,
+              516
+            ],
+            "pixels": 117174
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              73,
+              45,
+              526,
+              516
+            ],
+            "pixels": 117174
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              73,
+              45,
+              526,
+              516
+            ],
+            "pixels": 117174
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              73,
+              45,
+              526,
+              516
+            ],
+            "pixels": 117174
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              73,
+              45,
+              526,
+              516
+            ],
+            "pixels": 117174
+          },
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              45,
+              526,
+              516
+            ],
+            "pixels": 117174
+          }
+        ]
+      },
+      {
+        "id": "efek/kupu_kupu",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              65,
+              47,
+              534,
+              508
+            ],
+            "pixels": 169714
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              65,
+              47,
+              534,
+              508
+            ],
+            "pixels": 169714
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              65,
+              47,
+              534,
+              508
+            ],
+            "pixels": 169714
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              65,
+              47,
+              534,
+              508
+            ],
+            "pixels": 169714
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              65,
+              47,
+              534,
+              508
+            ],
+            "pixels": 169714
+          },
+          {
+            "t": 0,
+            "bounds": [
+              65,
+              47,
+              534,
+              508
+            ],
+            "pixels": 169714
+          }
+        ]
+      },
+      {
+        "id": "efek/pohon",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              71,
+              44,
+              532,
+              536
+            ],
+            "pixels": 127054
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              71,
+              44,
+              532,
+              536
+            ],
+            "pixels": 127054
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              71,
+              44,
+              532,
+              536
+            ],
+            "pixels": 127054
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              71,
+              44,
+              532,
+              536
+            ],
+            "pixels": 127054
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              71,
+              44,
+              532,
+              536
+            ],
+            "pixels": 127054
+          },
+          {
+            "t": 0,
+            "bounds": [
+              71,
+              44,
+              532,
+              536
+            ],
+            "pixels": 127054
+          }
+        ]
+      },
+      {
+        "id": "efek/akar",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              120,
+              57,
+              464,
+              540
+            ],
+            "pixels": 60021
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              120,
+              57,
+              464,
+              540
+            ],
+            "pixels": 60021
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              120,
+              57,
+              464,
+              540
+            ],
+            "pixels": 60021
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              120,
+              57,
+              464,
+              540
+            ],
+            "pixels": 60021
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              120,
+              57,
+              464,
+              540
+            ],
+            "pixels": 60021
+          },
+          {
+            "t": 0,
+            "bounds": [
+              120,
+              57,
+              464,
+              540
+            ],
+            "pixels": 60021
+          }
+        ]
+      },
+      {
+        "id": "efek/batang",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              174,
+              58,
+              430,
+              531
+            ],
+            "pixels": 63572
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              174,
+              58,
+              430,
+              531
+            ],
+            "pixels": 63572
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              174,
+              58,
+              430,
+              531
+            ],
+            "pixels": 63572
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              174,
+              58,
+              430,
+              531
+            ],
+            "pixels": 63572
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              174,
+              58,
+              430,
+              531
+            ],
+            "pixels": 63572
+          },
+          {
+            "t": 0,
+            "bounds": [
+              174,
+              58,
+              430,
+              531
+            ],
+            "pixels": 63572
+          }
+        ]
+      },
+      {
+        "id": "efek/daun",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              92,
+              138,
+              507,
+              473
+            ],
+            "pixels": 90415
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              92,
+              138,
+              507,
+              473
+            ],
+            "pixels": 90415
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              92,
+              138,
+              507,
+              473
+            ],
+            "pixels": 90415
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              92,
+              138,
+              507,
+              473
+            ],
+            "pixels": 90415
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              92,
+              138,
+              507,
+              473
+            ],
+            "pixels": 90415
+          },
+          {
+            "t": 0,
+            "bounds": [
+              92,
+              138,
+              507,
+              473
+            ],
+            "pixels": 90415
+          }
+        ]
+      },
+      {
+        "id": "efek/bunga",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              122,
+              44,
+              477,
+              500
+            ],
+            "pixels": 96993
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              122,
+              44,
+              477,
+              500
+            ],
+            "pixels": 96993
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              122,
+              44,
+              477,
+              500
+            ],
+            "pixels": 96993
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              122,
+              44,
+              477,
+              500
+            ],
+            "pixels": 96993
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              122,
+              44,
+              477,
+              500
+            ],
+            "pixels": 96993
+          },
+          {
+            "t": 0,
+            "bounds": [
+              122,
+              44,
+              477,
+              500
+            ],
+            "pixels": 96993
+          }
+        ]
+      },
+      {
+        "id": "efek/biji",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              78,
+              86,
+              525,
+              509
+            ],
+            "pixels": 133407
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              78,
+              86,
+              525,
+              509
+            ],
+            "pixels": 133407
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              78,
+              86,
+              525,
+              509
+            ],
+            "pixels": 133407
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              78,
+              86,
+              525,
+              509
+            ],
+            "pixels": 133407
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              78,
+              86,
+              525,
+              509
+            ],
+            "pixels": 133407
+          },
+          {
+            "t": 0,
+            "bounds": [
+              78,
+              86,
+              525,
+              509
+            ],
+            "pixels": 133407
+          }
+        ]
+      },
+      {
+        "id": "efek/padi",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              71,
+              83,
+              525,
+              546
+            ],
+            "pixels": 101988
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              77,
+              83,
+              530,
+              546
+            ],
+            "pixels": 102079
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              83,
+              83,
+              537,
+              546
+            ],
+            "pixels": 102394
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              75,
+              83,
+              529,
+              546
+            ],
+            "pixels": 102018
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              79,
+              83,
+              533,
+              546
+            ],
+            "pixels": 102184
+          },
+          {
+            "t": 0,
+            "bounds": [
+              71,
+              83,
+              525,
+              546
+            ],
+            "pixels": 101988
+          }
+        ]
+      },
+      {
+        "id": "efek/jagung",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              120,
+              54,
+              470,
+              529
+            ],
+            "pixels": 93467
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              121,
+              54,
+              471,
+              529
+            ],
+            "pixels": 93484
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              122,
+              54,
+              473,
+              529
+            ],
+            "pixels": 93484
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              121,
+              54,
+              471,
+              529
+            ],
+            "pixels": 93466
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              121,
+              54,
+              472,
+              529
+            ],
+            "pixels": 93493
+          },
+          {
+            "t": 0,
+            "bounds": [
+              120,
+              54,
+              470,
+              529
+            ],
+            "pixels": 93467
+          }
+        ]
+      },
+      {
+        "id": "efek/kelapa",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              82,
+              520,
+              501
+            ],
+            "pixels": 137702
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              73,
+              82,
+              520,
+              501
+            ],
+            "pixels": 137702
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              73,
+              82,
+              520,
+              501
+            ],
+            "pixels": 137702
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              73,
+              82,
+              520,
+              501
+            ],
+            "pixels": 137702
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              73,
+              82,
+              520,
+              501
+            ],
+            "pixels": 137702
+          },
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              82,
+              520,
+              501
+            ],
+            "pixels": 137702
+          }
+        ]
+      },
+      {
+        "id": "efek/apel",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              54,
+              530,
+              501
+            ],
+            "pixels": 150192
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              64,
+              54,
+              530,
+              501
+            ],
+            "pixels": 150192
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              64,
+              54,
+              530,
+              501
+            ],
+            "pixels": 150192
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              64,
+              54,
+              530,
+              501
+            ],
+            "pixels": 150192
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              64,
+              54,
+              530,
+              501
+            ],
+            "pixels": 150192
+          },
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              54,
+              530,
+              501
+            ],
+            "pixels": 150192
+          }
+        ]
+      },
+      {
+        "id": "efek/pisang",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              59,
+              75,
+              558,
+              473
+            ],
+            "pixels": 91437
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              59,
+              75,
+              558,
+              473
+            ],
+            "pixels": 91437
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              59,
+              75,
+              558,
+              473
+            ],
+            "pixels": 91437
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              59,
+              75,
+              558,
+              473
+            ],
+            "pixels": 91437
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              59,
+              75,
+              558,
+              473
+            ],
+            "pixels": 91437
+          },
+          {
+            "t": 0,
+            "bounds": [
+              59,
+              75,
+              558,
+              473
+            ],
+            "pixels": 91437
+          }
+        ]
+      },
+      {
+        "id": "efek/wortel",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              202,
+              49,
+              397,
+              519
+            ],
+            "pixels": 51780
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              202,
+              49,
+              397,
+              519
+            ],
+            "pixels": 51780
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              202,
+              49,
+              397,
+              519
+            ],
+            "pixels": 51780
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              202,
+              49,
+              397,
+              519
+            ],
+            "pixels": 51780
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              202,
+              49,
+              397,
+              519
+            ],
+            "pixels": 51780
+          },
+          {
+            "t": 0,
+            "bounds": [
+              202,
+              49,
+              397,
+              519
+            ],
+            "pixels": 51780
+          }
+        ]
+      },
+      {
+        "id": "efek/bakteri_bulat",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              62,
+              59,
+              501,
+              547
+            ],
+            "pixels": 97902
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              62,
+              59,
+              501,
+              547
+            ],
+            "pixels": 97902
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              62,
+              59,
+              501,
+              547
+            ],
+            "pixels": 97902
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              62,
+              59,
+              501,
+              547
+            ],
+            "pixels": 97902
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              62,
+              59,
+              501,
+              547
+            ],
+            "pixels": 97902
+          },
+          {
+            "t": 0,
+            "bounds": [
+              62,
+              59,
+              501,
+              547
+            ],
+            "pixels": 97902
+          }
+        ]
+      },
+      {
+        "id": "efek/bakteri_batang",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              109,
+              46,
+              535,
+              543
+            ],
+            "pixels": 74152
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              109,
+              46,
+              535,
+              543
+            ],
+            "pixels": 74152
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              109,
+              46,
+              535,
+              543
+            ],
+            "pixels": 74152
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              109,
+              46,
+              535,
+              543
+            ],
+            "pixels": 74152
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              109,
+              46,
+              535,
+              543
+            ],
+            "pixels": 74152
+          },
+          {
+            "t": 0,
+            "bounds": [
+              109,
+              46,
+              535,
+              543
+            ],
+            "pixels": 74152
+          }
+        ]
+      },
+      {
+        "id": "efek/bakteri_spiral",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              39,
+              78,
+              553,
+              459
+            ],
+            "pixels": 108384
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              39,
+              78,
+              553,
+              459
+            ],
+            "pixels": 108384
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              39,
+              78,
+              553,
+              459
+            ],
+            "pixels": 108384
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              39,
+              78,
+              553,
+              459
+            ],
+            "pixels": 108384
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              39,
+              78,
+              553,
+              459
+            ],
+            "pixels": 108384
+          },
+          {
+            "t": 0,
+            "bounds": [
+              39,
+              78,
+              553,
+              459
+            ],
+            "pixels": 108384
+          }
+        ]
+      },
+      {
+        "id": "efek/virus",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              77,
+              83,
+              523,
+              519
+            ],
+            "pixels": 121409
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              77,
+              83,
+              523,
+              519
+            ],
+            "pixels": 121409
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              77,
+              83,
+              523,
+              519
+            ],
+            "pixels": 121409
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              77,
+              83,
+              523,
+              519
+            ],
+            "pixels": 121409
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              77,
+              83,
+              523,
+              519
+            ],
+            "pixels": 121409
+          },
+          {
+            "t": 0,
+            "bounds": [
+              77,
+              83,
+              523,
+              519
+            ],
+            "pixels": 121409
+          }
+        ]
+      },
+      {
+        "id": "efek/jamur_mikro",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              53,
+              68,
+              556,
+              537
+            ],
+            "pixels": 102639
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              53,
+              68,
+              556,
+              537
+            ],
+            "pixels": 102639
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              53,
+              68,
+              556,
+              537
+            ],
+            "pixels": 102639
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              53,
+              68,
+              556,
+              537
+            ],
+            "pixels": 102639
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              53,
+              68,
+              556,
+              537
+            ],
+            "pixels": 102639
+          },
+          {
+            "t": 0,
+            "bounds": [
+              53,
+              68,
+              556,
+              537
+            ],
+            "pixels": 102639
+          }
+        ]
+      },
+      {
+        "id": "efek/amoeba",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              69,
+              65,
+              532,
+              531
+            ],
+            "pixels": 135851
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              69,
+              65,
+              532,
+              531
+            ],
+            "pixels": 135851
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              69,
+              65,
+              532,
+              531
+            ],
+            "pixels": 135851
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              69,
+              65,
+              532,
+              531
+            ],
+            "pixels": 135851
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              69,
+              65,
+              532,
+              531
+            ],
+            "pixels": 135851
+          },
+          {
+            "t": 0,
+            "bounds": [
+              69,
+              65,
+              532,
+              531
+            ],
+            "pixels": 135851
+          }
+        ]
+      },
+      {
+        "id": "efek/otak",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              58,
+              54,
+              526,
+              549
+            ],
+            "pixels": 165629
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              58,
+              54,
+              526,
+              549
+            ],
+            "pixels": 165629
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              58,
+              54,
+              526,
+              549
+            ],
+            "pixels": 165629
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              58,
+              54,
+              526,
+              549
+            ],
+            "pixels": 165629
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              58,
+              54,
+              526,
+              549
+            ],
+            "pixels": 165629
+          },
+          {
+            "t": 0,
+            "bounds": [
+              58,
+              54,
+              526,
+              549
+            ],
+            "pixels": 165629
+          }
+        ]
+      },
+      {
+        "id": "efek/jantung",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              148,
+              54,
+              485,
+              509
+            ],
+            "pixels": 97695
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              148,
+              54,
+              485,
+              509
+            ],
+            "pixels": 97695
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              148,
+              54,
+              485,
+              509
+            ],
+            "pixels": 97695
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              148,
+              54,
+              485,
+              509
+            ],
+            "pixels": 97695
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              148,
+              54,
+              485,
+              509
+            ],
+            "pixels": 97695
+          },
+          {
+            "t": 0,
+            "bounds": [
+              148,
+              54,
+              485,
+              509
+            ],
+            "pixels": 97695
+          }
+        ]
+      },
+      {
+        "id": "efek/paru_paru",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              94,
+              55,
+              505,
+              488
+            ],
+            "pixels": 109547
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              94,
+              55,
+              505,
+              488
+            ],
+            "pixels": 109547
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              94,
+              55,
+              505,
+              488
+            ],
+            "pixels": 109547
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              94,
+              55,
+              505,
+              488
+            ],
+            "pixels": 109547
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              94,
+              55,
+              505,
+              488
+            ],
+            "pixels": 109547
+          },
+          {
+            "t": 0,
+            "bounds": [
+              94,
+              55,
+              505,
+              488
+            ],
+            "pixels": 109547
+          }
+        ]
+      },
+      {
+        "id": "efek/lambung",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              53,
+              472,
+              523
+            ],
+            "pixels": 85438
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              73,
+              53,
+              472,
+              523
+            ],
+            "pixels": 85438
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              73,
+              53,
+              472,
+              523
+            ],
+            "pixels": 85438
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              73,
+              53,
+              472,
+              523
+            ],
+            "pixels": 85438
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              73,
+              53,
+              472,
+              523
+            ],
+            "pixels": 85438
+          },
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              53,
+              472,
+              523
+            ],
+            "pixels": 85438
+          }
+        ]
+      },
+      {
+        "id": "efek/usus",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              70,
+              75,
+              529,
+              557
+            ],
+            "pixels": 185728
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              70,
+              75,
+              529,
+              557
+            ],
+            "pixels": 185728
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              70,
+              75,
+              529,
+              557
+            ],
+            "pixels": 185728
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              70,
+              75,
+              529,
+              557
+            ],
+            "pixels": 185728
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              70,
+              75,
+              529,
+              557
+            ],
+            "pixels": 185728
+          },
+          {
+            "t": 0,
+            "bounds": [
+              70,
+              75,
+              529,
+              557
+            ],
+            "pixels": 185728
+          }
+        ]
+      },
+      {
+        "id": "efek/mata",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              49,
+              127,
+              550,
+              430
+            ],
+            "pixels": 99633
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              49,
+              127,
+              550,
+              430
+            ],
+            "pixels": 99633
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              49,
+              127,
+              550,
+              430
+            ],
+            "pixels": 99633
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              49,
+              127,
+              550,
+              430
+            ],
+            "pixels": 99633
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              49,
+              127,
+              550,
+              430
+            ],
+            "pixels": 99633
+          },
+          {
+            "t": 0,
+            "bounds": [
+              49,
+              127,
+              550,
+              430
+            ],
+            "pixels": 99633
+          }
+        ]
+      },
+      {
+        "id": "efek/telinga",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              107,
+              61,
+              481,
+              542
+            ],
+            "pixels": 123078
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              107,
+              61,
+              481,
+              542
+            ],
+            "pixels": 123078
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              107,
+              61,
+              481,
+              542
+            ],
+            "pixels": 123078
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              107,
+              61,
+              481,
+              542
+            ],
+            "pixels": 123078
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              107,
+              61,
+              481,
+              542
+            ],
+            "pixels": 123078
+          },
+          {
+            "t": 0,
+            "bounds": [
+              107,
+              61,
+              481,
+              542
+            ],
+            "pixels": 123078
+          }
+        ]
+      },
+      {
+        "id": "efek/gigi",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              88,
+              61,
+              513,
+              533
+            ],
+            "pixels": 139497
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              88,
+              61,
+              513,
+              533
+            ],
+            "pixels": 139497
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              88,
+              61,
+              513,
+              533
+            ],
+            "pixels": 139497
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              88,
+              61,
+              513,
+              533
+            ],
+            "pixels": 139497
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              88,
+              61,
+              513,
+              533
+            ],
+            "pixels": 139497
+          },
+          {
+            "t": 0,
+            "bounds": [
+              88,
+              61,
+              513,
+              533
+            ],
+            "pixels": 139497
+          }
+        ]
+      },
+      {
+        "id": "efek/tulang",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              93,
+              64,
+              509,
+              537
+            ],
+            "pixels": 76649
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              93,
+              64,
+              509,
+              537
+            ],
+            "pixels": 76649
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              93,
+              64,
+              509,
+              537
+            ],
+            "pixels": 76649
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              93,
+              64,
+              509,
+              537
+            ],
+            "pixels": 76649
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              93,
+              64,
+              509,
+              537
+            ],
+            "pixels": 76649
+          },
+          {
+            "t": 0,
+            "bounds": [
+              93,
+              64,
+              509,
+              537
+            ],
+            "pixels": 76649
+          }
+        ]
+      },
+      {
+        "id": "efek/otot",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              138,
+              39,
+              462,
+              559
+            ],
+            "pixels": 87007
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              138,
+              39,
+              462,
+              559
+            ],
+            "pixels": 87007
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              138,
+              39,
+              462,
+              559
+            ],
+            "pixels": 87007
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              138,
+              39,
+              462,
+              559
+            ],
+            "pixels": 87007
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              138,
+              39,
+              462,
+              559
+            ],
+            "pixels": 87007
+          },
+          {
+            "t": 0,
+            "bounds": [
+              138,
+              39,
+              462,
+              559
+            ],
+            "pixels": 87007
+          }
+        ]
+      },
+      {
+        "id": "efek/sel_darah_merah",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              68,
+              108,
+              531,
+              512
+            ],
+            "pixels": 87270
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              68,
+              108,
+              531,
+              512
+            ],
+            "pixels": 87270
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              68,
+              108,
+              531,
+              512
+            ],
+            "pixels": 87270
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              68,
+              108,
+              531,
+              512
+            ],
+            "pixels": 87270
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              68,
+              108,
+              531,
+              512
+            ],
+            "pixels": 87270
+          },
+          {
+            "t": 0,
+            "bounds": [
+              68,
+              108,
+              531,
+              512
+            ],
+            "pixels": 87270
+          }
+        ]
+      },
+      {
+        "id": "efek/sel_darah_putih",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              75,
+              85,
+              530,
+              518
+            ],
+            "pixels": 144596
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              75,
+              85,
+              530,
+              518
+            ],
+            "pixels": 144596
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              75,
+              85,
+              530,
+              518
+            ],
+            "pixels": 144596
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              75,
+              85,
+              530,
+              518
+            ],
+            "pixels": 144596
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              75,
+              85,
+              530,
+              518
+            ],
+            "pixels": 144596
+          },
+          {
+            "t": 0,
+            "bounds": [
+              75,
+              85,
+              530,
+              518
+            ],
+            "pixels": 144596
+          }
+        ]
+      },
+      {
+        "id": "efek/atom",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              77,
+              554,
+              523
+            ],
+            "pixels": 42135
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              64,
+              77,
+              554,
+              523
+            ],
+            "pixels": 42135
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              64,
+              77,
+              554,
+              523
+            ],
+            "pixels": 42135
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              64,
+              77,
+              554,
+              523
+            ],
+            "pixels": 42135
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              64,
+              77,
+              554,
+              523
+            ],
+            "pixels": 42135
+          },
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              77,
+              554,
+              523
+            ],
+            "pixels": 42135
+          }
+        ]
+      },
+      {
+        "id": "efek/proton",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          }
+        ]
+      },
+      {
+        "id": "efek/neutron",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          }
+        ]
+      },
+      {
+        "id": "efek/elektron",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          },
+          {
+            "t": 0,
+            "bounds": [
+              69,
+              71,
+              531,
+              533
+            ],
+            "pixels": 167623
+          }
+        ]
+      },
+      {
+        "id": "efek/molekul_air",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              59,
+              89,
+              541,
+              486
+            ],
+            "pixels": 108261
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              59,
+              89,
+              541,
+              486
+            ],
+            "pixels": 108261
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              59,
+              89,
+              541,
+              486
+            ],
+            "pixels": 108261
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              59,
+              89,
+              541,
+              486
+            ],
+            "pixels": 108261
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              59,
+              89,
+              541,
+              486
+            ],
+            "pixels": 108261
+          },
+          {
+            "t": 0,
+            "bounds": [
+              59,
+              89,
+              541,
+              486
+            ],
+            "pixels": 108261
+          }
+        ]
+      },
+      {
+        "id": "efek/ion",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              185,
+              536,
+              418
+            ],
+            "pixels": 85506
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              64,
+              185,
+              536,
+              418
+            ],
+            "pixels": 85506
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              64,
+              185,
+              536,
+              418
+            ],
+            "pixels": 85506
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              64,
+              185,
+              536,
+              418
+            ],
+            "pixels": 85506
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              64,
+              185,
+              536,
+              418
+            ],
+            "pixels": 85506
+          },
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              185,
+              536,
+              418
+            ],
+            "pixels": 85506
+          }
+        ]
+      },
+      {
+        "id": "efek/molekul_oksigen",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              48,
+              167,
+              552,
+              436
+            ],
+            "pixels": 110958
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              48,
+              167,
+              552,
+              436
+            ],
+            "pixels": 110958
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              48,
+              167,
+              552,
+              436
+            ],
+            "pixels": 110958
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              48,
+              167,
+              552,
+              436
+            ],
+            "pixels": 110958
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              48,
+              167,
+              552,
+              436
+            ],
+            "pixels": 110958
+          },
+          {
+            "t": 0,
+            "bounds": [
+              48,
+              167,
+              552,
+              436
+            ],
+            "pixels": 110958
+          }
+        ]
+      },
+      {
+        "id": "efek/molekul_karbon_dioksida",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              52,
+              206,
+              548,
+              397
+            ],
+            "pixels": 75152
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              52,
+              206,
+              548,
+              397
+            ],
+            "pixels": 75152
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              52,
+              206,
+              548,
+              397
+            ],
+            "pixels": 75152
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              52,
+              206,
+              548,
+              397
+            ],
+            "pixels": 75152
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              52,
+              206,
+              548,
+              397
+            ],
+            "pixels": 75152
+          },
+          {
+            "t": 0,
+            "bounds": [
+              52,
+              206,
+              548,
+              397
+            ],
+            "pixels": 75152
+          }
+        ]
+      },
+      {
+        "id": "efek/api",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              91,
+              62,
+              501,
+              540
+            ],
+            "pixels": 112923
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              91,
+              77,
+              501,
+              540
+            ],
+            "pixels": 112127
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              91,
+              49,
+              501,
+              540
+            ],
+            "pixels": 113613
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              91,
+              75,
+              501,
+              540
+            ],
+            "pixels": 112232
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              91,
+              75,
+              501,
+              540
+            ],
+            "pixels": 112256
+          },
+          {
+            "t": 0,
+            "bounds": [
+              91,
+              62,
+              501,
+              540
+            ],
+            "pixels": 112923
+          }
+        ]
+      },
+      {
+        "id": "efek/asap",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              199,
+              48,
+              422,
+              529
+            ],
+            "pixels": 70748
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              208,
+              48,
+              427,
+              529
+            ],
+            "pixels": 70593
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              201,
+              48,
+              433,
+              529
+            ],
+            "pixels": 70412
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              189,
+              48,
+              437,
+              529
+            ],
+            "pixels": 70744
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              161,
+              48,
+              407,
+              529
+            ],
+            "pixels": 70638
+          },
+          {
+            "t": 0,
+            "bounds": [
+              199,
+              48,
+              422,
+              529
+            ],
+            "pixels": 70748
+          }
+        ]
+      },
+      {
+        "id": "efek/debu",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              68,
+              540,
+              489
+            ],
+            "pixels": 28438
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              74,
+              68,
+              541,
+              489
+            ],
+            "pixels": 28346
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              75,
+              68,
+              540,
+              489
+            ],
+            "pixels": 28338
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              73,
+              68,
+              540,
+              489
+            ],
+            "pixels": 28337
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              57,
+              68,
+              550,
+              489
+            ],
+            "pixels": 28356
+          },
+          {
+            "t": 0,
+            "bounds": [
+              73,
+              68,
+              540,
+              489
+            ],
+            "pixels": 28438
+          }
+        ]
+      },
+      {
+        "id": "efek/gelembung",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              66,
+              521,
+              529
+            ],
+            "pixels": 110050
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              64,
+              70,
+              521,
+              527
+            ],
+            "pixels": 110029
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              64,
+              75,
+              521,
+              529
+            ],
+            "pixels": 109992
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              64,
+              69,
+              521,
+              541
+            ],
+            "pixels": 110023
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              64,
+              72,
+              521,
+              526
+            ],
+            "pixels": 110027
+          },
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              66,
+              521,
+              529
+            ],
+            "pixels": 110050
+          }
+        ]
+      },
+      {
+        "id": "efek/percikan_api",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              84,
+              141,
+              543,
+              518
+            ],
+            "pixels": 10311
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              88,
+              143,
+              543,
+              516
+            ],
+            "pixels": 10309
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              95,
+              146,
+              542,
+              513
+            ],
+            "pixels": 10312
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              86,
+              135,
+              540,
+              506
+            ],
+            "pixels": 10310
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              61,
+              96,
+              544,
+              507
+            ],
+            "pixels": 10310
+          },
+          {
+            "t": 0,
+            "bounds": [
+              84,
+              141,
+              543,
+              518
+            ],
+            "pixels": 10311
+          }
+        ]
+      },
+      {
+        "id": "efek/tetes_air",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              129,
+              62,
+              472,
+              533
+            ],
+            "pixels": 105290
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              129,
+              62,
+              472,
+              533
+            ],
+            "pixels": 105290
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              129,
+              62,
+              472,
+              533
+            ],
+            "pixels": 105290
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              129,
+              62,
+              472,
+              533
+            ],
+            "pixels": 105290
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              129,
+              62,
+              472,
+              533
+            ],
+            "pixels": 105290
+          },
+          {
+            "t": 0,
+            "bounds": [
+              129,
+              62,
+              472,
+              533
+            ],
+            "pixels": 105290
+          }
+        ]
+      },
+      {
+        "id": "efek/nasi",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              68,
+              166,
+              531,
+              488
+            ],
+            "pixels": 121363
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              68,
+              166,
+              531,
+              488
+            ],
+            "pixels": 121363
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              68,
+              166,
+              531,
+              488
+            ],
+            "pixels": 121363
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              68,
+              166,
+              531,
+              488
+            ],
+            "pixels": 121363
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              68,
+              166,
+              531,
+              488
+            ],
+            "pixels": 121363
+          },
+          {
+            "t": 0,
+            "bounds": [
+              68,
+              166,
+              531,
+              488
+            ],
+            "pixels": 121363
+          }
+        ]
+      },
+      {
+        "id": "efek/roti",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              78,
+              92,
+              514,
+              499
+            ],
+            "pixels": 145226
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              78,
+              92,
+              514,
+              499
+            ],
+            "pixels": 145226
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              78,
+              92,
+              514,
+              499
+            ],
+            "pixels": 145226
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              78,
+              92,
+              514,
+              499
+            ],
+            "pixels": 145226
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              78,
+              92,
+              514,
+              499
+            ],
+            "pixels": 145226
+          },
+          {
+            "t": 0,
+            "bounds": [
+              78,
+              92,
+              514,
+              499
+            ],
+            "pixels": 145226
+          }
+        ]
+      },
+      {
+        "id": "efek/telur",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              66,
+              78,
+              535,
+              530
+            ],
+            "pixels": 156651
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              66,
+              78,
+              535,
+              530
+            ],
+            "pixels": 156651
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              66,
+              78,
+              535,
+              530
+            ],
+            "pixels": 156651
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              66,
+              78,
+              535,
+              530
+            ],
+            "pixels": 156651
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              66,
+              78,
+              535,
+              530
+            ],
+            "pixels": 156651
+          },
+          {
+            "t": 0,
+            "bounds": [
+              66,
+              78,
+              535,
+              530
+            ],
+            "pixels": 156651
+          }
+        ]
+      },
+      {
+        "id": "efek/susu",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              144,
+              79,
+              455,
+              520
+            ],
+            "pixels": 120368
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              144,
+              79,
+              455,
+              520
+            ],
+            "pixels": 120368
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              144,
+              79,
+              455,
+              520
+            ],
+            "pixels": 120368
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              144,
+              79,
+              455,
+              520
+            ],
+            "pixels": 120368
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              144,
+              79,
+              455,
+              520
+            ],
+            "pixels": 120368
+          },
+          {
+            "t": 0,
+            "bounds": [
+              144,
+              79,
+              455,
+              520
+            ],
+            "pixels": 120368
+          }
+        ]
+      },
+      {
+        "id": "efek/daging",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              62,
+              102,
+              538,
+              497
+            ],
+            "pixels": 142697
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              62,
+              102,
+              538,
+              497
+            ],
+            "pixels": 142697
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              62,
+              102,
+              538,
+              497
+            ],
+            "pixels": 142697
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              62,
+              102,
+              538,
+              497
+            ],
+            "pixels": 142697
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              62,
+              102,
+              538,
+              497
+            ],
+            "pixels": 142697
+          },
+          {
+            "t": 0,
+            "bounds": [
+              62,
+              102,
+              538,
+              497
+            ],
+            "pixels": 142697
+          }
+        ]
+      },
+      {
+        "id": "efek/popcorn",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              79,
+              47,
+              530,
+              532
+            ],
+            "pixels": 153615
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              79,
+              47,
+              530,
+              532
+            ],
+            "pixels": 153615
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              79,
+              47,
+              530,
+              532
+            ],
+            "pixels": 153615
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              79,
+              47,
+              530,
+              532
+            ],
+            "pixels": 153615
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              79,
+              47,
+              530,
+              532
+            ],
+            "pixels": 153615
+          },
+          {
+            "t": 0,
+            "bounds": [
+              79,
+              47,
+              530,
+              532
+            ],
+            "pixels": 153615
+          }
+        ]
+      },
+      {
+        "id": "efek/mi",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              87,
+              70,
+              543,
+              492
+            ],
+            "pixels": 126075
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              87,
+              70,
+              543,
+              492
+            ],
+            "pixels": 126075
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              87,
+              70,
+              543,
+              492
+            ],
+            "pixels": 126075
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              87,
+              70,
+              543,
+              492
+            ],
+            "pixels": 126075
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              87,
+              70,
+              543,
+              492
+            ],
+            "pixels": 126075
+          },
+          {
+            "t": 0,
+            "bounds": [
+              87,
+              70,
+              543,
+              492
+            ],
+            "pixels": 126075
+          }
+        ]
+      },
+      {
+        "id": "efek/hp",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              117,
+              56,
+              482,
+              543
+            ],
+            "pixels": 177225
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              117,
+              56,
+              482,
+              543
+            ],
+            "pixels": 177225
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              117,
+              56,
+              482,
+              543
+            ],
+            "pixels": 177225
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              117,
+              56,
+              482,
+              543
+            ],
+            "pixels": 177225
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              117,
+              56,
+              482,
+              543
+            ],
+            "pixels": 177225
+          },
+          {
+            "t": 0,
+            "bounds": [
+              117,
+              56,
+              482,
+              543
+            ],
+            "pixels": 177225
+          }
+        ]
+      },
+      {
+        "id": "efek/komputer",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              53,
+              74,
+              546,
+              540
+            ],
+            "pixels": 191630
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              53,
+              74,
+              546,
+              540
+            ],
+            "pixels": 191630
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              53,
+              74,
+              546,
+              540
+            ],
+            "pixels": 191630
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              53,
+              74,
+              546,
+              540
+            ],
+            "pixels": 191630
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              53,
+              74,
+              546,
+              540
+            ],
+            "pixels": 191630
+          },
+          {
+            "t": 0,
+            "bounds": [
+              53,
+              74,
+              546,
+              540
+            ],
+            "pixels": 191630
+          }
+        ]
+      },
+      {
+        "id": "efek/tv",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              54,
+              90,
+              545,
+              522
+            ],
+            "pixels": 180988
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              54,
+              90,
+              545,
+              522
+            ],
+            "pixels": 180988
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              54,
+              90,
+              545,
+              522
+            ],
+            "pixels": 180988
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              54,
+              90,
+              545,
+              522
+            ],
+            "pixels": 180988
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              54,
+              90,
+              545,
+              522
+            ],
+            "pixels": 180988
+          },
+          {
+            "t": 0,
+            "bounds": [
+              54,
+              90,
+              545,
+              522
+            ],
+            "pixels": 180988
+          }
+        ]
+      },
+      {
+        "id": "efek/buku",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              52,
+              105,
+              547,
+              498
+            ],
+            "pixels": 174663
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              52,
+              105,
+              547,
+              498
+            ],
+            "pixels": 174663
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              52,
+              105,
+              547,
+              498
+            ],
+            "pixels": 174663
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              52,
+              105,
+              547,
+              498
+            ],
+            "pixels": 174663
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              52,
+              105,
+              547,
+              498
+            ],
+            "pixels": 174663
+          },
+          {
+            "t": 0,
+            "bounds": [
+              52,
+              105,
+              547,
+              498
+            ],
+            "pixels": 174663
+          }
+        ]
+      },
+      {
+        "id": "efek/gelas",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              131,
+              66,
+              468,
+              525
+            ],
+            "pixels": 133497
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              131,
+              66,
+              468,
+              525
+            ],
+            "pixels": 133497
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              131,
+              66,
+              468,
+              525
+            ],
+            "pixels": 133497
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              131,
+              66,
+              468,
+              525
+            ],
+            "pixels": 133497
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              131,
+              66,
+              468,
+              525
+            ],
+            "pixels": 133497
+          },
+          {
+            "t": 0,
+            "bounds": [
+              131,
+              66,
+              468,
+              525
+            ],
+            "pixels": 133497
+          }
+        ]
+      },
+      {
+        "id": "efek/piring",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              59,
+              61,
+              541,
+              543
+            ],
+            "pixels": 182427
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              59,
+              61,
+              541,
+              543
+            ],
+            "pixels": 182427
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              59,
+              61,
+              541,
+              543
+            ],
+            "pixels": 182427
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              59,
+              61,
+              541,
+              543
+            ],
+            "pixels": 182427
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              59,
+              61,
+              541,
+              543
+            ],
+            "pixels": 182427
+          },
+          {
+            "t": 0,
+            "bounds": [
+              59,
+              61,
+              541,
+              543
+            ],
+            "pixels": 182427
+          }
+        ]
+      },
+      {
+        "id": "efek/sendok",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              111,
+              71,
+              466,
+              519
+            ],
+            "pixels": 60459
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              111,
+              71,
+              466,
+              519
+            ],
+            "pixels": 60459
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              111,
+              71,
+              466,
+              519
+            ],
+            "pixels": 60459
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              111,
+              71,
+              466,
+              519
+            ],
+            "pixels": 60459
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              111,
+              71,
+              466,
+              519
+            ],
+            "pixels": 60459
+          },
+          {
+            "t": 0,
+            "bounds": [
+              111,
+              71,
+              466,
+              519
+            ],
+            "pixels": 60459
+          }
+        ]
+      },
+      {
+        "id": "efek/jam",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              62,
+              64,
+              538,
+              540
+            ],
+            "pixels": 177922
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              62,
+              64,
+              538,
+              540
+            ],
+            "pixels": 177922
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              62,
+              64,
+              538,
+              540
+            ],
+            "pixels": 177922
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              62,
+              64,
+              538,
+              540
+            ],
+            "pixels": 177922
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              62,
+              64,
+              538,
+              540
+            ],
+            "pixels": 177922
+          },
+          {
+            "t": 0,
+            "bounds": [
+              62,
+              64,
+              538,
+              540
+            ],
+            "pixels": 177922
+          }
+        ]
+      },
+      {
+        "id": "efek/baterai",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              154,
+              59,
+              445,
+              524
+            ],
+            "pixels": 133081
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              154,
+              59,
+              445,
+              524
+            ],
+            "pixels": 133081
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              154,
+              59,
+              445,
+              524
+            ],
+            "pixels": 133081
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              154,
+              59,
+              445,
+              524
+            ],
+            "pixels": 133081
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              154,
+              59,
+              445,
+              524
+            ],
+            "pixels": 133081
+          },
+          {
+            "t": 0,
+            "bounds": [
+              154,
+              59,
+              445,
+              524
+            ],
+            "pixels": 133081
+          }
+        ]
+      },
+      {
+        "id": "efek/bohlam",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              121,
+              55,
+              480,
+              522
+            ],
+            "pixels": 113449
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              121,
+              55,
+              480,
+              522
+            ],
+            "pixels": 113449
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              121,
+              55,
+              480,
+              522
+            ],
+            "pixels": 113449
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              121,
+              55,
+              480,
+              522
+            ],
+            "pixels": 113449
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              121,
+              55,
+              480,
+              522
+            ],
+            "pixels": 113449
+          },
+          {
+            "t": 0,
+            "bounds": [
+              121,
+              55,
+              480,
+              522
+            ],
+            "pixels": 113449
+          }
+        ]
+      },
+      {
+        "id": "efek/awan",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              54,
+              101,
+              550,
+              445
+            ],
+            "pixels": 126963
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              54,
+              101,
+              550,
+              445
+            ],
+            "pixels": 126963
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              54,
+              101,
+              550,
+              445
+            ],
+            "pixels": 126963
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              54,
+              101,
+              550,
+              445
+            ],
+            "pixels": 126963
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              54,
+              101,
+              550,
+              445
+            ],
+            "pixels": 126963
+          },
+          {
+            "t": 0,
+            "bounds": [
+              54,
+              101,
+              550,
+              445
+            ],
+            "pixels": 126963
+          }
+        ]
+      },
+      {
+        "id": "efek/hujan",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              62,
+              63,
+              528,
+              537
+            ],
+            "pixels": 130803
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              62,
+              63,
+              528,
+              534
+            ],
+            "pixels": 131710
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              62,
+              63,
+              528,
+              540
+            ],
+            "pixels": 131141
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              62,
+              63,
+              528,
+              543
+            ],
+            "pixels": 132419
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              62,
+              63,
+              528,
+              536
+            ],
+            "pixels": 131366
+          },
+          {
+            "t": 0,
+            "bounds": [
+              62,
+              63,
+              528,
+              537
+            ],
+            "pixels": 130803
+          }
+        ]
+      },
+      {
+        "id": "efek/petir",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              139,
+              43,
+              476,
+              550
+            ],
+            "pixels": 66370
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              139,
+              43,
+              476,
+              550
+            ],
+            "pixels": 66370
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              139,
+              43,
+              476,
+              550
+            ],
+            "pixels": 66370
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              139,
+              43,
+              476,
+              550
+            ],
+            "pixels": 66370
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              139,
+              43,
+              476,
+              550
+            ],
+            "pixels": 66370
+          },
+          {
+            "t": 0,
+            "bounds": [
+              139,
+              43,
+              476,
+              550
+            ],
+            "pixels": 66370
+          }
+        ]
+      },
+      {
+        "id": "efek/angin",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              45,
+              75,
+              546,
+              505
+            ],
+            "pixels": 70511
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              45,
+              74,
+              546,
+              506
+            ],
+            "pixels": 70302
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              45,
+              74,
+              546,
+              506
+            ],
+            "pixels": 69855
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              45,
+              73,
+              546,
+              507
+            ],
+            "pixels": 69266
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              45,
+              70,
+              546,
+              507
+            ],
+            "pixels": 69727
+          },
+          {
+            "t": 0,
+            "bounds": [
+              45,
+              75,
+              546,
+              505
+            ],
+            "pixels": 70511
+          }
+        ]
+      },
+      {
+        "id": "efek/kabut",
+        "frames": 5,
+        "animated": true,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              87,
+              538,
+              513
+            ],
+            "pixels": 154853
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              62,
+              87,
+              537,
+              513
+            ],
+            "pixels": 154844
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              61,
+              87,
+              534,
+              513
+            ],
+            "pixels": 154831
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              61,
+              87,
+              537,
+              513
+            ],
+            "pixels": 154862
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              61,
+              87,
+              534,
+              513
+            ],
+            "pixels": 154874
+          },
+          {
+            "t": 0,
+            "bounds": [
+              64,
+              87,
+              538,
+              513
+            ],
+            "pixels": 154853
+          }
+        ]
+      },
+      {
+        "id": "efek/salju",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              57,
+              84,
+              542,
+              515
+            ],
+            "pixels": 95277
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              57,
+              84,
+              542,
+              515
+            ],
+            "pixels": 95277
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              57,
+              84,
+              542,
+              515
+            ],
+            "pixels": 95277
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              57,
+              84,
+              542,
+              515
+            ],
+            "pixels": 95277
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              57,
+              84,
+              542,
+              515
+            ],
+            "pixels": 95277
+          },
+          {
+            "t": 0,
+            "bounds": [
+              57,
+              84,
+              542,
+              515
+            ],
+            "pixels": 95277
+          }
+        ]
+      },
+      {
+        "id": "efek/pelangi",
+        "frames": 5,
+        "animated": false,
+        "stats": [
+          {
+            "t": 0,
+            "bounds": [
+              61,
+              109,
+              538,
+              447
+            ],
+            "pixels": 115267
+          },
+          {
+            "t": 0.25,
+            "bounds": [
+              61,
+              109,
+              538,
+              447
+            ],
+            "pixels": 115267
+          },
+          {
+            "t": 0.7,
+            "bounds": [
+              61,
+              109,
+              538,
+              447
+            ],
+            "pixels": 115267
+          },
+          {
+            "t": 1.4,
+            "bounds": [
+              61,
+              109,
+              538,
+              447
+            ],
+            "pixels": 115267
+          },
+          {
+            "t": 3.5,
+            "bounds": [
+              61,
+              109,
+              538,
+              447
+            ],
+            "pixels": 115267
+          },
+          {
+            "t": 0,
+            "bounds": [
+              61,
+              109,
+              538,
+              447
+            ],
+            "pixels": 115267
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "stories_harness": {
+    "out": [
+      {
+        "file": "uji_anatomi_basic_1.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_anatomi_basic_2.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_basic_gabungan.js",
+        "duration": 24,
+        "shots": 8
+      },
+      {
+        "file": "uji_benda_umum_basic_1.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_benda_umum_basic_2.js",
+        "duration": 8,
+        "shots": 4
+      },
+      {
+        "file": "uji_cuaca_basic_1.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_cuaca_basic_2.js",
+        "duration": 2,
+        "shots": 1
+      },
+      {
+        "file": "uji_hewan_basic_1.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_hewan_basic_2.js",
+        "duration": 10,
+        "shots": 5
+      },
+      {
+        "file": "uji_lingkungan_basic_01.js",
+        "duration": 12,
+        "shots": 4
+      },
+      {
+        "file": "uji_lingkungan_basic_02.js",
+        "duration": 12,
+        "shots": 4
+      },
+      {
+        "file": "uji_lingkungan_basic_03.js",
+        "duration": 12,
+        "shots": 4
+      },
+      {
+        "file": "uji_lingkungan_basic_04.js",
+        "duration": 12,
+        "shots": 4
+      },
+      {
+        "file": "uji_lingkungan_basic_05.js",
+        "duration": 12,
+        "shots": 4
+      },
+      {
+        "file": "uji_lingkungan_basic_06.js",
+        "duration": 12,
+        "shots": 4
+      },
+      {
+        "file": "uji_lingkungan_basic_07.js",
+        "duration": 12,
+        "shots": 4
+      },
+      {
+        "file": "uji_lingkungan_basic_08.js",
+        "duration": 6,
+        "shots": 2
+      },
+      {
+        "file": "uji_makanan_basic_1.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_makanan_basic_2.js",
+        "duration": 2,
+        "shots": 1
+      },
+      {
+        "file": "uji_mikroorganisme_basic.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_partikel_ilmiah_basic_1.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_partikel_ilmiah_basic_2.js",
+        "duration": 4,
+        "shots": 2
+      },
+      {
+        "file": "uji_partikel_visual_basic.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_pemeran_basic_1.js",
+        "duration": 12,
+        "shots": 4
+      },
+      {
+        "file": "uji_pemeran_basic_2.js",
+        "duration": 9,
+        "shots": 3
+      },
+      {
+        "file": "uji_tanaman_basic_1.js",
+        "duration": 12,
+        "shots": 6
+      },
+      {
+        "file": "uji_tanaman_basic_2.js",
+        "duration": 12,
+        "shots": 6
+      }
+    ],
+    "errors": []
+  },
+  "production_webgl": "NOT RUN",
+  "gemini_canvas": "NOT RUN",
+  "limitations": [
+    "Geometry: actual Three.js classes from prior local bundle; materials, camera, actor pose and runtime substituted with QA harness.",
+    "Effects: actual local Pen/blob/ell in Chromium; no WebGL or current Gemini runtime.",
+    "Pemeran: registrasi CAST dan skrip uji saja, visual aktor aktual belum diuji.",
+    "No assertion of realistic scientific simulation."
+  ]
+}
