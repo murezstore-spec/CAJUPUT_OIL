@@ -337,6 +337,451 @@
         "teras",
         "pintuPagar"
       ]
+    },
+    {
+      "id": "efek/bulan_baru",
+      "file": "bahan/efek/bulan.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBulanBaru"
+      ],
+      "deskripsi": "Bulan baru: piringan gelap tanpa sisi terang yang terlihat dari Bumi, untuk fase awal siklus.",
+      "cocok_untuk": [
+        "bulan baru",
+        "fase bulan",
+        "bulan gelap",
+        "astronomi"
+      ],
+      "pakai": "fxBulanBaru(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_bulan.js"
+    },
+    {
+      "id": "efek/bulan_sabit",
+      "file": "bahan/efek/bulan.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBulanSabit"
+      ],
+      "deskripsi": "Bulan sabit dengan sisi kanan terang, untuk fase sabit membesar dan hilal (orientasi ilustratif).",
+      "cocok_untuk": [
+        "bulan sabit",
+        "hilal",
+        "fase bulan",
+        "astronomi"
+      ],
+      "pakai": "fxBulanSabit(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_bulan.js"
+    },
+    {
+      "id": "efek/bulan_separuh",
+      "file": "bahan/efek/bulan.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBulanSeparuh"
+      ],
+      "deskripsi": "Bulan separuh dengan sisi kanan terang, untuk fase kuartal pertama.",
+      "cocok_untuk": [
+        "bulan separuh",
+        "kuartal pertama",
+        "fase bulan",
+        "astronomi"
+      ],
+      "pakai": "fxBulanSeparuh(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_bulan.js"
+    },
+    {
+      "id": "efek/bulan_cembung",
+      "file": "bahan/efek/bulan.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBulanCembung"
+      ],
+      "deskripsi": "Bulan cembung dengan lebih dari separuh piringan terang, untuk fase membesar sebelum purnama.",
+      "cocok_untuk": [
+        "bulan cembung",
+        "fase bulan",
+        "gibbous",
+        "astronomi"
+      ],
+      "pakai": "fxBulanCembung(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_bulan.js"
+    },
+    {
+      "id": "efek/bulan_purnama",
+      "file": "bahan/efek/bulan.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBulanPurnama"
+      ],
+      "deskripsi": "Bulan bulat penuh berkawah, untuk purnama, malam terang dan pasang air laut.",
+      "cocok_untuk": [
+        "bulan purnama",
+        "fase bulan",
+        "pasang",
+        "malam"
+      ],
+      "pakai": "fxBulanPurnama(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_bulan.js"
+    },
+    {
+      "id": "efek/matahari",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMatahari"
+      ],
+      "deskripsi": "Matahari dengan sinar dan pola permukaan, untuk pusat tata surya, cahaya dan panas.",
+      "cocok_untuk": [
+        "matahari",
+        "bintang",
+        "tata surya",
+        "cahaya",
+        "panas"
+      ],
+      "pakai": "fxMatahari(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/planet_merkurius",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPlanetMerkurius"
+      ],
+      "deskripsi": "Merkurius abu-abu berbatu dan berkawah, untuk planet terdekat dari Matahari.",
+      "cocok_untuk": [
+        "merkurius",
+        "planet",
+        "tata surya",
+        "kawah"
+      ],
+      "pakai": "fxPlanetMerkurius(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/planet_venus",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPlanetVenus"
+      ],
+      "deskripsi": "Venus dengan lapisan awan kuning krem, untuk atmosfer Venus dan suhu tinggi.",
+      "cocok_untuk": [
+        "venus",
+        "planet",
+        "atmosfer",
+        "tata surya"
+      ],
+      "pakai": "fxPlanetVenus(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/bumi",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBumi"
+      ],
+      "deskripsi": "Bumi biru dengan benua hijau, awan dan kutub, untuk planet tempat tinggal manusia.",
+      "cocok_untuk": [
+        "bumi",
+        "planet",
+        "dunia",
+        "atmosfer",
+        "tata surya"
+      ],
+      "pakai": "fxBumi(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/planet_mars",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPlanetMars"
+      ],
+      "deskripsi": "Mars merah berbatu dengan tudung kutub, untuk planet merah dan eksplorasi Mars.",
+      "cocok_untuk": [
+        "mars",
+        "planet merah",
+        "planet",
+        "tata surya"
+      ],
+      "pakai": "fxPlanetMars(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/planet_jupiter",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPlanetJupiter"
+      ],
+      "deskripsi": "Jupiter dengan pita awan dan Bintik Merah Besar, untuk planet raksasa gas.",
+      "cocok_untuk": [
+        "jupiter",
+        "planet",
+        "raksasa gas",
+        "badai",
+        "tata surya"
+      ],
+      "pakai": "fxPlanetJupiter(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/planet_saturnus",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPlanetSaturnus"
+      ],
+      "deskripsi": "Saturnus kuning krem dengan cincin miring berlapis, untuk cincin planet.",
+      "cocok_untuk": [
+        "saturnus",
+        "cincin",
+        "planet",
+        "tata surya"
+      ],
+      "pakai": "fxPlanetSaturnus(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/planet_uranus",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPlanetUranus"
+      ],
+      "deskripsi": "Uranus biru kehijauan dengan cincin hampir tegak, untuk raksasa es dan kemiringan sumbu.",
+      "cocok_untuk": [
+        "uranus",
+        "planet",
+        "raksasa es",
+        "tata surya"
+      ],
+      "pakai": "fxPlanetUranus(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/planet_neptunus",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPlanetNeptunus"
+      ],
+      "deskripsi": "Neptunus biru dengan pita awan dan badai gelap, untuk planet terluar.",
+      "cocok_untuk": [
+        "neptunus",
+        "planet",
+        "raksasa es",
+        "tata surya"
+      ],
+      "pakai": "fxPlanetNeptunus(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/planet_katai_pluto",
+      "file": "bahan/efek/tata_surya.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPlanetPluto"
+      ],
+      "deskripsi": "Pluto berbatu es dengan wilayah terang berbentuk hati, untuk planet katai.",
+      "cocok_untuk": [
+        "pluto",
+        "planet katai",
+        "sabuk kuiper",
+        "tata surya"
+      ],
+      "pakai": "fxPlanetPluto(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_tata_surya.js"
+    },
+    {
+      "id": "efek/bintang",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBintang"
+      ],
+      "deskripsi": "Ikon bintang berkilau dengan bintang kecil, untuk langit malam dan cahaya bintang.",
+      "cocok_untuk": [
+        "bintang",
+        "langit malam",
+        "astronomi",
+        "cahaya"
+      ],
+      "pakai": "fxBintang(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/asteroid",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAsteroid"
+      ],
+      "deskripsi": "Batu asteroid tidak beraturan berkawah, untuk asteroid dan sabuk asteroid.",
+      "cocok_untuk": [
+        "asteroid",
+        "batu angkasa",
+        "sabuk asteroid",
+        "astronomi"
+      ],
+      "pakai": "fxAsteroid(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/komet",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKomet"
+      ],
+      "deskripsi": "Komet dengan inti es dan ekor panjang, untuk komet mendekati Matahari.",
+      "cocok_untuk": [
+        "komet",
+        "ekor komet",
+        "es",
+        "astronomi"
+      ],
+      "pakai": "fxKomet(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/meteor",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMeteor"
+      ],
+      "deskripsi": "Meteor berpijar dengan jejak cahaya, untuk bintang jatuh saat memasuki atmosfer.",
+      "cocok_untuk": [
+        "meteor",
+        "bintang jatuh",
+        "atmosfer",
+        "astronomi"
+      ],
+      "pakai": "fxMeteor(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/galaksi",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGalaksi"
+      ],
+      "deskripsi": "Galaksi spiral dengan inti terang dan lengan bintang, untuk galaksi dan Bima Sakti.",
+      "cocok_untuk": [
+        "galaksi",
+        "bima sakti",
+        "bintang",
+        "alam semesta"
+      ],
+      "pakai": "fxGalaksi(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/nebula",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxNebula"
+      ],
+      "deskripsi": "Awan gas dan debu berwarna dengan bintang kecil, untuk nebula dan pembentukan bintang.",
+      "cocok_untuk": [
+        "nebula",
+        "gas",
+        "debu kosmik",
+        "bintang"
+      ],
+      "pakai": "fxNebula(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/black_hole",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBlackHole"
+      ],
+      "deskripsi": "Lubang hitam dengan cakram akresi terang, untuk gravitasi dan black hole.",
+      "cocok_untuk": [
+        "lubang hitam",
+        "black hole",
+        "gravitasi",
+        "cakram akresi"
+      ],
+      "pakai": "fxBlackHole(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/gerhana_matahari",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGerhanaMatahari"
+      ],
+      "deskripsi": "Piringan gelap Bulan menutupi Matahari dengan korona terang, untuk gerhana Matahari total.",
+      "cocok_untuk": [
+        "gerhana matahari",
+        "korona",
+        "bulan",
+        "matahari"
+      ],
+      "pakai": "fxGerhanaMatahari(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/gerhana_bulan",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGerhanaBulan"
+      ],
+      "deskripsi": "Bulan merah kecokelatan berkawah, untuk gerhana Bulan total.",
+      "cocok_untuk": [
+        "gerhana bulan",
+        "bulan darah",
+        "bayangan bumi",
+        "astronomi"
+      ],
+      "pakai": "fxGerhanaBulan(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/matahari_terbit",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMatahariTerbit"
+      ],
+      "deskripsi": "Ikon Matahari bergerak naik di garis horizon, untuk fajar dan matahari terbit.",
+      "cocok_untuk": [
+        "matahari terbit",
+        "fajar",
+        "pagi",
+        "horizon"
+      ],
+      "pakai": "fxMatahariTerbit(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "efek/matahari_terbenam",
+      "file": "bahan/efek/fenomena_angkasa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMatahariTerbenam"
+      ],
+      "deskripsi": "Ikon Matahari bergerak turun di garis horizon, untuk senja dan matahari terbenam.",
+      "cocok_untuk": [
+        "matahari terbenam",
+        "senja",
+        "sore",
+        "horizon"
+      ],
+      "pakai": "fxMatahariTerbenam(p, t, {}); // fxCard, gambar transparan 600×600",
+      "uji": "uji/uji_fenomena_angkasa.js"
     }
   ]
 }
