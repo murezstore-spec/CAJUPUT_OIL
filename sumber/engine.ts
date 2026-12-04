@@ -206,7 +206,7 @@ export type BidikOpsi = { arah?: number; fov?: number; skala?: number; naik?: nu
 /** kamera tidak boleh terhalang/menembus benda (dinding, pagar, tiang, pohon) di antara subjek dan kamera.
  *  Lorong pandang dari subjek ke kamera diperiksa terhadap kotak semua benda dunia. Benda rendah (di bawah sepertiga bawah subjek:
  *  pagar rendah, pot, semak) boleh ada di depan. Kalau terhalang: coba sudut lain / lebih tinggi; kalau tetap terhalang, kamera dimajukan. */
-function halangan(look: THREE.Vector3, pos: THREE.Vector3, V: number, pusat: THREE.Vector3, r: number, bawah: number): number {
+function halangan(look: THREE.Vector3, pos: THREE.Vector3, V: number, pusat: THREE.Vector3, r: number, bawah: number, diri: [THREE.Vector3, number][] = []): number {
   scene.updateMatrixWorld(true);                                          // posisi benda yang baru dibuat belum dihitung sebelum render pertama
   const dir = pos.clone().sub(look), d = dir.length(); dir.normalize();
   const kotak: THREE.Box3[] = [], bb = new THREE.Box3();
@@ -216,6 +216,7 @@ function halangan(look: THREE.Vector3, pos: THREE.Vector3, V: number, pusat: THR
     if (sz.y < 0.06 && bb.max.y < 0.15) return;                         // lantai/tanah/jalan datar
     if (Math.max(sz.x, sz.z) > 40) return;                                // tanah besar, bukit jauh
     if (bb.distanceToPoint(pusat) < r) return;                            // bagian subjek itu sendiri
+    if (diri.some(([p, rd]) => bb.distanceToPoint(p) < rd)) return;       // bagian salah satu subjek (bidikan berdua)
     kotak.push(bb.clone());
   });
   const lw = (V * (W / H)) * 0.32, lh = V * 0.32, box = new THREE.Box3(), p = new THREE.Vector3();
@@ -238,11 +239,12 @@ export function bidik(s: Subjek | Subjek[], jenis: JenisShot = "medium", o: Bidi
   const fov = o.fov ?? 40, vf = THREE.MathUtils.degToRad(fov * (PORTRAIT ? 1 : 0.75)), aspect = W / H;
   let V = tinggi * kv * (o.skala ?? 1);
   if (L.length > 1) V = Math.max(V, (span + Math.max(0.8, tinggi * 0.45)) / (aspect * 0.92));   // semua subjek muat ke samping
-  else if (L[0].lebar && jenis !== "closeup") V = Math.max(V, (L[0].lebar * 1.15) / aspect);         // benda/bangunan lebar: muat utuh ke samping
+  else if (L[0].lebar) V = Math.max(V, (L[0].lebar * 1.15) / aspect);         // benda/bangunan/tulisan lebar: muat utuh ke samping (closeup juga, supaya tidak terpotong)
   const fx = L.length === 1 && jenis !== "wide" ? (L[0].fokusX ?? 0) * (jenis === "closeup" ? 1 : 0.5) : 0;
   const look = new THREE.Vector3(cx + fx + (o.geserX ?? 0), alas + tinggi * ly, cz);
   const d = V / 2 / Math.tan(vf / 2);
   const r = Math.max(...L.map((x) => (x.lebar ? x.lebar * 0.7 : x.tinggi * 0.3))) + 0.1, rr = L.length > 1 ? Math.min(r, 0.6) : r;
+  const diri: [THREE.Vector3, number][] = L.length > 1 ? L.map((x) => [new THREE.Vector3(x.at[0], x.at[1] + x.tinggi / 2, x.at[2]), (x.lebar ? x.lebar * 0.6 : x.tinggi * 0.35) + 0.1]) : [];
   const pusat = new THREE.Vector3(cx, alas + tinggi / 2, cz), bawah = Math.max(0.12, alas + tinggi * 0.35);
   const posDari = (azD: number, elD: number) => {
     const a = THREE.MathUtils.degToRad(azD), e = THREE.MathUtils.degToRad(elD);
@@ -252,7 +254,7 @@ export function bidik(s: Subjek | Subjek[], jenis: JenisShot = "medium", o: Bidi
   const az0 = o.arah ?? 15, el0 = (jenis === "wide" ? 12 : 4) + (o.naik ?? 0);
   let pos: THREE.Vector3 | null = null, terbaik = { q: posDari(az0, el0), t: Infinity };
   for (const [da, de] of [[0, 0], [25, 0], [-25, 0], [0, 14], [45, 6], [-45, 6], [0, 26], [90, 6], [-90, 6], [160, 6], [-160, 6], [180, 14]]) {   // kartu selalu menghadap kamera, jadi sudut belakang pun aman
-    const q = posDari(az0 + da, el0 + de), t = halangan(look, q, V, pusat, rr, bawah);
+    const q = posDari(az0 + da, el0 + de), t = halangan(look, q, V, pusat, rr, bawah, diri);
     if (t < 0) { pos = q; break; }
     if (t > terbaik.t || terbaik.t === Infinity) terbaik = { q, t };
   }
