@@ -782,6 +782,457 @@
       ],
       "pakai": "fxMatahariTerbenam(p, t, {}); // fxCard, gambar transparan 600×600",
       "uji": "uji/uji_fenomena_angkasa.js"
+    },
+    {
+      "id": "dasar/permukaan_antariksa",
+      "file": "bahan/dasar/permukaan_antariksa.js",
+      "jenis": "dasar",
+      "ekspor": [
+        "permukaanAntariksa"
+      ],
+      "deskripsi": "Alas luas bulan abu-abu atau Mars merah, tanpa bukit bumi.",
+      "cocok_untuk": [
+        "bulan",
+        "mars",
+        "tanah planet"
+      ],
+      "pakai": "permukaanAntariksa(ox,oz,{jenis:\"bulan\"|\"mars\"})"
+    },
+    {
+      "id": "potongan/latar_angkasa",
+      "file": "bahan/potongan/latar_angkasa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "latarAngkasa"
+      ],
+      "deskripsi": "Bintang dan globe Bumi ilustratif sebagai potongan latar preset.",
+      "cocok_untuk": [
+        "orbit",
+        "bumi",
+        "angkasa"
+      ],
+      "pakai": "const L=latarAngkasa(ox,oz,{bumi:true}); // L.bumi subjek"
+    },
+    {
+      "id": "potongan/modul_antariksa",
+      "file": "bahan/potongan/modul_antariksa.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "modulAntariksa"
+      ],
+      "deskripsi": "Modul habitat silinder dengan pintu, antena dan panel surya opsional.",
+      "cocok_untuk": [
+        "habitat",
+        "stasiun",
+        "antariksa"
+      ],
+      "pakai": "const H=modulAntariksa(x,z,{panel:true}); // H.subjek, H.pintu, H.jejak"
+    },
+    {
+      "id": "potongan/roket_statis",
+      "file": "bahan/potongan/roket_statis.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "roketStatis"
+      ],
+      "deskripsi": "Roket 3D berdiri untuk landasan; tidak bergerak.",
+      "cocok_untuk": [
+        "roket",
+        "landasan",
+        "peluncuran"
+      ],
+      "pakai": "const R=roketStatis(x,z,{skala:1}); // R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/medan_planet",
+      "file": "bahan/potongan/medan_planet.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "medanPlanet"
+      ],
+      "deskripsi": "Batu low-poly dan bibir kawah dekoratif, tanpa alas.",
+      "cocok_untuk": [
+        "kawah",
+        "batu",
+        "bulan",
+        "mars"
+      ],
+      "pakai": "const M=medanPlanet(x,z,{jenis:\"bulan\"|\"mars\"}); // M.kawah,M.batu"
+    },
+    {
+      "id": "preset/permukaan_bulan",
+      "file": "bahan/preset/permukaan_bulan.js",
+      "jenis": "preset",
+      "ekspor": [
+        "permukaanBulan"
+      ],
+      "deskripsi": "Dataran Bulan abu-abu, kawah, habitat, Bumi di kejauhan; gunakan efek astronot berhelm untuk eksplorasi.",
+      "cocok_untuk": [
+        "bulan",
+        "kawah",
+        "habitat",
+        "eksplorasi",
+        "pendaratan"
+      ],
+      "pakai": "const R=permukaanBulan(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "dataran",
+        "jalurHabitat"
+      ],
+      "titik": [
+        "habitat",
+        "pintuHabitat",
+        "kawah",
+        "batu",
+        "bumi"
+      ],
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_permukaan_planet.js"
+    },
+    {
+      "id": "preset/permukaan_mars",
+      "file": "bahan/preset/permukaan_mars.js",
+      "jenis": "preset",
+      "ekspor": [
+        "permukaanMars"
+      ],
+      "deskripsi": "Dataran Mars merah berbatu dengan habitat dan kawah, cocok untuk ilustrasi rover dan penjelajahan.",
+      "cocok_untuk": [
+        "mars",
+        "rover",
+        "eksplorasi",
+        "kawah",
+        "habitat"
+      ],
+      "pakai": "const R=permukaanMars(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "dataran",
+        "jalurHabitat"
+      ],
+      "titik": [
+        "habitat",
+        "pintuHabitat",
+        "kawah",
+        "batu"
+      ],
+      "mood_disarankan": [
+        "senja",
+        "siang"
+      ],
+      "uji": "uji/uji_permukaan_planet.js"
+    },
+    {
+      "id": "preset/orbit_bumi",
+      "file": "bahan/preset/orbit_bumi.js",
+      "jenis": "preset",
+      "ekspor": [
+        "orbitBumi"
+      ],
+      "deskripsi": "Dek luar stasiun, modul dan panel surya dengan Bumi di kejauhan; ilustrasi orbit, gunakan efek berhelm di luar.",
+      "cocok_untuk": [
+        "orbit",
+        "bumi",
+        "stasiun",
+        "panel surya",
+        "antariksa"
+      ],
+      "pakai": "const R=orbitBumi(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "dek"
+      ],
+      "titik": [
+        "bumi",
+        "modul",
+        "pintuModul",
+        "dek"
+      ],
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_orbit_dan_angkasa.js"
+    },
+    {
+      "id": "preset/ruang_angkasa_dalam",
+      "file": "bahan/preset/ruang_angkasa_dalam.js",
+      "jenis": "preset",
+      "ekspor": [
+        "ruangAngkasaDalam"
+      ],
+      "deskripsi": "Ruang hampa berbintang tanpa lantai; hanya untuk efek planet, satelit, galaksi atau astronot berhelm, bukan karakter berjalan.",
+      "cocok_untuk": [
+        "vakum",
+        "angkasa",
+        "galaksi",
+        "planet",
+        "satelit"
+      ],
+      "pakai": "const R=ruangAngkasaDalam(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "ruangEfek"
+      ],
+      "titik": [
+        "pusatEfek",
+        "langitBintang"
+      ],
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_orbit_dan_angkasa.js"
+    },
+    {
+      "id": "preset/stasiun_antariksa",
+      "file": "bahan/preset/stasiun_antariksa.js",
+      "jenis": "preset",
+      "ekspor": [
+        "stasiunAntariksa"
+      ],
+      "deskripsi": "Interior kabin stasiun dengan konsol dan jendela menghadap Bumi; ruang aman untuk pemeran.",
+      "cocok_untuk": [
+        "kabin",
+        "stasiun",
+        "astronot",
+        "konsol",
+        "observasi"
+      ],
+      "pakai": "const R=stasiunAntariksa(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "lorong",
+        "depanKonsol"
+      ],
+      "titik": [
+        "jendela",
+        "konsolKiri",
+        "konsolKanan",
+        "bumi"
+      ],
+      "mood_disarankan": [
+        "malam",
+        "ruanganRedup"
+      ],
+      "uji": "uji/uji_kabin_dan_landasan.js"
+    },
+    {
+      "id": "preset/landasan_roket",
+      "file": "bahan/preset/landasan_roket.js",
+      "jenis": "preset",
+      "ekspor": [
+        "landasanRoket"
+      ],
+      "deskripsi": "Landasan di Bumi dengan roket 3D statis, menara layanan dan zona observasi.",
+      "cocok_untuk": [
+        "roket",
+        "peluncuran",
+        "landasan",
+        "menara",
+        "persiapan"
+      ],
+      "pakai": "const R=landasanRoket(ox,oz,{tanah:true}); // R.subjek, R.area, R.titik",
+      "area": [
+        "zonaObservasi",
+        "jalurMasuk"
+      ],
+      "titik": [
+        "roket",
+        "menara",
+        "landasan"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja"
+      ],
+      "uji": "uji/uji_kabin_dan_landasan.js"
+    },
+    {
+      "id": "efek/roket",
+      "file": "bahan/efek/transportasi_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxRoket"
+      ],
+      "deskripsi": "Roket tegak tanpa api — untuk persiapan misi atau struktur roket.",
+      "cocok_untuk": [
+        "roket",
+        "peluncuran",
+        "mesin",
+        "misi"
+      ],
+      "pakai": "fxRoket(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "efek/roket_meluncur",
+      "file": "bahan/efek/transportasi_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxRoketMeluncur"
+      ],
+      "deskripsi": "Roket dengan semburan api bergerak — untuk ilustrasi lepas landas atau pendorong aktif.",
+      "cocok_untuk": [
+        "roket",
+        "lepas landas",
+        "api",
+        "dorongan"
+      ],
+      "pakai": "fxRoketMeluncur(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "efek/kapsul_antariksa",
+      "file": "bahan/efek/transportasi_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKapsulAntariksa"
+      ],
+      "deskripsi": "Kapsul berawak berbentuk kerucut — untuk misi pulang atau kendaraan awak.",
+      "cocok_untuk": [
+        "kapsul",
+        "awak",
+        "misi",
+        "reentry"
+      ],
+      "pakai": "fxKapsulAntariksa(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "efek/satelit",
+      "file": "bahan/efek/transportasi_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSatelit"
+      ],
+      "deskripsi": "Satelit dengan dua panel surya dan antena — untuk komunikasi dan orbit.",
+      "cocok_untuk": [
+        "satelit",
+        "orbit",
+        "antena",
+        "panel surya"
+      ],
+      "pakai": "fxSatelit(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "efek/rover_mars",
+      "file": "bahan/efek/transportasi_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxRoverMars"
+      ],
+      "deskripsi": "Rover Mars beroda dan kamera — untuk eksplorasi permukaan Mars (gambar statis).",
+      "cocok_untuk": [
+        "rover",
+        "mars",
+        "robot",
+        "eksplorasi"
+      ],
+      "pakai": "fxRoverMars(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "efek/pesawat_antariksa",
+      "file": "bahan/efek/transportasi_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPesawatAntariksa"
+      ],
+      "deskripsi": "Pesawat ulang-alik bersayap — untuk wahana antariksa dan misi orbital.",
+      "cocok_untuk": [
+        "shuttle",
+        "pesawat",
+        "wahana",
+        "orbit"
+      ],
+      "pakai": "fxPesawatAntariksa(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "efek/teleskop_antariksa",
+      "file": "bahan/efek/transportasi_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTeleskopAntariksa"
+      ],
+      "deskripsi": "Teleskop orbital dengan tabung optik dan panel surya — untuk observasi langit.",
+      "cocok_untuk": [
+        "teleskop",
+        "observasi",
+        "astronomi",
+        "orbit"
+      ],
+      "pakai": "fxTeleskopAntariksa(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "efek/astronot_pria",
+      "file": "bahan/efek/astronot_berhelm.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAstronotPria"
+      ],
+      "deskripsi": "Astronot pria berhelm dan pakaian antariksa lengkap, melambaikan tangan; ilustrasi EVA, bukan pemeran berjalan.",
+      "cocok_untuk": [
+        "astronot",
+        "helm",
+        "EVA",
+        "pria",
+        "angkasa"
+      ],
+      "pakai": "fxAstronotPria(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "efek/astronot_wanita",
+      "file": "bahan/efek/astronot_berhelm.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxAstronotWanita"
+      ],
+      "deskripsi": "Astronot wanita berhelm dan pakaian antariksa lengkap, melambaikan tangan; ilustrasi EVA, bukan pemeran berjalan.",
+      "cocok_untuk": [
+        "astronot",
+        "helm",
+        "EVA",
+        "wanita",
+        "angkasa"
+      ],
+      "pakai": "fxAstronotWanita(p,t,{})",
+      "uji": "uji/uji_properti_antariksa.js"
+    },
+    {
+      "id": "pemeran/astronot_pria",
+      "file": "bahan/pemeran/astronot_pria.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "astronotPria"
+      ],
+      "deskripsi": "Awak antariksa pria berkostum kabin tanpa helm, untuk interior stasiun atau di Bumi, bukan EVA.",
+      "cocok_untuk": [
+        "astronot",
+        "awak",
+        "kabin",
+        "pria"
+      ],
+      "pakai": "import modul untuk mendaftarkan CAST.astronot_pria; act(kartu,\"astronot_pria\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_kabin_dan_landasan.js"
+    },
+    {
+      "id": "pemeran/astronot_wanita",
+      "file": "bahan/pemeran/astronot_wanita.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "astronotWanita"
+      ],
+      "deskripsi": "Awak antariksa wanita berkostum kabin tanpa helm, untuk interior stasiun atau di Bumi, bukan EVA.",
+      "cocok_untuk": [
+        "astronot",
+        "awak",
+        "kabin",
+        "wanita"
+      ],
+      "pakai": "import modul untuk mendaftarkan CAST.astronot_wanita; act(kartu,\"astronot_wanita\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_kabin_dan_landasan.js"
     }
   ]
 }
