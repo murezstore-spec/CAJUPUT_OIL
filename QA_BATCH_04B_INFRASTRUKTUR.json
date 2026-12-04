@@ -1,0 +1,297 @@
+{
+  "batch": "04B",
+  "baseline_catalog_git_blob": "fdd52f9586b843d0ef55001ad3aa7c1faa1e2de2",
+  "baseline_count": 115,
+  "new_entries": 14,
+  "total_after_upload": 129,
+  "new_js_files": 8,
+  "syntax_pass": 10,
+  "geometry_pass": 42,
+  "detail_pass": 28,
+  "story_harness_pass": 2,
+  "max_mesh_sample": 502,
+  "catalog_prefix_preserved": 115,
+  "actual_dependency_hashes": {
+    "katalog_base.json": "fdd52f9586b843d0ef55001ad3aa7c1faa1e2de2",
+    "bahan/dasar/tanah.js": "45775d654820e20f19af63ab3c246dd19a9a555f",
+    "bahan/potongan/jalan_kota.js": "7ce0571686d6046aa691401e5407a8e2bb6ae403",
+    "bahan/potongan/perabot_kota.js": "eb3d9dd97c7e1d31f322e9f1e17cc482ff506361",
+    "bahan/potongan/kendaraan_statis.js": "120f03ea951da60ba95dd244fbaccd57f623546b",
+    "bahan/bangunan/ruko.js": "fcd7c4def40d353fac00a88961df8fc6676012a9"
+  },
+  "geometry": [
+    {
+      "id": "potongan/tiang_listrik",
+      "mode": "default",
+      "mesh": 13
+    },
+    {
+      "id": "potongan/tiang_listrik",
+      "mode": "small/shift",
+      "mesh": 13
+    },
+    {
+      "id": "potongan/tiang_listrik",
+      "mode": "large",
+      "mesh": 13
+    },
+    {
+      "id": "potongan/kabel_listrik",
+      "mode": "default",
+      "mesh": 60
+    },
+    {
+      "id": "potongan/kabel_listrik",
+      "mode": "small/shift",
+      "mesh": 60
+    },
+    {
+      "id": "potongan/kabel_listrik",
+      "mode": "large",
+      "mesh": 60
+    },
+    {
+      "id": "potongan/rambu_lalu_lintas",
+      "mode": "default",
+      "mesh": 19
+    },
+    {
+      "id": "potongan/rambu_lalu_lintas",
+      "mode": "small/shift",
+      "mesh": 19
+    },
+    {
+      "id": "potongan/rambu_lalu_lintas",
+      "mode": "large",
+      "mesh": 19
+    },
+    {
+      "id": "potongan/papan_penunjuk_jalan",
+      "mode": "default",
+      "mesh": 7
+    },
+    {
+      "id": "potongan/papan_penunjuk_jalan",
+      "mode": "small/shift",
+      "mesh": 7
+    },
+    {
+      "id": "potongan/papan_penunjuk_jalan",
+      "mode": "large",
+      "mesh": 7
+    },
+    {
+      "id": "potongan/hydrant_kota",
+      "mode": "default",
+      "mesh": 11
+    },
+    {
+      "id": "potongan/hydrant_kota",
+      "mode": "small/shift",
+      "mesh": 11
+    },
+    {
+      "id": "potongan/hydrant_kota",
+      "mode": "large",
+      "mesh": 11
+    },
+    {
+      "id": "potongan/drainase_kota",
+      "mode": "default",
+      "mesh": 35
+    },
+    {
+      "id": "potongan/drainase_kota",
+      "mode": "small/shift",
+      "mesh": 35
+    },
+    {
+      "id": "potongan/drainase_kota",
+      "mode": "large",
+      "mesh": 35
+    },
+    {
+      "id": "potongan/jembatan_kota",
+      "mode": "default",
+      "mesh": 62
+    },
+    {
+      "id": "potongan/jembatan_kota",
+      "mode": "small/shift",
+      "mesh": 62
+    },
+    {
+      "id": "potongan/jembatan_kota",
+      "mode": "large",
+      "mesh": 62
+    },
+    {
+      "id": "potongan/jalan_layang",
+      "mode": "default",
+      "mesh": 85
+    },
+    {
+      "id": "potongan/jalan_layang",
+      "mode": "small/shift",
+      "mesh": 85
+    },
+    {
+      "id": "potongan/jalan_layang",
+      "mode": "large",
+      "mesh": 85
+    },
+    {
+      "id": "potongan/pompa_spbu",
+      "mode": "default",
+      "mesh": 22
+    },
+    {
+      "id": "potongan/pompa_spbu",
+      "mode": "small/shift",
+      "mesh": 22
+    },
+    {
+      "id": "potongan/pompa_spbu",
+      "mode": "large",
+      "mesh": 22
+    },
+    {
+      "id": "bangunan/kanopi_spbu",
+      "mode": "default",
+      "mesh": 23
+    },
+    {
+      "id": "bangunan/kanopi_spbu",
+      "mode": "small/shift",
+      "mesh": 23
+    },
+    {
+      "id": "bangunan/kanopi_spbu",
+      "mode": "large",
+      "mesh": 23
+    },
+    {
+      "id": "preset/jalan_utilitas_kota",
+      "mode": "default",
+      "mesh": 502,
+      "area": 3,
+      "points": 11
+    },
+    {
+      "id": "preset/jalan_utilitas_kota",
+      "mode": "translated/no soil",
+      "mesh": 501,
+      "area": 3,
+      "points": 11
+    },
+    {
+      "id": "preset/jalan_utilitas_kota",
+      "mode": "lamps",
+      "mesh": 502,
+      "area": 3,
+      "points": 11
+    },
+    {
+      "id": "preset/jembatan_sungai_kota",
+      "mode": "default",
+      "mesh": 157,
+      "area": 4,
+      "points": 5
+    },
+    {
+      "id": "preset/jembatan_sungai_kota",
+      "mode": "translated/no soil",
+      "mesh": 156,
+      "area": 4,
+      "points": 5
+    },
+    {
+      "id": "preset/jembatan_sungai_kota",
+      "mode": "lamps",
+      "mesh": 157,
+      "area": 4,
+      "points": 5
+    },
+    {
+      "id": "preset/jalan_layang_kota",
+      "mode": "default",
+      "mesh": 229,
+      "area": 3,
+      "points": 7
+    },
+    {
+      "id": "preset/jalan_layang_kota",
+      "mode": "translated/no soil",
+      "mesh": 228,
+      "area": 3,
+      "points": 7
+    },
+    {
+      "id": "preset/jalan_layang_kota",
+      "mode": "lamps",
+      "mesh": 229,
+      "area": 3,
+      "points": 7
+    },
+    {
+      "id": "preset/spbu_kota",
+      "mode": "default",
+      "mesh": 173,
+      "area": 3,
+      "points": 7
+    },
+    {
+      "id": "preset/spbu_kota",
+      "mode": "translated/no soil",
+      "mesh": 172,
+      "area": 3,
+      "points": 7
+    },
+    {
+      "id": "preset/spbu_kota",
+      "mode": "lamps",
+      "mesh": 173,
+      "area": 3,
+      "points": 7
+    }
+  ],
+  "detail_tests": [
+    "rambu:stop,arah:0",
+    "rambu:stop,arah:1.5707963267948966",
+    "rambu:dilarang_masuk,arah:0",
+    "rambu:dilarang_masuk,arah:1.5707963267948966",
+    "rambu:penyeberangan,arah:0",
+    "rambu:penyeberangan,arah:1.5707963267948966",
+    "rambu:belok,arah:0",
+    "rambu:belok,arah:1.5707963267948966",
+    "papan:kiri",
+    "papan:kanan",
+    "drainase:true,2",
+    "drainase:true,40",
+    "drainase:false,2",
+    "drainase:false,40",
+    "kabel:3,4,0",
+    "kabel:12,6,1.5707963267948966",
+    "kabel:40,9,1.0471975511965976",
+    "jembatan:0",
+    "jembatan:0.7853981633974483",
+    "jembatan:1.5707963267948966",
+    "layang:0",
+    "layang:0.7853981633974483",
+    "layang:1.5707963267948966",
+    "hidran:0",
+    "hidran:1.5707963267948966",
+    "pompa:0",
+    "pompa:1.5707963267948966",
+    "lampu kanopi on/off",
+    "uji/01: timing dan pose",
+    "uji/02: timing dan pose"
+  ],
+  "corrections": [
+    "Area trotoar kiri pada jembatan dipersempit agar tidak mengenai kaki rambu.",
+    "Posisi akses jalan layang disesuaikan karena jalanKota memiliki panjang minimum 8 m, sehingga batas 60 m terjaga."
+  ],
+  "qa_environment": "Node.js 22, Three.js dari bundle lokal lama, harness material dan fungsi engine pengganti. Kombinasi preset memakai bukit:false atau tanah:false. Bukan render aktual.",
+  "webgl": "NOT RUN",
+  "gemini_canvas": "NOT RUN"
+}

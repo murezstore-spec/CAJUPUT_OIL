@@ -2311,6 +2311,312 @@
       ],
       "pakai": "fxLampuLaluLintas(p,t,{})",
       "uji": "uji/uji_transportasi_kota_02.js"
+    },
+    {
+      "id": "potongan/tiang_listrik",
+      "file": "bahan/potongan/utilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "tiangListrik"
+      ],
+      "deskripsi": "Tiang beton berpalang tiga isolator; titik sambungan kabel tersedia.",
+      "cocok_untuk": [
+        "listrik",
+        "tiang",
+        "kota",
+        "desa"
+      ],
+      "pakai": "const R = tiangListrik(x,z,{tinggi:6,arah:0}); // R.grup, R.subjek, R.jejak, R.sambungan"
+    },
+    {
+      "id": "potongan/kabel_listrik",
+      "file": "bahan/potongan/utilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "kabelListrik"
+      ],
+      "deskripsi": "Tiga kabel melendut antartiang, titik tengah di x,z; ujung pada x ± panjang/2.",
+      "cocok_untuk": [
+        "listrik",
+        "kabel",
+        "jaringan",
+        "desa"
+      ],
+      "pakai": "const R = kabelListrik(x,z,{panjang:12,tinggi:6,lendut:0.55,arah:0}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/rambu_lalu_lintas",
+      "file": "bahan/potongan/utilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "rambuLaluLintas"
+      ],
+      "deskripsi": "Rambu jalan generik STOP, larangan masuk, penyeberangan, atau belok.",
+      "cocok_untuk": [
+        "rambu",
+        "jalan",
+        "keselamatan"
+      ],
+      "pakai": "const R = rambuLaluLintas(x,z,{jenis:\"stop\",arah:0}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/papan_penunjuk_jalan",
+      "file": "bahan/potongan/utilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "papanPenunjukJalan"
+      ],
+      "deskripsi": "Papan arah hijau dengan panah kiri atau kanan, dua tiang.",
+      "cocok_untuk": [
+        "arah",
+        "jalan",
+        "petunjuk"
+      ],
+      "pakai": "const R = papanPenunjukJalan(x,z,{panah:\"kanan\",arah:0}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/hydrant_kota",
+      "file": "bahan/potongan/utilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "hydrantKota"
+      ],
+      "deskripsi": "Hidran pemadam merah, tiga sambungan dan tutup katup.",
+      "cocok_untuk": [
+        "hidran",
+        "pemadam",
+        "kota"
+      ],
+      "pakai": "const R = hydrantKota(x,z,{warna:\"#cf5c50\",arah:0}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/drainase_kota",
+      "file": "bahan/potongan/utilitas_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "drainaseKota"
+      ],
+      "deskripsi": "Saluran drainase dangkal ilustratif, tertutup kisi atau terbuka, memanjang x.",
+      "cocok_untuk": [
+        "drainase",
+        "selokan",
+        "jalan",
+        "air"
+      ],
+      "pakai": "const R = drainaseKota(x,z,{panjang:10,tutup:true,arah:0}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "potongan/jembatan_kota",
+      "file": "bahan/potongan/jembatan_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "jembatanKota"
+      ],
+      "deskripsi": "Jembatan jalan statis dengan dek, ramp, pagar dan penyangga.",
+      "cocok_untuk": [
+        "jembatan",
+        "sungai",
+        "jalan"
+      ],
+      "pakai": "const R = jembatanKota(x,z,{arah:0}); // R.grup, R.subjek, R.dek, R.jejak, R.ujungKiri, R.ujungKanan"
+    },
+    {
+      "id": "potongan/jalan_layang",
+      "file": "bahan/potongan/jembatan_kota.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "jalanLayang"
+      ],
+      "deskripsi": "Jalan layang statis dengan ramp, pilar dan ruang jalan di bawah.",
+      "cocok_untuk": [
+        "jalan layang",
+        "flyover",
+        "transportasi"
+      ],
+      "pakai": "const R = jalanLayang(x,z,{arah:0}); // R.grup, R.subjek, R.dek, R.jejak, R.ujungKiri, R.ujungKanan"
+    },
+    {
+      "id": "potongan/pompa_spbu",
+      "file": "bahan/potongan/pompa_spbu.js",
+      "jenis": "potongan",
+      "ekspor": [
+        "pompaSpbu"
+      ],
+      "deskripsi": "Pompa bahan bakar generik dengan layar, selang dan nosel dekoratif.",
+      "cocok_untuk": [
+        "spbu",
+        "pompa",
+        "bensin",
+        "bahan bakar"
+      ],
+      "pakai": "const R = pompaSpbu(x,z,{arah:0}); // R.grup, R.subjek, R.jejak"
+    },
+    {
+      "id": "bangunan/kanopi_spbu",
+      "file": "bahan/bangunan/kanopi_spbu.js",
+      "jenis": "bangunan",
+      "ekspor": [
+        "kanopiSpbu"
+      ],
+      "deskripsi": "Kanopi SPBU terbuka tanpa pompa atau halaman, lampu bisa diaktifkan.",
+      "cocok_untuk": [
+        "spbu",
+        "kanopi",
+        "bahan bakar"
+      ],
+      "pakai": "const R = kanopiSpbu(x,z,{lampu:false}); // R.subjek, R.jejak, R.pintu, R.teras, R.lampu(on)"
+    },
+    {
+      "id": "preset/jalan_utilitas_kota",
+      "file": "bahan/preset/jalan_utilitas_kota.js",
+      "jenis": "preset",
+      "ekspor": [
+        "jalanUtilitasKota"
+      ],
+      "deskripsi": "Jalan kota dengan empat tiang listrik tersambung, rambu, papan arah, hidran, drainase, ruko dan trotoar.",
+      "cocok_untuk": [
+        "tiang listrik",
+        "kabel listrik",
+        "rambu",
+        "drainase",
+        "kota"
+      ],
+      "pakai": "const R = jalanUtilitasKota(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "trotoarBelakang",
+        "trotoarDepan",
+        "depanToko"
+      ],
+      "titik": [
+        "tiang",
+        "kabel",
+        "rambu",
+        "penyeberangan",
+        "papanArah",
+        "hidran",
+        "drainase",
+        "toko",
+        "tokoDua",
+        "mobil",
+        "lampu"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_infrastruktur_kota_01.js"
+    },
+    {
+      "id": "preset/jembatan_sungai_kota",
+      "file": "bahan/preset/jembatan_sungai_kota.js",
+      "jenis": "preset",
+      "ekspor": [
+        "jembatanSungaiKota"
+      ],
+      "deskripsi": "Jembatan jalan melintasi sungai ilustratif dengan ramp, tepian dan akses jalan. Area tokoh di tanah.",
+      "cocok_untuk": [
+        "jembatan",
+        "sungai",
+        "jalan",
+        "kota"
+      ],
+      "pakai": "const R = jembatanSungaiKota(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "trotoarKiri",
+        "trotoarKanan",
+        "tepianKiri",
+        "tepianKanan"
+      ],
+      "titik": [
+        "jembatan",
+        "dek",
+        "sungai",
+        "rambu",
+        "lampu"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_infrastruktur_kota_01.js"
+    },
+    {
+      "id": "preset/jalan_layang_kota",
+      "file": "bahan/preset/jalan_layang_kota.js",
+      "jenis": "preset",
+      "ekspor": [
+        "jalanLayangKota"
+      ],
+      "deskripsi": "Jalan layang dengan pilar, ramp, jalan bawah, mobil statis dan trotoar di tanah.",
+      "cocok_untuk": [
+        "jalan layang",
+        "flyover",
+        "jembatan",
+        "transportasi"
+      ],
+      "pakai": "const R = jalanLayangKota(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "trotoarKiri",
+        "trotoarKanan",
+        "plaza"
+      ],
+      "titik": [
+        "jalanLayang",
+        "dek",
+        "jalanBawah",
+        "pilar",
+        "papanArah",
+        "mobil",
+        "lampu"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_infrastruktur_kota_02.js"
+    },
+    {
+      "id": "preset/spbu_kota",
+      "file": "bahan/preset/spbu_kota.js",
+      "jenis": "preset",
+      "ekspor": [
+        "spbuKota"
+      ],
+      "deskripsi": "SPBU generik dengan dua pompa, kanopi, kios, mobil dan akses jalan.",
+      "cocok_untuk": [
+        "spbu",
+        "bensin",
+        "pengisian",
+        "bahan bakar"
+      ],
+      "pakai": "const R = spbuKota(ox,oz,{tanah:true,lampu:false}); // R.subjek, R.area, R.titik, R.lampu(on)",
+      "area": [
+        "depanPompa",
+        "jalurMasuk",
+        "depanKios"
+      ],
+      "titik": [
+        "kanopi",
+        "pompaKiri",
+        "pompaKanan",
+        "kios",
+        "mobil",
+        "hidran",
+        "papanArah"
+      ],
+      "mood_disarankan": [
+        "siang",
+        "fajar",
+        "senja",
+        "malam"
+      ],
+      "uji": "uji/uji_infrastruktur_kota_02.js"
     }
   ]
 }
