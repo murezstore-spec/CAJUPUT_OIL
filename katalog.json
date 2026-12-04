@@ -1233,6 +1233,250 @@
       ],
       "pakai": "import modul untuk mendaftarkan CAST.astronot_wanita; act(kartu,\"astronot_wanita\",\"smile\",lt,T,{at:[x,z]})",
       "uji": "uji/uji_kabin_dan_landasan.js"
+    },
+    {
+      "id": "efek/rotasi_bumi",
+      "file": "bahan/efek/proses_orbit.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxRotasiBumi"
+      ],
+      "deskripsi": "Bumi berputar pada poros miring dengan panah arah; untuk rotasi dan pergantian siang malam.",
+      "cocok_untuk": [
+        "rotasi",
+        "bumi",
+        "poros",
+        "siang malam"
+      ],
+      "pakai": "fxRotasiBumi(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_proses_orbit.js"
+    },
+    {
+      "id": "efek/revolusi_bumi",
+      "file": "bahan/efek/proses_orbit.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxRevolusiBumi"
+      ],
+      "deskripsi": "Bumi mengitari Matahari pada lintasan diagram; untuk revolusi dan satu tahun.",
+      "cocok_untuk": [
+        "revolusi",
+        "bumi",
+        "matahari",
+        "tahun",
+        "orbit"
+      ],
+      "pakai": "fxRevolusiBumi(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_proses_orbit.js"
+    },
+    {
+      "id": "efek/siklus_fase_bulan",
+      "file": "bahan/efek/proses_orbit.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSiklusFaseBulan"
+      ],
+      "deskripsi": "Cakram Bulan berubah dari baru, sabit, separuh, cembung hingga penuh dan kembali; untuk siklus fase bulan.",
+      "cocok_untuk": [
+        "fase bulan",
+        "siklus",
+        "sabit",
+        "purnama"
+      ],
+      "pakai": "fxSiklusFaseBulan(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_proses_orbit.js"
+    },
+    {
+      "id": "efek/orbit_satelit",
+      "file": "bahan/efek/proses_orbit.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxOrbitSatelit"
+      ],
+      "deskripsi": "Satelit panel surya mengitari Bumi pada lintasan diagram; untuk satelit buatan dan orbit.",
+      "cocok_untuk": [
+        "satelit",
+        "orbit",
+        "bumi",
+        "teknologi"
+      ],
+      "pakai": "fxOrbitSatelit(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_proses_orbit.js"
+    },
+    {
+      "id": "efek/tabrakan_asteroid",
+      "file": "bahan/efek/peristiwa_kosmik.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTabrakanAsteroid"
+      ],
+      "deskripsi": "Asteroid mendekati planet lalu menabrak, memunculkan kilatan, serpihan dan gelombang benturan; ilustrasi dampak tumbukan.",
+      "cocok_untuk": [
+        "asteroid",
+        "tabrakan",
+        "tumbukan",
+        "planet",
+        "benturan"
+      ],
+      "pakai": "fxTabrakanAsteroid(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_peristiwa_kosmik.js"
+    },
+    {
+      "id": "efek/penggabungan_black_hole",
+      "file": "bahan/efek/peristiwa_kosmik.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPenggabunganBlackHole"
+      ],
+      "deskripsi": "Dua lubang hitam berputar mendekat kemudian menyatu, disertai ilustrasi gelombang gravitasi.",
+      "cocok_untuk": [
+        "black hole",
+        "lubang hitam",
+        "penggabungan",
+        "tabrakan",
+        "gelombang gravitasi"
+      ],
+      "pakai": "fxPenggabunganBlackHole(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_peristiwa_kosmik.js"
+    },
+    {
+      "id": "efek/gelombang_gravitasi",
+      "file": "bahan/efek/peristiwa_kosmik.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGelombangGravitasi"
+      ],
+      "deskripsi": "Garis gelombang beriak menjalar dari sumber kompak; diagram konseptual gangguan ruang-waktu.",
+      "cocok_untuk": [
+        "gelombang gravitasi",
+        "ruang waktu",
+        "riak",
+        "lubang hitam"
+      ],
+      "pakai": "fxGelombangGravitasi(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_peristiwa_kosmik.js"
+    },
+    {
+      "id": "efek/supernova",
+      "file": "bahan/efek/peristiwa_kosmik.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSupernova"
+      ],
+      "deskripsi": "Bintang terang meledak dan materi mengembang ke luar; untuk penjelasan ledakan bintang.",
+      "cocok_untuk": [
+        "supernova",
+        "bintang",
+        "ledakan",
+        "materi"
+      ],
+      "pakai": "fxSupernova(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_peristiwa_kosmik.js"
+    },
+    {
+      "id": "efek/peluncuran_roket",
+      "file": "bahan/efek/sains_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPeluncuranRoket"
+      ],
+      "deskripsi": "Roket naik menjauhi landasan dan menara dengan api dan asap; untuk tahap lepas landas, bukan kendaraan 3D.",
+      "cocok_untuk": [
+        "roket",
+        "peluncuran",
+        "lepas landas",
+        "landasan",
+        "propulsi"
+      ],
+      "pakai": "fxPeluncuranRoket(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_sains_antariksa.js"
+    },
+    {
+      "id": "efek/pulsar",
+      "file": "bahan/efek/sains_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPulsar"
+      ],
+      "deskripsi": "Bintang neutron dengan dua berkas radiasi berputar; diagram ilustratif pulsar.",
+      "cocok_untuk": [
+        "pulsar",
+        "bintang neutron",
+        "radiasi",
+        "rotasi"
+      ],
+      "pakai": "fxPulsar(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_sains_antariksa.js"
+    },
+    {
+      "id": "efek/lensa_gravitasi",
+      "file": "bahan/efek/sains_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxLensaGravitasi"
+      ],
+      "deskripsi": "Busur cahaya melengkung di sekitar objek masif; diagram konseptual lensa gravitasi.",
+      "cocok_untuk": [
+        "lensa gravitasi",
+        "cahaya",
+        "galaksi",
+        "ruang waktu"
+      ],
+      "pakai": "fxLensaGravitasi(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_sains_antariksa.js"
+    },
+    {
+      "id": "efek/sabuk_asteroid",
+      "file": "bahan/efek/sains_antariksa.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSabukAsteroid"
+      ],
+      "deskripsi": "Kumpulan asteroid di antara dua lintasan planet yang mengitari Matahari; diagram tata letak sabuk asteroid.",
+      "cocok_untuk": [
+        "sabuk asteroid",
+        "asteroid",
+        "tata surya",
+        "orbit"
+      ],
+      "pakai": "fxSabukAsteroid(p, t, {}) // waktu lokal sejak efek muncul, kanvas 600x600 transparan; lihat minimal 3.5 dtk",
+      "mood_disarankan": [
+        "malam"
+      ],
+      "uji": "uji/uji_sains_antariksa.js"
     }
   ]
 }
