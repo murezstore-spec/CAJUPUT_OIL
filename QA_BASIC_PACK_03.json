@@ -1,0 +1,1095 @@
+{
+  "baseline_github": {
+    "sha": "800ad7850795b7f6139cba6e02027573467eabb8",
+    "entries": 271
+  },
+  "pending_pack02": 112,
+  "new_pack03": 30,
+  "total_catalog": 413,
+  "syntax_pass": 28,
+  "import_pass": 71,
+  "export_pass": 30,
+  "cast_pass": 16,
+  "draw_resources": 30,
+  "draw_samples": 120,
+  "scripts": {
+    "exports": 30,
+    "cast": 16,
+    "pass": 10,
+    "poses": 102,
+    "ok": [
+      "uji_basic_pack_03_gabungan.js",
+      "uji_bayi_03.js",
+      "uji_kendaraan_03_1.js",
+      "uji_kendaraan_03_2.js",
+      "uji_kendaraan_03_3.js",
+      "uji_kendaraan_03_4.js",
+      "uji_pemeran_03_1.js",
+      "uji_pemeran_03_2.js",
+      "uji_pemeran_03_3.js",
+      "uji_pemeran_03_4.js"
+    ],
+    "bad": []
+  },
+  "previous_entries_preserved": 383,
+  "draw_qa": [
+    {
+      "id": "pemeran/anak_laki_laki",
+      "bounds": [
+        {
+          "minX": 186,
+          "minY": 385,
+          "maxX": 426,
+          "maxY": 976,
+          "n": 78664
+        },
+        {
+          "minX": 209,
+          "minY": 394,
+          "maxX": 484,
+          "maxY": 976,
+          "n": 71730
+        },
+        {
+          "minX": 209,
+          "minY": 394,
+          "maxX": 484,
+          "maxY": 976,
+          "n": 72816
+        },
+        {
+          "minX": 186,
+          "minY": 385,
+          "maxX": 426,
+          "maxY": 976,
+          "n": 78664
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/anak_perempuan",
+      "bounds": [
+        {
+          "minX": 170,
+          "minY": 354,
+          "maxX": 431,
+          "maxY": 978,
+          "n": 118067
+        },
+        {
+          "minX": 207,
+          "minY": 362,
+          "maxX": 446,
+          "maxY": 976,
+          "n": 74608
+        },
+        {
+          "minX": 207,
+          "minY": 362,
+          "maxX": 446,
+          "maxY": 976,
+          "n": 75733
+        },
+        {
+          "minX": 170,
+          "minY": 354,
+          "maxX": 431,
+          "maxY": 978,
+          "n": 118067
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/remaja_laki_laki",
+      "bounds": [
+        {
+          "minX": 170,
+          "minY": 271,
+          "maxX": 432,
+          "maxY": 976,
+          "n": 100319
+        },
+        {
+          "minX": 203,
+          "minY": 280,
+          "maxX": 453,
+          "maxY": 976,
+          "n": 86680
+        },
+        {
+          "minX": 203,
+          "minY": 280,
+          "maxX": 453,
+          "maxY": 976,
+          "n": 87047
+        },
+        {
+          "minX": 170,
+          "minY": 271,
+          "maxX": 432,
+          "maxY": 976,
+          "n": 100319
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/remaja_perempuan",
+      "bounds": [
+        {
+          "minX": 170,
+          "minY": 239,
+          "maxX": 437,
+          "maxY": 976,
+          "n": 106336
+        },
+        {
+          "minX": 202,
+          "minY": 249,
+          "maxX": 455,
+          "maxY": 976,
+          "n": 92085
+        },
+        {
+          "minX": 202,
+          "minY": 249,
+          "maxX": 455,
+          "maxY": 976,
+          "n": 92461
+        },
+        {
+          "minX": 170,
+          "minY": 239,
+          "maxX": 437,
+          "maxY": 976,
+          "n": 106336
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/pelajar_laki_laki",
+      "bounds": [
+        {
+          "minX": 174,
+          "minY": 372,
+          "maxX": 413,
+          "maxY": 976,
+          "n": 81170
+        },
+        {
+          "minX": 207,
+          "minY": 380,
+          "maxX": 447,
+          "maxY": 976,
+          "n": 73552
+        },
+        {
+          "minX": 207,
+          "minY": 380,
+          "maxX": 447,
+          "maxY": 976,
+          "n": 74656
+        },
+        {
+          "minX": 174,
+          "minY": 372,
+          "maxX": 413,
+          "maxY": 976,
+          "n": 81170
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/pelajar_perempuan",
+      "bounds": [
+        {
+          "minX": 169,
+          "minY": 376,
+          "maxX": 430,
+          "maxY": 978,
+          "n": 115104
+        },
+        {
+          "minX": 206,
+          "minY": 384,
+          "maxX": 446,
+          "maxY": 976,
+          "n": 73401
+        },
+        {
+          "minX": 206,
+          "minY": 384,
+          "maxX": 446,
+          "maxY": 976,
+          "n": 74514
+        },
+        {
+          "minX": 169,
+          "minY": 376,
+          "maxX": 430,
+          "maxY": 978,
+          "n": 115104
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/ibu_kasual",
+      "bounds": [
+        {
+          "minX": 168,
+          "minY": 257,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 102776
+        },
+        {
+          "minX": 203,
+          "minY": 266,
+          "maxX": 454,
+          "maxY": 976,
+          "n": 88742
+        },
+        {
+          "minX": 203,
+          "minY": 266,
+          "maxX": 454,
+          "maxY": 976,
+          "n": 89061
+        },
+        {
+          "minX": 168,
+          "minY": 257,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 102776
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/ayah_kasual",
+      "bounds": [
+        {
+          "minX": 168,
+          "minY": 228,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 105651
+        },
+        {
+          "minX": 203,
+          "minY": 238,
+          "maxX": 454,
+          "maxY": 976,
+          "n": 91077
+        },
+        {
+          "minX": 203,
+          "minY": 238,
+          "maxX": 454,
+          "maxY": 976,
+          "n": 91442
+        },
+        {
+          "minX": 168,
+          "minY": 228,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 105651
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/nelayan",
+      "bounds": [
+        {
+          "minX": 170,
+          "minY": 242,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 104244
+        },
+        {
+          "minX": 207,
+          "minY": 252,
+          "maxX": 497,
+          "maxY": 976,
+          "n": 90673
+        },
+        {
+          "minX": 207,
+          "minY": 252,
+          "maxX": 497,
+          "maxY": 976,
+          "n": 91047
+        },
+        {
+          "minX": 170,
+          "minY": 242,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 104244
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/pedagang_wanita",
+      "bounds": [
+        {
+          "minX": 128,
+          "minY": 239,
+          "maxX": 471,
+          "maxY": 978,
+          "n": 177167
+        },
+        {
+          "minX": 128,
+          "minY": 249,
+          "maxX": 471,
+          "maxY": 976,
+          "n": 122974
+        },
+        {
+          "minX": 128,
+          "minY": 249,
+          "maxX": 471,
+          "maxY": 976,
+          "n": 123248
+        },
+        {
+          "minX": 128,
+          "minY": 239,
+          "maxX": 471,
+          "maxY": 978,
+          "n": 177167
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/montir",
+      "bounds": [
+        {
+          "minX": 169,
+          "minY": 273,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 99850
+        },
+        {
+          "minX": 206,
+          "minY": 282,
+          "maxX": 495,
+          "maxY": 976,
+          "n": 86612
+        },
+        {
+          "minX": 206,
+          "minY": 282,
+          "maxX": 495,
+          "maxY": 976,
+          "n": 86896
+        },
+        {
+          "minX": 169,
+          "minY": 273,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 99850
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/koki",
+      "bounds": [
+        {
+          "minX": 155,
+          "minY": 269,
+          "maxX": 444,
+          "maxY": 976,
+          "n": 109921
+        },
+        {
+          "minX": 207,
+          "minY": 279,
+          "maxX": 495,
+          "maxY": 976,
+          "n": 95002
+        },
+        {
+          "minX": 207,
+          "minY": 279,
+          "maxX": 495,
+          "maxY": 976,
+          "n": 95292
+        },
+        {
+          "minX": 155,
+          "minY": 269,
+          "maxX": 444,
+          "maxY": 976,
+          "n": 109921
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/tentara",
+      "bounds": [
+        {
+          "minX": 170,
+          "minY": 222,
+          "maxX": 434,
+          "maxY": 976,
+          "n": 107751
+        },
+        {
+          "minX": 206,
+          "minY": 232,
+          "maxX": 495,
+          "maxY": 976,
+          "n": 93580
+        },
+        {
+          "minX": 206,
+          "minY": 232,
+          "maxX": 495,
+          "maxY": 976,
+          "n": 93920
+        },
+        {
+          "minX": 170,
+          "minY": 222,
+          "maxX": 434,
+          "maxY": 976,
+          "n": 107751
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/ustaz",
+      "bounds": [
+        {
+          "minX": 170,
+          "minY": 255,
+          "maxX": 436,
+          "maxY": 976,
+          "n": 106118
+        },
+        {
+          "minX": 200,
+          "minY": 263,
+          "maxX": 453,
+          "maxY": 976,
+          "n": 93200
+        },
+        {
+          "minX": 200,
+          "minY": 263,
+          "maxX": 453,
+          "maxY": 976,
+          "n": 93538
+        },
+        {
+          "minX": 170,
+          "minY": 255,
+          "maxX": 436,
+          "maxY": 976,
+          "n": 106118
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/perawat_pria",
+      "bounds": [
+        {
+          "minX": 168,
+          "minY": 242,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 105613
+        },
+        {
+          "minX": 204,
+          "minY": 252,
+          "maxX": 453,
+          "maxY": 976,
+          "n": 91328
+        },
+        {
+          "minX": 204,
+          "minY": 252,
+          "maxX": 453,
+          "maxY": 976,
+          "n": 91659
+        },
+        {
+          "minX": 168,
+          "minY": 242,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 105613
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "pemeran/perawat_wanita",
+      "bounds": [
+        {
+          "minX": 167,
+          "minY": 247,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 103671
+        },
+        {
+          "minX": 201,
+          "minY": 257,
+          "maxX": 455,
+          "maxY": 976,
+          "n": 89471
+        },
+        {
+          "minX": 201,
+          "minY": 257,
+          "maxX": 455,
+          "maxY": 976,
+          "n": 89832
+        },
+        {
+          "minX": 167,
+          "minY": 247,
+          "maxX": 429,
+          "maxY": 976,
+          "n": 103671
+        }
+      ],
+      "det": true,
+      "static": false
+    },
+    {
+      "id": "efek/becak",
+      "bounds": [
+        {
+          "minX": 68,
+          "minY": 172,
+          "maxX": 542,
+          "maxY": 496,
+          "n": 98578
+        },
+        {
+          "minX": 68,
+          "minY": 172,
+          "maxX": 542,
+          "maxY": 496,
+          "n": 98578
+        },
+        {
+          "minX": 68,
+          "minY": 172,
+          "maxX": 542,
+          "maxY": 496,
+          "n": 98578
+        },
+        {
+          "minX": 68,
+          "minY": 172,
+          "maxX": 542,
+          "maxY": 496,
+          "n": 98578
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/bajaj",
+      "bounds": [
+        {
+          "minX": 75,
+          "minY": 138,
+          "maxX": 515,
+          "maxY": 490,
+          "n": 120562
+        },
+        {
+          "minX": 75,
+          "minY": 138,
+          "maxX": 515,
+          "maxY": 490,
+          "n": 120562
+        },
+        {
+          "minX": 75,
+          "minY": 138,
+          "maxX": 515,
+          "maxY": 490,
+          "n": 120562
+        },
+        {
+          "minX": 75,
+          "minY": 138,
+          "maxX": 515,
+          "maxY": 490,
+          "n": 120562
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/mobil_polisi",
+      "bounds": [
+        {
+          "minX": 58,
+          "minY": 199,
+          "maxX": 540,
+          "maxY": 485,
+          "n": 84429
+        },
+        {
+          "minX": 58,
+          "minY": 199,
+          "maxX": 540,
+          "maxY": 485,
+          "n": 84429
+        },
+        {
+          "minX": 58,
+          "minY": 199,
+          "maxX": 540,
+          "maxY": 485,
+          "n": 84429
+        },
+        {
+          "minX": 58,
+          "minY": 199,
+          "maxX": 540,
+          "maxY": 485,
+          "n": 84429
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/mobil_pemadam",
+      "bounds": [
+        {
+          "minX": 58,
+          "minY": 178,
+          "maxX": 536,
+          "maxY": 499,
+          "n": 116037
+        },
+        {
+          "minX": 58,
+          "minY": 178,
+          "maxX": 536,
+          "maxY": 499,
+          "n": 116037
+        },
+        {
+          "minX": 58,
+          "minY": 178,
+          "maxX": 536,
+          "maxY": 499,
+          "n": 116037
+        },
+        {
+          "minX": 58,
+          "minY": 178,
+          "maxX": 536,
+          "maxY": 499,
+          "n": 116037
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/kapal_nelayan",
+      "bounds": [
+        {
+          "minX": 57,
+          "minY": 86,
+          "maxX": 543,
+          "maxY": 447,
+          "n": 84878
+        },
+        {
+          "minX": 57,
+          "minY": 86,
+          "maxX": 543,
+          "maxY": 447,
+          "n": 84878
+        },
+        {
+          "minX": 57,
+          "minY": 86,
+          "maxX": 543,
+          "maxY": 447,
+          "n": 84878
+        },
+        {
+          "minX": 57,
+          "minY": 86,
+          "maxX": 543,
+          "maxY": 447,
+          "n": 84878
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/perahu_dayung",
+      "bounds": [
+        {
+          "minX": 60,
+          "minY": 146,
+          "maxX": 537,
+          "maxY": 500,
+          "n": 87411
+        },
+        {
+          "minX": 60,
+          "minY": 146,
+          "maxX": 537,
+          "maxY": 500,
+          "n": 87411
+        },
+        {
+          "minX": 60,
+          "minY": 146,
+          "maxX": 537,
+          "maxY": 500,
+          "n": 87411
+        },
+        {
+          "minX": 60,
+          "minY": 146,
+          "maxX": 537,
+          "maxY": 500,
+          "n": 87411
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/kapal_kargo",
+      "bounds": [
+        {
+          "minX": 50,
+          "minY": 136,
+          "maxX": 549,
+          "maxY": 451,
+          "n": 85039
+        },
+        {
+          "minX": 50,
+          "minY": 136,
+          "maxX": 549,
+          "maxY": 451,
+          "n": 85039
+        },
+        {
+          "minX": 50,
+          "minY": 136,
+          "maxX": 549,
+          "maxY": 451,
+          "n": 85039
+        },
+        {
+          "minX": 50,
+          "minY": 136,
+          "maxX": 549,
+          "maxY": 451,
+          "n": 85039
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/pesawat_kecil",
+      "bounds": [
+        {
+          "minX": 65,
+          "minY": 184,
+          "maxX": 518,
+          "maxY": 444,
+          "n": 67093
+        },
+        {
+          "minX": 65,
+          "minY": 184,
+          "maxX": 518,
+          "maxY": 444,
+          "n": 67093
+        },
+        {
+          "minX": 65,
+          "minY": 184,
+          "maxX": 518,
+          "maxY": 444,
+          "n": 67093
+        },
+        {
+          "minX": 65,
+          "minY": 184,
+          "maxX": 518,
+          "maxY": 444,
+          "n": 67093
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/kereta_rangkaian",
+      "bounds": [
+        {
+          "minX": 49,
+          "minY": 250,
+          "maxX": 538,
+          "maxY": 441,
+          "n": 80971
+        },
+        {
+          "minX": 49,
+          "minY": 250,
+          "maxX": 538,
+          "maxY": 441,
+          "n": 80971
+        },
+        {
+          "minX": 49,
+          "minY": 250,
+          "maxX": 538,
+          "maxY": 441,
+          "n": 80971
+        },
+        {
+          "minX": 49,
+          "minY": 250,
+          "maxX": 538,
+          "maxY": 441,
+          "n": 80971
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/excavator",
+      "bounds": [
+        {
+          "minX": 64,
+          "minY": 106,
+          "maxX": 543,
+          "maxY": 494,
+          "n": 89500
+        },
+        {
+          "minX": 64,
+          "minY": 106,
+          "maxX": 543,
+          "maxY": 494,
+          "n": 89500
+        },
+        {
+          "minX": 64,
+          "minY": 106,
+          "maxX": 543,
+          "maxY": 494,
+          "n": 89500
+        },
+        {
+          "minX": 64,
+          "minY": 106,
+          "maxX": 543,
+          "maxY": 494,
+          "n": 89500
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/bulldozer",
+      "bounds": [
+        {
+          "minX": 73,
+          "minY": 135,
+          "maxX": 540,
+          "maxY": 492,
+          "n": 105628
+        },
+        {
+          "minX": 73,
+          "minY": 135,
+          "maxX": 540,
+          "maxY": 492,
+          "n": 105628
+        },
+        {
+          "minX": 73,
+          "minY": 135,
+          "maxX": 540,
+          "maxY": 492,
+          "n": 105628
+        },
+        {
+          "minX": 73,
+          "minY": 135,
+          "maxX": 540,
+          "maxY": 492,
+          "n": 105628
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/truk_sampah",
+      "bounds": [
+        {
+          "minX": 62,
+          "minY": 202,
+          "maxX": 537,
+          "maxY": 485,
+          "n": 104057
+        },
+        {
+          "minX": 62,
+          "minY": 202,
+          "maxX": 537,
+          "maxY": 485,
+          "n": 104057
+        },
+        {
+          "minX": 62,
+          "minY": 202,
+          "maxX": 537,
+          "maxY": 485,
+          "n": 104057
+        },
+        {
+          "minX": 62,
+          "minY": 202,
+          "maxX": 537,
+          "maxY": 485,
+          "n": 104057
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/truk_dump",
+      "bounds": [
+        {
+          "minX": 57,
+          "minY": 190,
+          "maxX": 536,
+          "maxY": 485,
+          "n": 98390
+        },
+        {
+          "minX": 57,
+          "minY": 190,
+          "maxX": 536,
+          "maxY": 485,
+          "n": 98390
+        },
+        {
+          "minX": 57,
+          "minY": 190,
+          "maxX": 536,
+          "maxY": 485,
+          "n": 98390
+        },
+        {
+          "minX": 57,
+          "minY": 190,
+          "maxX": 536,
+          "maxY": 485,
+          "n": 98390
+        }
+      ],
+      "det": true,
+      "static": true
+    },
+    {
+      "id": "efek/bayi",
+      "bounds": [
+        {
+          "minX": 150,
+          "minY": 104,
+          "maxX": 451,
+          "maxY": 551,
+          "n": 106423
+        },
+        {
+          "minX": 150,
+          "minY": 104,
+          "maxX": 451,
+          "maxY": 551,
+          "n": 106423
+        },
+        {
+          "minX": 150,
+          "minY": 104,
+          "maxX": 451,
+          "maxY": 551,
+          "n": 106423
+        },
+        {
+          "minX": 150,
+          "minY": 104,
+          "maxX": 451,
+          "maxY": 551,
+          "n": 106423
+        }
+      ],
+      "det": true,
+      "static": true
+    }
+  ],
+  "environment": "Chromium Canvas2D menggunakan hasil transpile Pen/toon.ts dan chars.ts yang hash GitHub-nya cocok. Skrip uji dijalankan pada harness Node, bukan engine WebGL asli.",
+  "source_hashes": {
+    "sumber/lib/toon.ts": "64cf0ade146d2c045444c515016f88117b2d1af3",
+    "sumber/chars.ts": "632b535afb5a3755dda2be15696ad7c21a1099db"
+  },
+  "baseline_typecheck": "TS2554 pada chars.ts:184 (pemanggilan p.arc di fxMoon, kode lama tidak diubah); emit JS tersedia, tes resource baru berjalan.",
+  "production_webgl": "NOT RUN",
+  "gemini_canvas": "NOT RUN"
+}

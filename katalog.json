@@ -7185,6 +7185,486 @@
         "ruanganRedup"
       ],
       "uji": "uji/uji_lingkungan_02_06.js"
+    },
+    {
+      "id": "pemeran/anak_laki_laki",
+      "file": "bahan/pemeran/anak_laki_laki.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "anak_laki_laki"
+      ],
+      "deskripsi": "Anak laki-laki kasual bertopi dan kaus jingga.",
+      "cocok_untuk": [
+        "anak",
+        "laki-laki",
+        "bermain"
+      ],
+      "pakai": "act(kartu,\"anak_laki_laki\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_1.js"
+    },
+    {
+      "id": "pemeran/anak_perempuan",
+      "file": "bahan/pemeran/anak_perempuan.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "anak_perempuan"
+      ],
+      "deskripsi": "Anak perempuan dengan gaun merah muda dan rambut cokelat pendek.",
+      "cocok_untuk": [
+        "anak",
+        "perempuan",
+        "bermain"
+      ],
+      "pakai": "act(kartu,\"anak_perempuan\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_1.js"
+    },
+    {
+      "id": "pemeran/remaja_laki_laki",
+      "file": "bahan/pemeran/remaja_laki_laki.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "remaja_laki_laki"
+      ],
+      "deskripsi": "Remaja laki-laki berkostum kasual hijau dan celana biru; proporsi adult bawaan.",
+      "cocok_untuk": [
+        "remaja",
+        "pemuda",
+        "laki-laki"
+      ],
+      "pakai": "act(kartu,\"remaja_laki_laki\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_1.js"
+    },
+    {
+      "id": "pemeran/remaja_perempuan",
+      "file": "bahan/pemeran/remaja_perempuan.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "remaja_perempuan"
+      ],
+      "deskripsi": "Remaja perempuan dengan pakaian ungu pastel dan rambut pendek; proporsi adult bawaan.",
+      "cocok_untuk": [
+        "remaja",
+        "perempuan",
+        "kasual"
+      ],
+      "pakai": "act(kartu,\"remaja_perempuan\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_1.js"
+    },
+    {
+      "id": "pemeran/pelajar_laki_laki",
+      "file": "bahan/pemeran/pelajar_laki_laki.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "pelajar_laki_laki"
+      ],
+      "deskripsi": "Pelajar laki-laki berseragam kemeja krem dan celana merah marun.",
+      "cocok_untuk": [
+        "pelajar",
+        "murid",
+        "sekolah"
+      ],
+      "pakai": "act(kartu,\"pelajar_laki_laki\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_2.js"
+    },
+    {
+      "id": "pemeran/pelajar_perempuan",
+      "file": "bahan/pemeran/pelajar_perempuan.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "pelajar_perempuan"
+      ],
+      "deskripsi": "Pelajar perempuan berseragam kemeja krem dan rok marun; gunakan shot depan untuk rok.",
+      "cocok_untuk": [
+        "pelajar",
+        "siswi",
+        "sekolah"
+      ],
+      "pakai": "act(kartu,\"pelajar_perempuan\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_2.js"
+    },
+    {
+      "id": "pemeran/ibu_kasual",
+      "file": "bahan/pemeran/ibu_kasual.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "ibu_kasual"
+      ],
+      "deskripsi": "Wanita dewasa kasual tanpa kerudung; alternatif ibu bawaan.",
+      "cocok_untuk": [
+        "ibu",
+        "wanita",
+        "keluarga"
+      ],
+      "pakai": "act(kartu,\"ibu_kasual\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_2.js"
+    },
+    {
+      "id": "pemeran/ayah_kasual",
+      "file": "bahan/pemeran/ayah_kasual.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "ayah_kasual"
+      ],
+      "deskripsi": "Pria dewasa kasual tanpa peci; alternatif bapak bawaan.",
+      "cocok_untuk": [
+        "ayah",
+        "bapak",
+        "keluarga"
+      ],
+      "pakai": "act(kartu,\"ayah_kasual\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_2.js"
+    },
+    {
+      "id": "pemeran/nelayan",
+      "file": "bahan/pemeran/nelayan.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "nelayan"
+      ],
+      "deskripsi": "Nelayan dengan topi, pakaian biru laut dan sepatu bot.",
+      "cocok_untuk": [
+        "nelayan",
+        "laut",
+        "pesisir"
+      ],
+      "pakai": "act(kartu,\"nelayan\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_3.js"
+    },
+    {
+      "id": "pemeran/pedagang_wanita",
+      "file": "bahan/pemeran/pedagang_wanita.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "pedagang_wanita"
+      ],
+      "deskripsi": "Pedagang wanita berkostum hangat dan kerudung bawaan.",
+      "cocok_untuk": [
+        "pedagang",
+        "wanita",
+        "pasar"
+      ],
+      "pakai": "act(kartu,\"pedagang_wanita\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_3.js"
+    },
+    {
+      "id": "pemeran/montir",
+      "file": "bahan/pemeran/montir.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "montir"
+      ],
+      "deskripsi": "Montir dengan seragam kerja biru, topi dan sepatu kerja.",
+      "cocok_untuk": [
+        "montir",
+        "mekanik",
+        "bengkel"
+      ],
+      "pakai": "act(kartu,\"montir\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_3.js"
+    },
+    {
+      "id": "pemeran/koki",
+      "file": "bahan/pemeran/koki.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "koki"
+      ],
+      "deskripsi": "Koki dengan seragam krem dan topi pendek bawaan, bukan toque tinggi.",
+      "cocok_untuk": [
+        "koki",
+        "masak",
+        "dapur"
+      ],
+      "pakai": "act(kartu,\"koki\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_3.js"
+    },
+    {
+      "id": "pemeran/tentara",
+      "file": "bahan/pemeran/tentara.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "tentara"
+      ],
+      "deskripsi": "Tentara generik berseragam hijau zaitun tanpa senjata atau lambang.",
+      "cocok_untuk": [
+        "tentara",
+        "militer",
+        "seragam"
+      ],
+      "pakai": "act(kartu,\"tentara\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_4.js"
+    },
+    {
+      "id": "pemeran/ustaz",
+      "file": "bahan/pemeran/ustaz.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "ustaz"
+      ],
+      "deskripsi": "Ustaz berkostum krem dan peci sederhana.",
+      "cocok_untuk": [
+        "ustaz",
+        "ustad",
+        "guru agama"
+      ],
+      "pakai": "act(kartu,\"ustaz\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_4.js"
+    },
+    {
+      "id": "pemeran/perawat_pria",
+      "file": "bahan/pemeran/perawat_pria.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "perawat_pria"
+      ],
+      "deskripsi": "Perawat pria berseragam scrub hijau kebiruan.",
+      "cocok_untuk": [
+        "perawat",
+        "medis",
+        "rumah sakit"
+      ],
+      "pakai": "act(kartu,\"perawat_pria\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_4.js"
+    },
+    {
+      "id": "pemeran/perawat_wanita",
+      "file": "bahan/pemeran/perawat_wanita.js",
+      "jenis": "pemeran",
+      "ekspor": [
+        "perawat_wanita"
+      ],
+      "deskripsi": "Perawat wanita berseragam scrub biru muda.",
+      "cocok_untuk": [
+        "perawat",
+        "wanita",
+        "medis"
+      ],
+      "pakai": "act(kartu,\"perawat_wanita\",\"smile\",lt,T,{at:[x,z]})",
+      "uji": "uji/uji_pemeran_03_4.js"
+    },
+    {
+      "id": "efek/becak",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBecak"
+      ],
+      "deskripsi": "Becak tradisional dengan kabin penumpang depan, atap kain, pedal dan roda berjari-jari.",
+      "cocok_untuk": [
+        "becak",
+        "transportasi tradisional",
+        "jalan"
+      ],
+      "pakai": "fxBecak(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_1.js"
+    },
+    {
+      "id": "efek/bajaj",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBajaj"
+      ],
+      "deskripsi": "Bajaj roda tiga dengan atap kain, kabin penumpang, pintu samping dan satu roda depan.",
+      "cocok_untuk": [
+        "bajaj",
+        "angkutan umum",
+        "kota"
+      ],
+      "pakai": "fxBajaj(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_1.js"
+    },
+    {
+      "id": "efek/mobil_polisi",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMobilPolisi"
+      ],
+      "deskripsi": "Mobil patroli generik dengan corak biru-krem dan sirene atap, tanpa merek.",
+      "cocok_untuk": [
+        "mobil polisi",
+        "patroli",
+        "kendaraan darurat"
+      ],
+      "pakai": "fxMobilPolisi(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_1.js"
+    },
+    {
+      "id": "efek/mobil_pemadam",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMobilPemadam"
+      ],
+      "deskripsi": "Mobil pemadam dengan kabin merah, tangki, kompartemen selang dan tangga di atap.",
+      "cocok_untuk": [
+        "pemadam kebakaran",
+        "mobil pemadam",
+        "darurat"
+      ],
+      "pakai": "fxMobilPemadam(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_1.js"
+    },
+    {
+      "id": "efek/kapal_nelayan",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKapalNelayan"
+      ],
+      "deskripsi": "Kapal nelayan kecil dengan kabin, jaring, gulungan tali dan antena.",
+      "cocok_untuk": [
+        "kapal nelayan",
+        "nelayan",
+        "perikanan"
+      ],
+      "pakai": "fxKapalNelayan(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_2.js"
+    },
+    {
+      "id": "efek/perahu_dayung",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPerahuDayung"
+      ],
+      "deskripsi": "Perahu dayung kayu dengan dua bangku dan sepasang dayung.",
+      "cocok_untuk": [
+        "perahu",
+        "dayung",
+        "danau"
+      ],
+      "pakai": "fxPerahuDayung(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_2.js"
+    },
+    {
+      "id": "efek/kapal_kargo",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKapalKargo"
+      ],
+      "deskripsi": "Kapal kargo kontainer dengan anjungan dan tumpukan peti kemas, tanpa logo.",
+      "cocok_untuk": [
+        "kapal kargo",
+        "kontainer",
+        "logistik"
+      ],
+      "pakai": "fxKapalKargo(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_2.js"
+    },
+    {
+      "id": "efek/pesawat_kecil",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPesawatKecil"
+      ],
+      "deskripsi": "Pesawat baling-baling ringan bersayap tinggi, dengan roda pendaratan.",
+      "cocok_untuk": [
+        "pesawat kecil",
+        "baling baling",
+        "penerbangan"
+      ],
+      "pakai": "fxPesawatKecil(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_2.js"
+    },
+    {
+      "id": "efek/kereta_rangkaian",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKeretaRangkaian"
+      ],
+      "deskripsi": "Lokomotif dan dua gerbong penumpang dalam satu siluet rangkaian kereta.",
+      "cocok_untuk": [
+        "rangkaian kereta",
+        "lokomotif",
+        "gerbong"
+      ],
+      "pakai": "fxKeretaRangkaian(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_3.js"
+    },
+    {
+      "id": "efek/excavator",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxExcavator"
+      ],
+      "deskripsi": "Ekskavator berantai dengan kabin, boom, lengan hidraulik dan bucket.",
+      "cocok_untuk": [
+        "excavator",
+        "ekskavator",
+        "alat berat"
+      ],
+      "pakai": "fxExcavator(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_3.js"
+    },
+    {
+      "id": "efek/bulldozer",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBulldozer"
+      ],
+      "deskripsi": "Buldoser berantai dengan kabin, mesin dan bilah pendorong lebar.",
+      "cocok_untuk": [
+        "bulldozer",
+        "buldoser",
+        "alat berat"
+      ],
+      "pakai": "fxBulldozer(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_3.js"
+    },
+    {
+      "id": "efek/truk_sampah",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTrukSampah"
+      ],
+      "deskripsi": "Truk pengangkut sampah dengan kontainer tertutup dan kompartemen belakang.",
+      "cocok_untuk": [
+        "truk sampah",
+        "kebersihan",
+        "kota"
+      ],
+      "pakai": "fxTrukSampah(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_3.js"
+    },
+    {
+      "id": "efek/truk_dump",
+      "file": "bahan/efek/kendaraan_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTrukDump"
+      ],
+      "deskripsi": "Truk dump dengan bak terbuka miring rendah untuk material konstruksi.",
+      "cocok_untuk": [
+        "dump truck",
+        "truk tambang",
+        "konstruksi"
+      ],
+      "pakai": "fxTrukDump(p,t,{})",
+      "uji": "uji/uji_kendaraan_03_4.js"
+    },
+    {
+      "id": "efek/bayi",
+      "file": "bahan/efek/bayi_basic_03.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBayi"
+      ],
+      "deskripsi": "Bayi terbungkus selimut, ilustrasi 2D statis untuk cerita kelahiran dan keluarga; bukan pemeran berjalan.",
+      "cocok_untuk": [
+        "bayi",
+        "kelahiran",
+        "keluarga"
+      ],
+      "pakai": "fxBayi(p,t,{})",
+      "uji": "uji/uji_bayi_03.js"
     }
   ]
 }
