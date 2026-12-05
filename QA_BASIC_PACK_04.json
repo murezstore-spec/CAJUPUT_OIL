@@ -1,0 +1,1176 @@
+{
+  "baseline_github": {
+    "branch": "main",
+    "catalog_blob_sha": "1c2800b66972d48ccaf9db700b30712724c2b81d",
+    "tree_sha": "08ad221b656937e5d3ccb8a04005f0a813f432b0",
+    "entries": 413,
+    "missing_catalog_files": 0
+  },
+  "new_entries": 32,
+  "total_catalog": 445,
+  "counts_by_module": {
+    "bahan/efek/hantu_indonesia_04.js": 10,
+    "bahan/efek/hantu_barat_04.js": 8,
+    "bahan/efek/mitologi_dunia_04.js": 10,
+    "bahan/efek/mitologi_nusantara_04.js": 4
+  },
+  "syntax_pass": 14,
+  "import_pass": 37,
+  "exports_pass": 32,
+  "draw_resources_pass": 32,
+  "draw_samples_pass": 128,
+  "scripts": {
+    "exports": 32,
+    "cast": 0,
+    "pass": 10,
+    "poses": 120,
+    "ok": [
+      "uji_basic_pack_04_gabungan.js",
+      "uji_hantu_barat_04_01.js",
+      "uji_hantu_barat_04_02.js",
+      "uji_hantu_indonesia_04_01.js",
+      "uji_hantu_indonesia_04_02.js",
+      "uji_hantu_indonesia_04_03.js",
+      "uji_mitologi_dunia_04_01.js",
+      "uji_mitologi_dunia_04_02.js",
+      "uji_mitologi_dunia_04_03.js",
+      "uji_mitologi_nusantara_04_01.js"
+    ],
+    "bad": []
+  },
+  "old_entries_preserved": 413,
+  "source_hashes": {
+    "sumber/chars.ts": "632b535afb5a3755dda2be15696ad7c21a1099db",
+    "sumber/lib/toon.ts": "64cf0ade146d2c045444c515016f88117b2d1af3"
+  },
+  "test_environment": "Chromium Canvas2D menggunakan Pen dan blob/ell hasil transpile source GitHub terverifikasi; skrip uji di harness Node (kamera pengganti).",
+  "draw_results": [
+    {
+      "id": "efek/pocong",
+      "bounds": [
+        {
+          "minX": 209,
+          "minY": 57,
+          "maxX": 391,
+          "maxY": 544,
+          "n": 68516
+        },
+        {
+          "minX": 209,
+          "minY": 57,
+          "maxX": 391,
+          "maxY": 544,
+          "n": 68516
+        },
+        {
+          "minX": 209,
+          "minY": 57,
+          "maxX": 391,
+          "maxY": 544,
+          "n": 68516
+        },
+        {
+          "minX": 209,
+          "minY": 57,
+          "maxX": 391,
+          "maxY": 544,
+          "n": 68516
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/kuntilanak",
+      "bounds": [
+        {
+          "minX": 149,
+          "minY": 51,
+          "maxX": 447,
+          "maxY": 530,
+          "n": 109970
+        },
+        {
+          "minX": 149,
+          "minY": 51,
+          "maxX": 447,
+          "maxY": 530,
+          "n": 109970
+        },
+        {
+          "minX": 149,
+          "minY": 51,
+          "maxX": 447,
+          "maxY": 530,
+          "n": 109970
+        },
+        {
+          "minX": 149,
+          "minY": 51,
+          "maxX": 447,
+          "maxY": 530,
+          "n": 109970
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/tuyul",
+      "bounds": [
+        {
+          "minX": 131,
+          "minY": 58,
+          "maxX": 468,
+          "maxY": 539,
+          "n": 110833
+        },
+        {
+          "minX": 131,
+          "minY": 58,
+          "maxX": 468,
+          "maxY": 539,
+          "n": 110833
+        },
+        {
+          "minX": 131,
+          "minY": 58,
+          "maxX": 468,
+          "maxY": 539,
+          "n": 110833
+        },
+        {
+          "minX": 131,
+          "minY": 58,
+          "maxX": 468,
+          "maxY": 539,
+          "n": 110833
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/genderuwo",
+      "bounds": [
+        {
+          "minX": 82,
+          "minY": 61,
+          "maxX": 518,
+          "maxY": 536,
+          "n": 137698
+        },
+        {
+          "minX": 82,
+          "minY": 61,
+          "maxX": 518,
+          "maxY": 536,
+          "n": 137698
+        },
+        {
+          "minX": 82,
+          "minY": 61,
+          "maxX": 518,
+          "maxY": 536,
+          "n": 137698
+        },
+        {
+          "minX": 82,
+          "minY": 61,
+          "maxX": 518,
+          "maxY": 536,
+          "n": 137698
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/sundel_bolong",
+      "bounds": [
+        {
+          "minX": 149,
+          "minY": 40,
+          "maxX": 447,
+          "maxY": 534,
+          "n": 113303
+        },
+        {
+          "minX": 149,
+          "minY": 40,
+          "maxX": 447,
+          "maxY": 534,
+          "n": 113303
+        },
+        {
+          "minX": 149,
+          "minY": 40,
+          "maxX": 447,
+          "maxY": 534,
+          "n": 113303
+        },
+        {
+          "minX": 149,
+          "minY": 40,
+          "maxX": 447,
+          "maxY": 534,
+          "n": 113303
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/wewe_gombel",
+      "bounds": [
+        {
+          "minX": 98,
+          "minY": 40,
+          "maxX": 502,
+          "maxY": 535,
+          "n": 134138
+        },
+        {
+          "minX": 98,
+          "minY": 40,
+          "maxX": 502,
+          "maxY": 535,
+          "n": 134138
+        },
+        {
+          "minX": 98,
+          "minY": 40,
+          "maxX": 502,
+          "maxY": 535,
+          "n": 134138
+        },
+        {
+          "minX": 98,
+          "minY": 40,
+          "maxX": 502,
+          "maxY": 535,
+          "n": 134138
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/leak",
+      "bounds": [
+        {
+          "minX": 144,
+          "minY": 64,
+          "maxX": 458,
+          "maxY": 534,
+          "n": 104017
+        },
+        {
+          "minX": 144,
+          "minY": 64,
+          "maxX": 458,
+          "maxY": 534,
+          "n": 104017
+        },
+        {
+          "minX": 144,
+          "minY": 64,
+          "maxX": 458,
+          "maxY": 534,
+          "n": 104017
+        },
+        {
+          "minX": 144,
+          "minY": 64,
+          "maxX": 458,
+          "maxY": 534,
+          "n": 104017
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/kuyang",
+      "bounds": [
+        {
+          "minX": 168,
+          "minY": 48,
+          "maxX": 431,
+          "maxY": 540,
+          "n": 99935
+        },
+        {
+          "minX": 168,
+          "minY": 48,
+          "maxX": 431,
+          "maxY": 540,
+          "n": 99935
+        },
+        {
+          "minX": 168,
+          "minY": 48,
+          "maxX": 431,
+          "maxY": 540,
+          "n": 99935
+        },
+        {
+          "minX": 168,
+          "minY": 48,
+          "maxX": 431,
+          "maxY": 540,
+          "n": 99935
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/banaspati",
+      "bounds": [
+        {
+          "minX": 81,
+          "minY": 53,
+          "maxX": 519,
+          "maxY": 534,
+          "n": 127668
+        },
+        {
+          "minX": 81,
+          "minY": 53,
+          "maxX": 519,
+          "maxY": 534,
+          "n": 127668
+        },
+        {
+          "minX": 81,
+          "minY": 53,
+          "maxX": 519,
+          "maxY": 534,
+          "n": 127668
+        },
+        {
+          "minX": 81,
+          "minY": 53,
+          "maxX": 519,
+          "maxY": 534,
+          "n": 127668
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/jelangkung",
+      "bounds": [
+        {
+          "minX": 70,
+          "minY": 65,
+          "maxX": 529,
+          "maxY": 550,
+          "n": 86521
+        },
+        {
+          "minX": 70,
+          "minY": 65,
+          "maxX": 529,
+          "maxY": 550,
+          "n": 86521
+        },
+        {
+          "minX": 70,
+          "minY": 65,
+          "maxX": 529,
+          "maxY": 550,
+          "n": 86521
+        },
+        {
+          "minX": 70,
+          "minY": 65,
+          "maxX": 529,
+          "maxY": 550,
+          "n": 86521
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/vampir",
+      "bounds": [
+        {
+          "minX": 78,
+          "minY": 63,
+          "maxX": 521,
+          "maxY": 536,
+          "n": 136872
+        },
+        {
+          "minX": 78,
+          "minY": 63,
+          "maxX": 521,
+          "maxY": 536,
+          "n": 136872
+        },
+        {
+          "minX": 78,
+          "minY": 63,
+          "maxX": 521,
+          "maxY": 536,
+          "n": 136872
+        },
+        {
+          "minX": 78,
+          "minY": 63,
+          "maxX": 521,
+          "maxY": 536,
+          "n": 136872
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/zombie",
+      "bounds": [
+        {
+          "minX": 52,
+          "minY": 59,
+          "maxX": 549,
+          "maxY": 538,
+          "n": 100056
+        },
+        {
+          "minX": 52,
+          "minY": 59,
+          "maxX": 549,
+          "maxY": 538,
+          "n": 100056
+        },
+        {
+          "minX": 52,
+          "minY": 59,
+          "maxX": 549,
+          "maxY": 538,
+          "n": 100056
+        },
+        {
+          "minX": 52,
+          "minY": 59,
+          "maxX": 549,
+          "maxY": 538,
+          "n": 100056
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/mumi",
+      "bounds": [
+        {
+          "minX": 51,
+          "minY": 54,
+          "maxX": 548,
+          "maxY": 543,
+          "n": 106515
+        },
+        {
+          "minX": 51,
+          "minY": 54,
+          "maxX": 548,
+          "maxY": 543,
+          "n": 106515
+        },
+        {
+          "minX": 51,
+          "minY": 54,
+          "maxX": 548,
+          "maxY": 543,
+          "n": 106515
+        },
+        {
+          "minX": 51,
+          "minY": 54,
+          "maxX": 548,
+          "maxY": 543,
+          "n": 106515
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/werewolf",
+      "bounds": [
+        {
+          "minX": 98,
+          "minY": 54,
+          "maxX": 525,
+          "maxY": 537,
+          "n": 129216
+        },
+        {
+          "minX": 98,
+          "minY": 54,
+          "maxX": 525,
+          "maxY": 537,
+          "n": 129216
+        },
+        {
+          "minX": 98,
+          "minY": 54,
+          "maxX": 525,
+          "maxY": 537,
+          "n": 129216
+        },
+        {
+          "minX": 98,
+          "minY": 54,
+          "maxX": 525,
+          "maxY": 537,
+          "n": 129216
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/banshee",
+      "bounds": [
+        {
+          "minX": 106,
+          "minY": 70,
+          "maxX": 492,
+          "maxY": 530,
+          "n": 109093
+        },
+        {
+          "minX": 106,
+          "minY": 70,
+          "maxX": 492,
+          "maxY": 530,
+          "n": 109093
+        },
+        {
+          "minX": 106,
+          "minY": 70,
+          "maxX": 492,
+          "maxY": 530,
+          "n": 109093
+        },
+        {
+          "minX": 106,
+          "minY": 70,
+          "maxX": 492,
+          "maxY": 530,
+          "n": 109093
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/grim_reaper",
+      "bounds": [
+        {
+          "minX": 90,
+          "minY": 55,
+          "maxX": 475,
+          "maxY": 540,
+          "n": 138123
+        },
+        {
+          "minX": 90,
+          "minY": 55,
+          "maxX": 475,
+          "maxY": 540,
+          "n": 138123
+        },
+        {
+          "minX": 90,
+          "minY": 55,
+          "maxX": 475,
+          "maxY": 540,
+          "n": 138123
+        },
+        {
+          "minX": 90,
+          "minY": 55,
+          "maxX": 475,
+          "maxY": 540,
+          "n": 138123
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/hantu_berjubah",
+      "bounds": [
+        {
+          "minX": 78,
+          "minY": 57,
+          "maxX": 521,
+          "maxY": 534,
+          "n": 132762
+        },
+        {
+          "minX": 78,
+          "minY": 57,
+          "maxX": 521,
+          "maxY": 534,
+          "n": 132762
+        },
+        {
+          "minX": 78,
+          "minY": 57,
+          "maxX": 521,
+          "maxY": 534,
+          "n": 132762
+        },
+        {
+          "minX": 78,
+          "minY": 57,
+          "maxX": 521,
+          "maxY": 534,
+          "n": 132762
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/tengkorak_hidup",
+      "bounds": [
+        {
+          "minX": 121,
+          "minY": 59,
+          "maxX": 478,
+          "maxY": 533,
+          "n": 77275
+        },
+        {
+          "minX": 121,
+          "minY": 59,
+          "maxX": 478,
+          "maxY": 533,
+          "n": 77275
+        },
+        {
+          "minX": 121,
+          "minY": 59,
+          "maxX": 478,
+          "maxY": 533,
+          "n": 77275
+        },
+        {
+          "minX": 121,
+          "minY": 59,
+          "maxX": 478,
+          "maxY": 533,
+          "n": 77275
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/naga",
+      "bounds": [
+        {
+          "minX": 67,
+          "minY": 71,
+          "maxX": 551,
+          "maxY": 521,
+          "n": 131884
+        },
+        {
+          "minX": 67,
+          "minY": 71,
+          "maxX": 551,
+          "maxY": 521,
+          "n": 131884
+        },
+        {
+          "minX": 67,
+          "minY": 71,
+          "maxX": 551,
+          "maxY": 521,
+          "n": 131884
+        },
+        {
+          "minX": 67,
+          "minY": 71,
+          "maxX": 551,
+          "maxY": 521,
+          "n": 131884
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/unicorn",
+      "bounds": [
+        {
+          "minX": 63,
+          "minY": 51,
+          "maxX": 517,
+          "maxY": 509,
+          "n": 97584
+        },
+        {
+          "minX": 63,
+          "minY": 51,
+          "maxX": 517,
+          "maxY": 509,
+          "n": 97584
+        },
+        {
+          "minX": 63,
+          "minY": 51,
+          "maxX": 517,
+          "maxY": 509,
+          "n": 97584
+        },
+        {
+          "minX": 63,
+          "minY": 51,
+          "maxX": 517,
+          "maxY": 509,
+          "n": 97584
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/griffin",
+      "bounds": [
+        {
+          "minX": 78,
+          "minY": 91,
+          "maxX": 534,
+          "maxY": 508,
+          "n": 102796
+        },
+        {
+          "minX": 78,
+          "minY": 91,
+          "maxX": 534,
+          "maxY": 508,
+          "n": 102796
+        },
+        {
+          "minX": 78,
+          "minY": 91,
+          "maxX": 534,
+          "maxY": 508,
+          "n": 102796
+        },
+        {
+          "minX": 78,
+          "minY": 91,
+          "maxX": 534,
+          "maxY": 508,
+          "n": 102796
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/phoenix",
+      "bounds": [
+        {
+          "minX": 69,
+          "minY": 58,
+          "maxX": 530,
+          "maxY": 543,
+          "n": 111594
+        },
+        {
+          "minX": 69,
+          "minY": 58,
+          "maxX": 530,
+          "maxY": 543,
+          "n": 111594
+        },
+        {
+          "minX": 69,
+          "minY": 58,
+          "maxX": 530,
+          "maxY": 543,
+          "n": 111594
+        },
+        {
+          "minX": 69,
+          "minY": 58,
+          "maxX": 530,
+          "maxY": 543,
+          "n": 111594
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/centaur",
+      "bounds": [
+        {
+          "minX": 70,
+          "minY": 62,
+          "maxX": 523,
+          "maxY": 530,
+          "n": 112741
+        },
+        {
+          "minX": 70,
+          "minY": 62,
+          "maxX": 523,
+          "maxY": 530,
+          "n": 112741
+        },
+        {
+          "minX": 70,
+          "minY": 62,
+          "maxX": 523,
+          "maxY": 530,
+          "n": 112741
+        },
+        {
+          "minX": 70,
+          "minY": 62,
+          "maxX": 523,
+          "maxY": 530,
+          "n": 112741
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/minotaur",
+      "bounds": [
+        {
+          "minX": 91,
+          "minY": 60,
+          "maxX": 508,
+          "maxY": 535,
+          "n": 124357
+        },
+        {
+          "minX": 91,
+          "minY": 60,
+          "maxX": 508,
+          "maxY": 535,
+          "n": 124357
+        },
+        {
+          "minX": 91,
+          "minY": 60,
+          "maxX": 508,
+          "maxY": 535,
+          "n": 124357
+        },
+        {
+          "minX": 91,
+          "minY": 60,
+          "maxX": 508,
+          "maxY": 535,
+          "n": 124357
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/putri_duyung",
+      "bounds": [
+        {
+          "minX": 126,
+          "minY": 40,
+          "maxX": 511,
+          "maxY": 520,
+          "n": 81091
+        },
+        {
+          "minX": 126,
+          "minY": 40,
+          "maxX": 511,
+          "maxY": 520,
+          "n": 81091
+        },
+        {
+          "minX": 126,
+          "minY": 40,
+          "maxX": 511,
+          "maxY": 520,
+          "n": 81091
+        },
+        {
+          "minX": 126,
+          "minY": 40,
+          "maxX": 511,
+          "maxY": 520,
+          "n": 81091
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/pegasus",
+      "bounds": [
+        {
+          "minX": 69,
+          "minY": 66,
+          "maxX": 531,
+          "maxY": 520,
+          "n": 121547
+        },
+        {
+          "minX": 69,
+          "minY": 66,
+          "maxX": 531,
+          "maxY": 520,
+          "n": 121547
+        },
+        {
+          "minX": 69,
+          "minY": 66,
+          "maxX": 531,
+          "maxY": 520,
+          "n": 121547
+        },
+        {
+          "minX": 69,
+          "minY": 66,
+          "maxX": 531,
+          "maxY": 520,
+          "n": 121547
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/cyclops",
+      "bounds": [
+        {
+          "minX": 82,
+          "minY": 65,
+          "maxX": 517,
+          "maxY": 543,
+          "n": 129386
+        },
+        {
+          "minX": 82,
+          "minY": 65,
+          "maxX": 517,
+          "maxY": 543,
+          "n": 129386
+        },
+        {
+          "minX": 82,
+          "minY": 65,
+          "maxX": 517,
+          "maxY": 543,
+          "n": 129386
+        },
+        {
+          "minX": 82,
+          "minY": 65,
+          "maxX": 517,
+          "maxY": 543,
+          "n": 129386
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/kraken",
+      "bounds": [
+        {
+          "minX": 41,
+          "minY": 69,
+          "maxX": 558,
+          "maxY": 533,
+          "n": 131573
+        },
+        {
+          "minX": 41,
+          "minY": 69,
+          "maxX": 558,
+          "maxY": 533,
+          "n": 131573
+        },
+        {
+          "minX": 41,
+          "minY": 69,
+          "maxX": 558,
+          "maxY": 533,
+          "n": 131573
+        },
+        {
+          "minX": 41,
+          "minY": 69,
+          "maxX": 558,
+          "maxY": 533,
+          "n": 131573
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/naga_jawa",
+      "bounds": [
+        {
+          "minX": 43,
+          "minY": 53,
+          "maxX": 531,
+          "maxY": 553,
+          "n": 139641
+        },
+        {
+          "minX": 43,
+          "minY": 53,
+          "maxX": 531,
+          "maxY": 553,
+          "n": 139641
+        },
+        {
+          "minX": 43,
+          "minY": 53,
+          "maxX": 531,
+          "maxY": 553,
+          "n": 139641
+        },
+        {
+          "minX": 43,
+          "minY": 53,
+          "maxX": 531,
+          "maxY": 553,
+          "n": 139641
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/garuda_mitologis",
+      "bounds": [
+        {
+          "minX": 66,
+          "minY": 51,
+          "maxX": 533,
+          "maxY": 537,
+          "n": 112946
+        },
+        {
+          "minX": 66,
+          "minY": 51,
+          "maxX": 533,
+          "maxY": 537,
+          "n": 112946
+        },
+        {
+          "minX": 66,
+          "minY": 51,
+          "maxX": 533,
+          "maxY": 537,
+          "n": 112946
+        },
+        {
+          "minX": 66,
+          "minY": 51,
+          "maxX": 533,
+          "maxY": 537,
+          "n": 112946
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/raksasa",
+      "bounds": [
+        {
+          "minX": 84,
+          "minY": 53,
+          "maxX": 515,
+          "maxY": 544,
+          "n": 139631
+        },
+        {
+          "minX": 84,
+          "minY": 53,
+          "maxX": 515,
+          "maxY": 544,
+          "n": 139631
+        },
+        {
+          "minX": 84,
+          "minY": 53,
+          "maxX": 515,
+          "maxY": 544,
+          "n": 139631
+        },
+        {
+          "minX": 84,
+          "minY": 53,
+          "maxX": 515,
+          "maxY": 544,
+          "n": 139631
+        }
+      ],
+      "static": true,
+      "det": true
+    },
+    {
+      "id": "efek/barong",
+      "bounds": [
+        {
+          "minX": 63,
+          "minY": 116,
+          "maxX": 537,
+          "maxY": 524,
+          "n": 116544
+        },
+        {
+          "minX": 63,
+          "minY": 116,
+          "maxX": 537,
+          "maxY": 524,
+          "n": 116544
+        },
+        {
+          "minX": 63,
+          "minY": 116,
+          "maxX": 537,
+          "maxY": 524,
+          "n": 116544
+        },
+        {
+          "minX": 63,
+          "minY": 116,
+          "maxX": 537,
+          "maxY": 524,
+          "n": 116544
+        }
+      ],
+      "static": true,
+      "det": true
+    }
+  ],
+  "changes_after_qa": [
+    "Naga Jawa: koreksi margin bawah 564 menjadi <=560.",
+    "Kraken: susun delapan lengan agar siluet terpisah."
+  ],
+  "webgl_production": "NOT RUN",
+  "gemini_canvas": "NOT RUN",
+  "core_modified": false
+}

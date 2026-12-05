@@ -7665,6 +7665,518 @@
       ],
       "pakai": "fxBayi(p,t,{})",
       "uji": "uji/uji_bayi_03.js"
+    },
+    {
+      "id": "efek/pocong",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPocong"
+      ],
+      "deskripsi": "Pocong folklor Indonesia berbalut kain kafan terikat, untuk kisah horor atau tradisi cerita rakyat.",
+      "cocok_untuk": [
+        "pocong",
+        "horor",
+        "folklor Indonesia"
+      ],
+      "pakai": "fxPocong(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_01.js"
+    },
+    {
+      "id": "efek/kuntilanak",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKuntilanak"
+      ],
+      "deskripsi": "Kuntilanak folklor Indonesia, sosok perempuan berambut hitam panjang dan gaun putih kusam.",
+      "cocok_untuk": [
+        "kuntilanak",
+        "horor",
+        "cerita rakyat"
+      ],
+      "pakai": "fxKuntilanak(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_01.js"
+    },
+    {
+      "id": "efek/tuyul",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTuyul"
+      ],
+      "deskripsi": "Tuyul dalam cerita rakyat, makhluk kecil berkepala botak, telinga lebar dan tubuh kehijauan.",
+      "cocok_untuk": [
+        "tuyul",
+        "folklor",
+        "horor"
+      ],
+      "pakai": "fxTuyul(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_01.js"
+    },
+    {
+      "id": "efek/genderuwo",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGenderuwo"
+      ],
+      "deskripsi": "Genderuwo folklor Jawa, raksasa berbulu gelap dengan tubuh besar dan wajah garang.",
+      "cocok_untuk": [
+        "genderuwo",
+        "raksasa",
+        "horor Jawa"
+      ],
+      "pakai": "fxGenderuwo(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_01.js"
+    },
+    {
+      "id": "efek/sundel_bolong",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxSundelBolong"
+      ],
+      "deskripsi": "Sundel bolong dari folklor Indonesia; sosok bergaun panjang dilihat dari belakang dengan lubang kain gelap simbolis tanpa gore.",
+      "cocok_untuk": [
+        "sundel bolong",
+        "horor",
+        "folklor"
+      ],
+      "pakai": "fxSundelBolong(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_02.js"
+    },
+    {
+      "id": "efek/wewe_gombel",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxWeweGombel"
+      ],
+      "deskripsi": "Wewe Gombel dalam cerita rakyat, sosok perempuan tinggi berambut kusut dengan pakaian panjang gelap, ilustrasi tidak eksplisit.",
+      "cocok_untuk": [
+        "wewe gombel",
+        "folklor Jawa",
+        "horor"
+      ],
+      "pakai": "fxWeweGombel(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_02.js"
+    },
+    {
+      "id": "efek/leak",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxLeak"
+      ],
+      "deskripsi": "Leak folklor Bali, ilustrasi topeng mitologis bergigi taring, rambut menjurai dan hiasan emas, tanpa gore.",
+      "cocok_untuk": [
+        "leak",
+        "Bali",
+        "folklor"
+      ],
+      "pakai": "fxLeak(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_02.js"
+    },
+    {
+      "id": "efek/kuyang",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKuyang"
+      ],
+      "deskripsi": "Kuyang dari folklor Kalimantan; kepala melayang berambut panjang dengan sulur mistis abstrak, tanpa organ atau gore.",
+      "cocok_untuk": [
+        "kuyang",
+        "Kalimantan",
+        "horor"
+      ],
+      "pakai": "fxKuyang(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_02.js"
+    },
+    {
+      "id": "efek/banaspati",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBanaspati"
+      ],
+      "deskripsi": "Banaspati folklor Jawa berupa bola api mistis dengan wajah, bukan api biasa.",
+      "cocok_untuk": [
+        "banaspati",
+        "bola api",
+        "folklor Jawa"
+      ],
+      "pakai": "fxBanaspati(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_03.js"
+    },
+    {
+      "id": "efek/jelangkung",
+      "file": "bahan/efek/hantu_indonesia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxJelangkung"
+      ],
+      "deskripsi": "Boneka jelangkung dari cerita rakyat Indonesia, rangka bambu bersilang, kepala tempurung dan pakaian kain.",
+      "cocok_untuk": [
+        "jelangkung",
+        "boneka",
+        "folklor"
+      ],
+      "pakai": "fxJelangkung(p,t,{})",
+      "uji": "uji/uji_hantu_indonesia_04_03.js"
+    },
+    {
+      "id": "efek/vampir",
+      "file": "bahan/efek/hantu_barat_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxVampir"
+      ],
+      "deskripsi": "Vampir folklor Eropa, sosok bertaring dengan mantel dan kerah tinggi.",
+      "cocok_untuk": [
+        "vampir",
+        "horor Barat",
+        "folklor"
+      ],
+      "pakai": "fxVampir(p,t,{})",
+      "uji": "uji/uji_hantu_barat_04_01.js"
+    },
+    {
+      "id": "efek/zombie",
+      "file": "bahan/efek/hantu_barat_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxZombie"
+      ],
+      "deskripsi": "Zombie fiksi horor, kulit kehijauan dan pakaian robek sederhana, tanpa luka terbuka.",
+      "cocok_untuk": [
+        "zombie",
+        "horor",
+        "mayat hidup fiksi"
+      ],
+      "pakai": "fxZombie(p,t,{})",
+      "uji": "uji/uji_hantu_barat_04_01.js"
+    },
+    {
+      "id": "efek/mumi",
+      "file": "bahan/efek/hantu_barat_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMumi"
+      ],
+      "deskripsi": "Mumi fiksi horor terbungkus perban krem, untuk cerita misteri makam atau Mesir kuno.",
+      "cocok_untuk": [
+        "mumi",
+        "horor",
+        "Mesir kuno"
+      ],
+      "pakai": "fxMumi(p,t,{})",
+      "uji": "uji/uji_hantu_barat_04_01.js"
+    },
+    {
+      "id": "efek/werewolf",
+      "file": "bahan/efek/hantu_barat_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxWerewolf"
+      ],
+      "deskripsi": "Werewolf atau manusia serigala folklor Barat, tubuh berbulu dengan moncong serigala dan cakar.",
+      "cocok_untuk": [
+        "werewolf",
+        "manusia serigala",
+        "folklor Barat"
+      ],
+      "pakai": "fxWerewolf(p,t,{})",
+      "uji": "uji/uji_hantu_barat_04_01.js"
+    },
+    {
+      "id": "efek/banshee",
+      "file": "bahan/efek/hantu_barat_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBanshee"
+      ],
+      "deskripsi": "Banshee folklor Irlandia, arwah perempuan dengan rambut panjang keperakan dan pakaian pucat.",
+      "cocok_untuk": [
+        "banshee",
+        "Irlandia",
+        "folklor"
+      ],
+      "pakai": "fxBanshee(p,t,{})",
+      "uji": "uji/uji_hantu_barat_04_02.js"
+    },
+    {
+      "id": "efek/grim_reaper",
+      "file": "bahan/efek/hantu_barat_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGrimReaper"
+      ],
+      "deskripsi": "Grim reaper, personifikasi kematian dalam folklor Barat, jubah gelap bertudung dan sabit simbolis.",
+      "cocok_untuk": [
+        "grim reaper",
+        "personifikasi kematian",
+        "folklor Barat"
+      ],
+      "pakai": "fxGrimReaper(p,t,{})",
+      "uji": "uji/uji_hantu_barat_04_02.js"
+    },
+    {
+      "id": "efek/hantu_berjubah",
+      "file": "bahan/efek/hantu_barat_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxHantuBerjubah"
+      ],
+      "deskripsi": "Hantu lembar kain klasik dari ilustrasi folklor Barat, melayang dengan bagian bawah bergelombang.",
+      "cocok_untuk": [
+        "hantu klasik",
+        "hantu berjubah",
+        "folklor Barat"
+      ],
+      "pakai": "fxHantuBerjubah(p,t,{})",
+      "uji": "uji/uji_hantu_barat_04_02.js"
+    },
+    {
+      "id": "efek/tengkorak_hidup",
+      "file": "bahan/efek/hantu_barat_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxTengkorakHidup"
+      ],
+      "deskripsi": "Kerangka hidup dalam fiksi horor, tengkorak dan tulang tubuh lengkap tanpa gore.",
+      "cocok_untuk": [
+        "tengkorak hidup",
+        "skeleton",
+        "horor"
+      ],
+      "pakai": "fxTengkorakHidup(p,t,{})",
+      "uji": "uji/uji_hantu_barat_04_02.js"
+    },
+    {
+      "id": "efek/naga",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxNaga"
+      ],
+      "deskripsi": "Naga bersayap dari mitologi dunia, bersisik, bertanduk, berekor panjang.",
+      "cocok_untuk": [
+        "naga",
+        "dragon",
+        "mitologi dunia"
+      ],
+      "pakai": "fxNaga(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_01.js"
+    },
+    {
+      "id": "efek/unicorn",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxUnicorn"
+      ],
+      "deskripsi": "Unicorn mitologi, kuda putih krem dengan satu tanduk spiral dan surai warna lembut.",
+      "cocok_untuk": [
+        "unicorn",
+        "kuda bertanduk",
+        "mitologi"
+      ],
+      "pakai": "fxUnicorn(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_01.js"
+    },
+    {
+      "id": "efek/griffin",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGriffin"
+      ],
+      "deskripsi": "Griffin dalam mitologi, kepala dan sayap elang dengan badan singa.",
+      "cocok_untuk": [
+        "griffin",
+        "elang singa",
+        "mitologi"
+      ],
+      "pakai": "fxGriffin(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_01.js"
+    },
+    {
+      "id": "efek/phoenix",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPhoenix"
+      ],
+      "deskripsi": "Phoenix burung api mitologis dengan sayap lebar, jambul dan ekor berlapis merah emas.",
+      "cocok_untuk": [
+        "phoenix",
+        "burung api",
+        "mitologi"
+      ],
+      "pakai": "fxPhoenix(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_01.js"
+    },
+    {
+      "id": "efek/centaur",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxCentaur"
+      ],
+      "deskripsi": "Centaur mitologi Yunani, tubuh manusia menyatu dengan badan kuda.",
+      "cocok_untuk": [
+        "centaur",
+        "Yunani",
+        "manusia kuda"
+      ],
+      "pakai": "fxCentaur(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_02.js"
+    },
+    {
+      "id": "efek/minotaur",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxMinotaur"
+      ],
+      "deskripsi": "Minotaur mitologi Yunani, manusia bertubuh kuat dengan kepala banteng dan tanduk melengkung.",
+      "cocok_untuk": [
+        "minotaur",
+        "Yunani",
+        "manusia banteng"
+      ],
+      "pakai": "fxMinotaur(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_02.js"
+    },
+    {
+      "id": "efek/putri_duyung",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPutriDuyung"
+      ],
+      "deskripsi": "Putri duyung mitologi laut, tubuh atas berpakaian kerang bergaya kartun dan ekor ikan bersisik.",
+      "cocok_untuk": [
+        "putri duyung",
+        "mermaid",
+        "mitologi laut"
+      ],
+      "pakai": "fxPutriDuyung(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_02.js"
+    },
+    {
+      "id": "efek/pegasus",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxPegasus"
+      ],
+      "deskripsi": "Pegasus mitologi Yunani, kuda bersayap dengan bulu putih krem.",
+      "cocok_untuk": [
+        "pegasus",
+        "kuda bersayap",
+        "mitologi Yunani"
+      ],
+      "pakai": "fxPegasus(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_02.js"
+    },
+    {
+      "id": "efek/cyclops",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxCyclops"
+      ],
+      "deskripsi": "Cyclops mitologi Yunani, raksasa dengan satu mata besar di tengah wajah.",
+      "cocok_untuk": [
+        "cyclops",
+        "raksasa satu mata",
+        "Yunani"
+      ],
+      "pakai": "fxCyclops(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_03.js"
+    },
+    {
+      "id": "efek/kraken",
+      "file": "bahan/efek/mitologi_dunia_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxKraken"
+      ],
+      "deskripsi": "Kraken mitologi laut, monster sefalopoda raksasa dengan delapan lengan dan mata besar.",
+      "cocok_untuk": [
+        "kraken",
+        "monster laut",
+        "mitologi"
+      ],
+      "pakai": "fxKraken(p,t,{})",
+      "uji": "uji/uji_mitologi_dunia_04_03.js"
+    },
+    {
+      "id": "efek/naga_jawa",
+      "file": "bahan/efek/mitologi_nusantara_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxNagaJawa"
+      ],
+      "deskripsi": "Naga Jawa bergaya ilustrasi folklor dengan tubuh memanjang, mahkota dan sisik hijau emas, bukan naga bersayap Barat.",
+      "cocok_untuk": [
+        "naga Jawa",
+        "Nusantara",
+        "mitologi"
+      ],
+      "pakai": "fxNagaJawa(p,t,{})",
+      "uji": "uji/uji_mitologi_nusantara_04_01.js"
+    },
+    {
+      "id": "efek/garuda_mitologis",
+      "file": "bahan/efek/mitologi_nusantara_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxGarudaMitologis"
+      ],
+      "deskripsi": "Garuda mitologis dalam cerita Nusantara, burung besar berkepala berjambul dan hiasan emas; bukan lambang negara.",
+      "cocok_untuk": [
+        "garuda mitologis",
+        "Nusantara",
+        "burung legenda"
+      ],
+      "pakai": "fxGarudaMitologis(p,t,{})",
+      "uji": "uji/uji_mitologi_nusantara_04_01.js"
+    },
+    {
+      "id": "efek/raksasa",
+      "file": "bahan/efek/mitologi_nusantara_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxRaksasa"
+      ],
+      "deskripsi": "Buto atau raksasa dalam cerita rakyat Nusantara, badan besar, rambut gelap, pakaian tradisional dan taring kecil.",
+      "cocok_untuk": [
+        "buto",
+        "raksasa",
+        "folklor Nusantara"
+      ],
+      "pakai": "fxRaksasa(p,t,{})",
+      "uji": "uji/uji_mitologi_nusantara_04_01.js"
+    },
+    {
+      "id": "efek/barong",
+      "file": "bahan/efek/mitologi_nusantara_04.js",
+      "jenis": "efek",
+      "ekspor": [
+        "fxBarong"
+      ],
+      "deskripsi": "Barong Bali sebagai tokoh pelindung dalam tradisi, ilustrasi kostum berkepala singa, bulu berlapis dan hiasan emas.",
+      "cocok_untuk": [
+        "barong",
+        "Bali",
+        "tradisi"
+      ],
+      "pakai": "fxBarong(p,t,{})",
+      "uji": "uji/uji_mitologi_nusantara_04_01.js"
     }
   ]
 }
